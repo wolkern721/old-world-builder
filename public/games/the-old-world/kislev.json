@@ -1,0 +1,1676 @@
+{
+  "characters": [
+    {
+      "name_en": "Boyar",
+      "name_fr": "Boyard",
+      "id": "boyard",
+      "points": 110,
+      "command": [
+        {
+          "name_en": "General",
+          "name_fr": "Général",
+          "points": 0
+        }
+      ],
+      "equipment": [
+        {
+          "name_en": "Hand weapon",
+          "name_fr": "Arme de base",
+          "points": 0,
+          "active": true,
+          "equippedDefault": true,
+          "alwaysActive": true
+        }
+      ],
+      "armor": [
+        {
+          "name_en": "Heavy armour",
+          "name_fr": "Armure lourde",
+          "points": 0,
+          "active": true,
+          "exclusive": true
+        },
+        {
+          "name_en": "Full plate armour",
+          "name_fr": "Armure de plates complètes",
+          "points": 6,
+          "exclusive": true
+        }
+      ],
+      "options": [
+        {
+          "name_en": "Great weapon",
+          "name_fr": "Arme lourde",
+          "points": 4
+        },
+        {
+          "name_en": "Lance",
+          "name_fr": "Lance de joute",
+          "points": 4,
+          "notes": {
+            "name_en": "if mounted",
+            "name_fr": "si monté"
+          }
+        },
+        {
+          "name_en": "Halberd",
+          "name_fr": "Hallebarde",
+          "points": 3
+        },
+        {
+          "name_en": "Morning star",
+          "name_fr": "Morgenstern",
+          "points": 3
+        },
+        {
+          "name_en": "Pistol",
+          "name_fr": "Pistolet",
+          "points": 5
+        },
+        {
+          "name_en": "Warbow",
+          "name_fr": "Arc de guerre",
+          "points": 3
+        },
+        {
+          "name_en": "Streltsi weapon",
+          "name_fr": "Arme de Streltsi",
+          "points": 6,
+          "notes": {
+            "name_en": "if on foot",
+            "name_fr": "si à pied"
+          }
+        },
+        {
+          "name_en": "Shield",
+          "name_fr": "Bouclier",
+          "points": 2
+        }
+      ],
+      "mounts": [
+        {
+          "name_en": "On foot",
+          "name_fr": "À pied",
+          "points": 0,
+          "active": true
+        },
+        {
+          "name_en": "Barded Warhorse",
+          "name_fr": "Destrier caparaçonné",
+          "points": 16
+        },
+        {
+          "name_en": "War Bear",
+          "name_fr": "Ours de Guerre",
+          "points": 50
+        }
+      ],
+      "items": [
+        {
+          "name_en": "Magic Items",
+          "name_fr": "Objets Magiques",
+          "types": [
+            "weapon",
+            "armor",
+            "talisman",
+            "enchanted-item"
+          ],
+          "selected": [],
+          "maxPoints": 100
+        }
+      ],
+      "specialRules": {
+        "name_en": "Rallying Cry, Stubborn, Fatalistic, Hardy Northerners, Overseers, Veteran",
+        "name_fr": "Cri de Ralliement, Obstiné, Fataliste, Résistant du Nord, Tuteur, Vétérans"
+      },
+      "notes": {
+        "name_en": "0-1 Boyar or Ice Witch per 1000 points",
+        "name_fr": "0-1 Boyard ou Sorcière des Glaces par tranche de 1000 points"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "characters",
+          "notes": {
+            "name_en": "0-1 Boyar or Ice Witch per 1000 points",
+            "name_fr": "0-1 Boyard ou Sorcière des Glaces par tranche de 1000 points"
+          }
+        }
+      }
+    },
+    {
+      "name_en": "Druzhina",
+      "name_fr": "Druzhina",
+      "id": "druzhina",
+      "points": 60,
+      "command": [
+        {
+          "name_en": "General",
+          "name_fr": "Général",
+          "points": 0
+        },
+        {
+          "name_en": "Battle Standard Bearer",
+          "name_fr": "Porteur de la Grande Bannière",
+          "points": 25,
+          "magic": {
+            "types": [
+              "banner"
+            ],
+            "maxPoints": 0
+          },
+          "notes": {
+            "name_en": "0-1 per army",
+            "name_fr": "0-1 par armée"
+          }
+        }
+      ],
+      "equipment": [
+        {
+          "name_en": "Hand weapon",
+          "name_fr": "Arme de base",
+          "points": 0,
+          "active": true,
+          "equippedDefault": true,
+          "alwaysActive": true
+        }
+      ],
+      "armor": [
+        {
+          "name_en": "Heavy armour",
+          "name_fr": "Armure lourde",
+          "points": 0,
+          "active": true,
+          "exclusive": true
+        },
+        {
+          "name_en": "Full plate armour",
+          "name_fr": "Armure de plates complètes",
+          "points": 6,
+          "exclusive": true
+        }
+      ],
+      "options": [
+        {
+          "name_en": "Great weapon",
+          "name_fr": "Arme lourde",
+          "points": 4
+        },
+        {
+          "name_en": "Lance",
+          "name_fr": "Lance de joute",
+          "points": 4,
+          "notes": {
+            "name_en": "if mounted",
+            "name_fr": "si monté"
+          }
+        },
+        {
+          "name_en": "Halberd",
+          "name_fr": "Hallebarde",
+          "points": 3
+        },
+        {
+          "name_en": "Morning star",
+          "name_fr": "Morgenstern",
+          "points": 3
+        },
+        {
+          "name_en": "Pistol",
+          "name_fr": "Pistolet",
+          "points": 5
+        },
+        {
+          "name_en": "Warbow",
+          "name_fr": "Arc de guerre",
+          "points": 3
+        },
+        {
+          "name_en": "Streltsi weapon",
+          "name_fr": "Arme de Streltsi",
+          "points": 6,
+          "notes": {
+            "name_en": "if on foot",
+            "name_fr": "si à pied"
+          }
+        },
+        {
+          "name_en": "Shield",
+          "name_fr": "Bouclier",
+          "points": 2
+        }
+      ],
+      "mounts": [
+        {
+          "name_en": "On foot",
+          "name_fr": "À pied",
+          "points": 0,
+          "active": true
+        },
+        {
+          "name_en": "Barded Warhorse",
+          "name_fr": "Destrier caparaçonné",
+          "points": 16
+        }
+      ],
+      "items": [
+        {
+          "name_en": "Magic Items",
+          "name_fr": "Objets Magiques",
+          "types": [
+            "weapon",
+            "armor",
+            "talisman",
+            "enchanted-item"
+          ],
+          "selected": [],
+          "maxPoints": 50
+        }
+      ],
+      "specialRules": {
+        "name_en": "Rallying Cry, Stubborn, Fatalistic, Hardy Northerners, Overseers, Veteran",
+        "name_fr": "Cri de Ralliement, Obstiné, Fataliste, Résistant du Nord, Tuteur, Vétérans"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "characters"
+        }
+      }
+    },
+    {
+      "name_en": "Ice Witch",
+      "name_fr": "Sorcière des Glaces",
+      "id": "ice-witch",
+      "points": 145,
+      "command": [
+        {
+          "name_en": "General",
+          "name_fr": "Général",
+          "points": 0
+        }
+      ],
+      "equipment": [
+        {
+          "name_en": "Hand weapon",
+          "name_fr": "Arme de base",
+          "points": 0,
+          "active": true,
+          "alwaysActive": true
+        }
+      ],
+      "armor": [
+        {
+          "name_en": "Tunic of the Court (5+)",
+          "name_fr": "Tunique de la Cour (5+)",
+          "points": 0,
+          "active": true
+        }
+      ],
+      "options": [
+        {
+          "name_en": "Wizard",
+          "name_fr": "Sorcier",
+          "points": 0,
+          "active": true,
+          "alwaysActive": true,
+          "options": [
+            {
+              "name_en": "Level 3 Wizard",
+              "name_fr": "Sorcier de Niveau 3",
+              "points": 0,
+              "exclusive": true,
+              "active": true
+            },
+            {
+              "name_en": "Level 4 Wizard",
+              "name_fr": "Sorcier de Niveau 4",
+              "points": 35,
+              "exclusive": true
+            }
+          ]
+        }
+      ],
+      "mounts": [
+        {
+          "name_en": "On foot",
+          "name_fr": "À pied",
+          "points": 0,
+          "active": true
+        },
+        {
+          "name_en": "Warhorse",
+          "name_fr": "Destrier",
+          "points": 12
+        },
+        {
+          "name_en": "War Bear",
+          "name_fr": "Ours de Guerre",
+          "points": 50
+        }
+      ],
+      "items": [
+        {
+          "name_en": "Magic Items",
+          "name_fr": "Objets Magiques",
+          "types": [
+            "weapon",
+            "armor",
+            "talisman",
+            "arcane-item",
+            "enchanted-item"
+          ],
+          "selected": [],
+          "maxPoints": 100
+        }
+      ],
+      "lores": [
+        "battle-magic",
+        "elementalism",
+        "illusion"
+      ],
+      "specialRules": {
+        "name_en": "Stubborn, Fatalistic, Hardy Northerners, Overseers, Magic Resistance (-1), Lore of Kislev, Tunic of the Court (5+)",
+        "name_fr": "Obstiné, Fataliste, Résistant du Nord, Tuteur, Résistance Magie (-1), Lore de Kislev, Tunique de la Cour (5+)"
+      },
+      "notes": {
+        "name_en": "0-1 Boyar or Ice Witch per 1000 points",
+        "name_fr": "0-1 Boyard ou Sorcière des Glaces par tranche de 1000 points"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "characters",
+          "notes": {
+            "name_en": "0-1 Boyar or Ice Witch per 1000 points",
+            "name_fr": "0-1 Boyard ou Sorcière des Glaces par tranche de 1000 points"
+          }
+        }
+      }
+    },
+    {
+      "name_en": "Ice Maiden",
+      "name_fr": "Vierge des Glaces",
+      "id": "ice-maiden",
+      "points": 70,
+      "command": [
+        {
+          "name_en": "General",
+          "name_fr": "Général",
+          "points": 0
+        }
+      ],
+      "equipment": [
+        {
+          "name_en": "Hand weapon",
+          "name_fr": "Arme de base",
+          "points": 0,
+          "active": true,
+          "alwaysActive": true
+        }
+      ],
+      "armor": [
+        {
+          "name_en": "Tunic of the Court (5+)",
+          "name_fr": "Tunique de la Cour (5+)",
+          "points": 0,
+          "active": true
+        }
+      ],
+      "options": [
+        {
+          "name_en": "Wizard",
+          "name_fr": "Sorcier",
+          "points": 0,
+          "active": true,
+          "alwaysActive": true,
+          "options": [
+            {
+              "name_en": "Level 1 Wizard",
+              "name_fr": "Sorcier de Niveau 1",
+              "points": 0,
+              "exclusive": true,
+              "active": true
+            },
+            {
+              "name_en": "Level 2 Wizard",
+              "name_fr": "Sorcier de Niveau 2",
+              "points": 35,
+              "exclusive": true
+            }
+          ]
+        }
+      ],
+      "mounts": [
+        {
+          "name_en": "On foot",
+          "name_fr": "À pied",
+          "points": 0,
+          "active": true
+        },
+        {
+          "name_en": "Warhorse",
+          "name_fr": "Destrier",
+          "points": 12
+        }
+      ],
+      "items": [
+        {
+          "name_en": "Magic Items",
+          "name_fr": "Objets Magiques",
+          "types": [
+            "weapon",
+            "armor",
+            "talisman",
+            "arcane-item",
+            "enchanted-item"
+          ],
+          "selected": [],
+          "maxPoints": 50
+        }
+      ],
+      "lores": [
+        "battle-magic",
+        "elementalism",
+        "illusion"
+      ],
+      "specialRules": {
+        "name_en": "Stubborn, Fatalistic, Hardy Northerners, Overseers, Magic Resistance (-1), Lore of Kislev, Tunic of the Court (5+)",
+        "name_fr": "Obstiné, Fataliste, Résistant du Nord, Tuteur, Résistance Magie (-1), Lore de Kislev, Tunique de la Cour (5+)"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "characters"
+        }
+      }
+    },
+    {
+      "name_en": "Priest of Ursun",
+      "name_fr": "Prêtre d'Ursun",
+      "id": "priest-of-ursun",
+      "points": 60,
+      "command": [
+        {
+          "name_en": "General",
+          "name_fr": "Général",
+          "points": 0
+        }
+      ],
+      "equipment": [
+        {
+          "name_en": "Hand weapon",
+          "name_fr": "Arme de base",
+          "points": 0,
+          "active": true,
+          "equippedDefault": true,
+          "alwaysActive": true
+        }
+      ],
+      "armor": [
+        {
+          "name_en": "Heavy armour",
+          "name_fr": "Armure lourde",
+          "points": 0,
+          "active": true
+        }
+      ],
+      "options": [
+        {
+          "name_en": "Great weapon",
+          "name_fr": "Arme lourde",
+          "points": 4
+        },
+        {
+          "name_en": "Additional hand weapon",
+          "name_fr": "Arme additionnelle",
+          "points": 4
+        },
+        {
+          "name_en": "Halberd",
+          "name_fr": "Hallebarde",
+          "points": 3
+        },
+        {
+          "name_en": "Morning star",
+          "name_fr": "Morgenstern",
+          "points": 3
+        },
+        {
+          "name_en": "Pistol",
+          "name_fr": "Pistolet",
+          "points": 5
+        },
+        {
+          "name_en": "Shield",
+          "name_fr": "Bouclier",
+          "points": 2
+        }
+      ],
+      "mounts": [
+        {
+          "name_en": "On foot",
+          "name_fr": "À pied",
+          "points": 0,
+          "active": true
+        },
+        {
+          "name_en": "Barded Warhorse",
+          "name_fr": "Destrier caparaçonné",
+          "points": 16
+        }
+      ],
+      "items": [
+        {
+          "name_en": "Magic Items",
+          "name_fr": "Objets Magiques",
+          "types": [
+            "weapon",
+            "armor",
+            "talisman",
+            "enchanted-item"
+          ],
+          "selected": [],
+          "maxPoints": 50
+        }
+      ],
+      "specialRules": {
+        "name_en": "Magic Resistance (-1), Magical Attacks, Fatalistic, Hardy Northerners, Overseers, Prayers of Ursun",
+        "name_fr": "Résistance Magie (-1), Attaques Magiques, Fataliste, Résistant du Nord, Tuteur, Prières d'Ursun"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "characters"
+        }
+      }
+    },
+    {
+      "name_en": "Babayaga",
+      "name_fr": "Babayaga",
+      "id": "babayaga",
+      "points": 45,
+      "command": [
+        {
+          "name_en": "General",
+          "name_fr": "Général",
+          "points": 0
+        }
+      ],
+      "equipment": [
+        {
+          "name_en": "Hand weapon",
+          "name_fr": "Arme de base",
+          "points": 0,
+          "active": true,
+          "alwaysActive": true
+        }
+      ],
+      "armor": [],
+      "options": [
+        {
+          "name_en": "Wizard",
+          "name_fr": "Sorcier",
+          "points": 0,
+          "active": true,
+          "alwaysActive": true,
+          "options": [
+            {
+              "name_en": "Level 1 Wizard",
+              "name_fr": "Sorcier de Niveau 1",
+              "points": 0,
+              "exclusive": true,
+              "active": true
+            },
+            {
+              "name_en": "Level 2 Wizard",
+              "name_fr": "Sorcier de Niveau 2",
+              "points": 35,
+              "exclusive": true
+            },
+            {
+              "name_en": "Level 3 Wizard",
+              "name_fr": "Sorcier de Niveau 3",
+              "points": 70,
+              "exclusive": true
+            }
+          ]
+        }
+      ],
+      "mounts": [],
+      "items": [
+        {
+          "name_en": "Magic Items",
+          "name_fr": "Objets Magiques",
+          "types": [
+            "weapon",
+            "talisman",
+            "armor-mages",
+            "arcane-item",
+            "enchanted-item"
+          ],
+          "selected": [],
+          "maxPoints": 50
+        }
+      ],
+      "lores": [
+        "dark-magic",
+        "necromancy",
+        "daemonology"
+      ],
+      "specialRules": {
+        "name_en": "Magic Resistance (-1), Magical Attacks, Fatalistic, Hardy Northerners, Lore Ungol, Fear",
+        "name_fr": "Résistance Magie (-1), Attaques Magiques, Fataliste, Résistant du Nord, Lore Ungol, Peur"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "characters"
+        }
+      }
+    },
+    {
+      "name_en": "Yelena Romanov, Duchess of Praag",
+      "name_fr": "Yelena Romanov La Duchesse de Praag",
+      "id": "yelena-romanov",
+      "points": 250,
+      "unitType": "characters",
+      "profile": {
+        "stats": [
+          {
+            "Name": "Yéléna",
+            "M": "4",
+            "WS": "6",
+            "BS": "5",
+            "S": "4",
+            "T": "4",
+            "W": "3",
+            "I": "5",
+            "A": "4",
+            "Ld": "10"
+          }
+        ],
+        "troopType": {
+          "name_en": "Infantry (Special Character)",
+          "name_fr": "Infanterie (Personnage Spécial)"
+        },
+        "baseSize": "25x25"
+      },
+      "equipment": [
+        {
+          "name_en": "Blade of the Romanovs",
+          "name_fr": "Lame des Romanov",
+          "points": 0,
+          "active": true,
+          "equippedDefault": true,
+          "alwaysActive": true
+        }
+      ],
+      "armor": [
+        {
+          "name_en": "Armour of Praag",
+          "name_fr": "Armure de Praag",
+          "points": 0,
+          "active": true,
+          "equippedDefault": true,
+          "alwaysActive": true
+        }
+      ],
+      "options": [
+        {
+          "name_en": "Talisman of Ursun",
+          "name_fr": "Talisman d'Ursun",
+          "points": 0,
+          "active": true,
+          "equippedDefault": true,
+          "alwaysActive": true
+        }
+      ],
+      "specialRules": {
+        "name_en": "Champion of Ursun, Veteran, Rallying Cry, Fatalistic, Immune to Psychology, Fear, Hardy Northerners, Stubborn",
+        "name_fr": "Championne d'Ursun, Vétéran, Cri de Ralliement, Fataliste, Immunisé à la Psychologie, Peur, Résistant du Nord, Obstiné"
+      },
+      "notes": {
+        "name_en": "Special Character (0-1 per army)",
+        "name_fr": "Personnage Spécial (0-1 par armée)"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "characters",
+          "notes": {
+            "name_en": "Special Character (0-1 per army)",
+            "name_fr": "Personnage Spécial (0-1 par armée)"
+          }
+        }
+      }
+    }
+  ],
+  "core": [
+    {
+      "name_en": "Kossars",
+      "name_fr": "Kossars",
+      "id": "kossars",
+      "points": 6,
+      "minimum": 10,
+      "maximum": 0,
+      "command": [
+        {
+          "name_en": "Sergeant (champion)",
+          "name_fr": "Sergent (champion)",
+          "points": 5
+        },
+        {
+          "name_en": "Standard bearer",
+          "name_fr": "Porte-étendard",
+          "points": 5
+        },
+        {
+          "name_en": "Musician",
+          "name_fr": "Musicien",
+          "points": 5
+        }
+      ],
+      "equipment": [
+        {
+          "name_en": "Hand weapons",
+          "name_fr": "Armes de base",
+          "points": 0,
+          "perModel": true,
+          "active": true,
+          "alwaysActive": true
+        }
+      ],
+      "armor": [
+        {
+          "name_en": "Heavy armour",
+          "name_fr": "Armure lourde",
+          "points": 0,
+          "perModel": true,
+          "active": true
+        }
+      ],
+      "options": [
+        {
+          "name_en": "Great weapons",
+          "name_fr": "Armes lourdes",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "name_en": "Pistols",
+          "name_fr": "Pistolets",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "name_en": "Shields",
+          "name_fr": "Boucliers",
+          "points": 1,
+          "perModel": true
+        }
+      ],
+      "mounts": [],
+      "specialRules": {
+        "name_en": "Fatalistic, Hardy Northerners, Close Order",
+        "name_fr": "Fatalistes, Résistants du Nord, Ordre Serré"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "core"
+        }
+      }
+    },
+    {
+      "name_en": "Veteran Kossars",
+      "name_fr": "Vétérans Kossars",
+      "id": "veteran-kossars",
+      "points": 8,
+      "minimum": 10,
+      "maximum": 0,
+      "command": [
+        {
+          "name_en": "Sergeant (champion)",
+          "name_fr": "Sergent (champion)",
+          "points": 5
+        },
+        {
+          "name_en": "Standard bearer",
+          "name_fr": "Porte-étendard",
+          "points": 5,
+          "magic": {
+            "types": [
+              "banner"
+            ],
+            "maxPoints": 50
+          }
+        },
+        {
+          "name_en": "Musician",
+          "name_fr": "Musicien",
+          "points": 5
+        }
+      ],
+      "equipment": [
+        {
+          "name_en": "Hand weapons",
+          "name_fr": "Armes de base",
+          "points": 0,
+          "perModel": true,
+          "active": true,
+          "alwaysActive": true
+        }
+      ],
+      "armor": [
+        {
+          "name_en": "Heavy armour",
+          "name_fr": "Armure lourde",
+          "points": 0,
+          "perModel": true,
+          "active": true
+        }
+      ],
+      "options": [
+        {
+          "name_en": "Great weapons",
+          "name_fr": "Armes lourdes",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "name_en": "Pistols",
+          "name_fr": "Pistolets",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "name_en": "Shields",
+          "name_fr": "Boucliers",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "name_en": "Drilled",
+          "name_fr": "Bien Entraînés",
+          "points": 1,
+          "perModel": true
+        }
+      ],
+      "mounts": [],
+      "specialRules": {
+        "name_en": "Fatalistic, Hardy Northerners, Veteran, Close Order",
+        "name_fr": "Fatalistes, Résistants du Nord, Vétérans, Ordre Serré"
+      },
+      "notes": {
+        "name_en": "0-1 unit of Veteran Kossars per 1000 points",
+        "name_fr": "0-1 unité de Vétérans Kossars par tranche de 1000 points"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "core",
+          "notes": {
+            "name_en": "0-1 unit of Veteran Kossars per 1000 points",
+            "name_fr": "0-1 unité de Vétérans Kossars par tranche de 1000 points"
+          }
+        }
+      }
+    },
+    {
+      "name_en": "Ungols",
+      "name_fr": "Ungols",
+      "id": "ungols",
+      "points": 6,
+      "minimum": 10,
+      "maximum": 0,
+      "command": [
+        {
+          "name_en": "Ungol Hunter (champion)",
+          "name_fr": "Chasseur Ungol (champion)",
+          "points": 7
+        },
+        {
+          "name_en": "Standard bearer",
+          "name_fr": "Porte-étendard",
+          "points": 5
+        },
+        {
+          "name_en": "Musician",
+          "name_fr": "Musicien",
+          "points": 5
+        }
+      ],
+      "equipment": [
+        {
+          "name_en": "Hand weapons, Ungol Bows",
+          "name_fr": "Armes de base, Arcs Ungols",
+          "points": 0,
+          "perModel": true,
+          "active": true
+        }
+      ],
+      "armor": [],
+      "options": [],
+      "mounts": [],
+      "specialRules": {
+        "name_en": "Fatalistic, Hardy Northerners, Ungol, Skirmishers",
+        "name_fr": "Fatalistes, Résistants du Nord, Ungol, Tirailleurs"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "core"
+        }
+      }
+    },
+    {
+      "name_en": "Ungol Horse Archers",
+      "name_fr": "Cavaliers Ungols",
+      "id": "ungol-horse-archers",
+      "points": 12,
+      "minimum": 5,
+      "maximum": 0,
+      "command": [
+        {
+          "name_en": "Ungol Horse Hunter (champion)",
+          "name_fr": "Cavalier Chasseur Ungol (champion)",
+          "points": 7
+        },
+        {
+          "name_en": "Standard bearer",
+          "name_fr": "Porte-étendard",
+          "points": 5
+        },
+        {
+          "name_en": "Musician",
+          "name_fr": "Musicien",
+          "points": 5
+        }
+      ],
+      "equipment": [
+        {
+          "name_en": "Hand weapons, Ungol Bows",
+          "name_fr": "Armes de base, Arcs Ungols",
+          "points": 0,
+          "perModel": true,
+          "active": true,
+          "alwaysActive": true
+        }
+      ],
+      "armor": [],
+      "options": [
+        {
+          "name_en": "Cavalry spears",
+          "name_fr": "Lances de cavalerie",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "name_en": "Feigned Flight",
+          "name_fr": "Fuite Feinte",
+          "points": 2,
+          "perModel": true
+        }
+      ],
+      "mounts": [],
+      "specialRules": {
+        "name_en": "Fatalistic, Hardy Northerners, Ungol, Skirmishers, Swiftstride",
+        "name_fr": "Fatalistes, Résistants du Nord, Ungol, Tirailleurs, Rapide"
+      },
+      "notes": {
+        "name_en": "0-1 unit of Ungol Horse Archers per 1000 points",
+        "name_fr": "0-1 unité de Cavaliers Ungols par tranche de 1000 points"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "core",
+          "notes": {
+            "name_en": "0-1 unit of Ungol Horse Archers per 1000 points",
+            "name_fr": "0-1 unité de Cavaliers Ungols par tranche de 1000 points"
+          }
+        }
+      }
+    },
+    {
+      "name_en": "Winged Lancers",
+      "name_fr": "Lanciers Ailés",
+      "id": "winged-lancers",
+      "points": 22,
+      "minimum": 4,
+      "maximum": 0,
+      "command": [
+        {
+          "name_en": "Winged Sergeant (champion)",
+          "name_fr": "Sergent Ailé (champion)",
+          "points": 7
+        },
+        {
+          "name_en": "Standard bearer",
+          "name_fr": "Porte-étendard",
+          "points": 7,
+          "magic": {
+            "types": [
+              "banner"
+            ],
+            "maxPoints": 50
+          },
+          "notes": {
+            "name_en": "0-1 unit per 1000 points may purchase a magic standard",
+            "name_fr": "0-1 unité par tranche de 1000 points peut acheter une bannière magique"
+          }
+        },
+        {
+          "name_en": "Musician",
+          "name_fr": "Musicien",
+          "points": 7
+        }
+      ],
+      "equipment": [
+        {
+          "name_en": "Hand weapons, Lances, Shields",
+          "name_fr": "Armes de base, Lances de joute, Boucliers",
+          "points": 0,
+          "perModel": true,
+          "active": true
+        }
+      ],
+      "armor": [
+        {
+          "name_en": "Heavy armour, Barding",
+          "name_fr": "Armure lourde, Caparaçon",
+          "points": 0,
+          "perModel": true,
+          "active": true
+        }
+      ],
+      "options": [
+        {
+          "name_en": "Stubborn",
+          "name_fr": "Obstiné",
+          "points": 2,
+          "perModel": true,
+          "notes": {
+            "name_en": "0-1 unit per 1000 points",
+            "name_fr": "0-1 unité par tranche de 1000 points"
+          }
+        },
+        {
+          "name_en": "Drilled",
+          "name_fr": "Bien Entraînés",
+          "points": 1,
+          "perModel": true,
+          "notes": {
+            "name_en": "0-1 unit per 1000 points",
+            "name_fr": "0-1 unité par tranche de 1000 points"
+          }
+        }
+      ],
+      "mounts": [],
+      "specialRules": {
+        "name_en": "Fatalistic, Hardy Northerners, Close Order, Counter Charge, Swiftstride, First Charge, Overseers, Glorious Charge",
+        "name_fr": "Fatalistes, Résistants du Nord, Ordre Serré, Contre-charge, Rapide, Première Charge, Tuteurs, Glorieuse Charge"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "core"
+        }
+      }
+    }
+  ],
+  "special": [
+    {
+      "name_en": "Streltsi",
+      "name_fr": "Streltsis",
+      "id": "streltsi",
+      "points": 10,
+      "minimum": 10,
+      "maximum": 0,
+      "command": [
+        {
+          "name_en": "Captain (champion)",
+          "name_fr": "Capitaine (champion)",
+          "points": 6
+        },
+        {
+          "name_en": "Standard bearer",
+          "name_fr": "Porte-étendard",
+          "points": 6,
+          "magic": {
+            "types": [
+              "banner"
+            ],
+            "maxPoints": 50
+          },
+          "notes": {
+            "name_en": "0-1 unit per 1000 points may purchase a magic standard",
+            "name_fr": "0-1 unité par tranche de 1000 points peut acheter une bannière magique"
+          }
+        },
+        {
+          "name_en": "Musician",
+          "name_fr": "Musicien",
+          "points": 6
+        }
+      ],
+      "equipment": [
+        {
+          "name_en": "Hand weapons, Streltsi weapons",
+          "name_fr": "Armes de base, Armes de Streltsi",
+          "points": 0,
+          "perModel": true,
+          "active": true
+        }
+      ],
+      "armor": [
+        {
+          "name_en": "Light armour",
+          "name_fr": "Armure légère",
+          "points": 0,
+          "perModel": true,
+          "active": true
+        }
+      ],
+      "options": [
+        {
+          "name_en": "Drilled",
+          "name_fr": "Bien Entraînés",
+          "points": 1,
+          "perModel": true,
+          "notes": {
+            "name_en": "0-1 unit per 1000 points",
+            "name_fr": "0-1 unité par tranche de 1000 points"
+          }
+        }
+      ],
+      "mounts": [],
+      "specialRules": {
+        "name_en": "Fatalistic, Hardy Northerners, Detachment, Close Order",
+        "name_fr": "Fatalistes, Résistants du Nord, Détachement, Ordre Serré"
+      },
+      "notes": {
+        "name_en": "0-2 units of Streltsi per 1000 points",
+        "name_fr": "0-2 unités de Streltsis par tranche de 1000 points"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "special",
+          "notes": {
+            "name_en": "0-2 units of Streltsi per 1000 points",
+            "name_fr": "0-2 unités de Streltsis par tranche de 1000 points"
+          }
+        }
+      }
+    },
+    {
+      "name_en": "Ice Guard",
+      "name_fr": "Gardes de Glace",
+      "id": "ice-guard",
+      "points": 12,
+      "minimum": 10,
+      "maximum": 0,
+      "command": [
+        {
+          "name_en": "Frost Canoness (champion)",
+          "name_fr": "Chanoinesse de Givre (champion)",
+          "points": 7
+        },
+        {
+          "name_en": "Standard bearer",
+          "name_fr": "Porte-étendard",
+          "points": 6,
+          "magic": {
+            "types": [
+              "banner"
+            ],
+            "maxPoints": 50
+          }
+        },
+        {
+          "name_en": "Musician",
+          "name_fr": "Musicien",
+          "points": 6
+        }
+      ],
+      "equipment": [
+        {
+          "name_en": "Hand weapons, Frost Glaives, Shields",
+          "name_fr": "Armes de base, Lances de Givre, Boucliers",
+          "points": 0,
+          "perModel": true,
+          "active": true,
+          "exclusive": true
+        },
+        {
+          "name_en": "Hand weapons, Frost Bows",
+          "name_fr": "Armes de base, Arcs de Givre",
+          "points": 2,
+          "perModel": true,
+          "exclusive": true,
+          "notes": {
+            "name_en": "0-1 unit per 1000 points",
+            "name_fr": "0-1 unité par tranche de 1000 points"
+          }
+        }
+      ],
+      "armor": [
+        {
+          "name_en": "Heavy armour",
+          "name_fr": "Armure lourde",
+          "points": 0,
+          "perModel": true,
+          "active": true
+        }
+      ],
+      "options": [
+        {
+          "name_en": "Stubborn",
+          "name_fr": "Obstiné",
+          "points": 1,
+          "perModel": true,
+          "notes": {
+            "name_en": "0-1 unit per 1000 points",
+            "name_fr": "0-1 unité par tranche de 1000 points"
+          }
+        },
+        {
+          "name_en": "Phalanx of Praag",
+          "name_fr": "Phalange de Praag",
+          "points": 1,
+          "perModel": true,
+          "notes": {
+            "name_en": "0-1 unit per 2000 points",
+            "name_fr": "0-1 unité par tranche de 2000 points"
+          }
+        }
+      ],
+      "mounts": [],
+      "specialRules": {
+        "name_en": "Fatalistic, Hardy Northerners, Ice Sisterhood, Close Order, Skirmishers, Veteran, Daemon Hunter, Frost Aura, Drilled, Convent Guardian",
+        "name_fr": "Fatalistes, Résistants du Nord, Sororité des Glaces, Ordre Serré, Tirailleurs, Vétéran, Chasseurs de Démons, Aura de Glace, Bien Entraînés, Gardienne du Couvent"
+      },
+      "notes": {
+        "name_en": "0-1 unit of Ice Guard may be taken as a Core choice if your General is an Ice Witch",
+        "name_fr": "0-1 unité de Gardes de Glace peut être comptabilisée en unité de base si votre Général est une Sorcière des Glaces"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "special",
+          "notes": {
+            "name_en": "0-1 unit of Ice Guard may be taken as a Core choice if your General is an Ice Witch",
+            "name_fr": "0-1 unité de Gardes de Glace peut être comptabilisée en unité de base si votre Général est une Sorcière des Glaces"
+          }
+        }
+      }
+    },
+    {
+      "name_en": "Tzar Guard",
+      "name_fr": "Garde de la Tzarine",
+      "id": "tzar-guard",
+      "points": 14,
+      "minimum": 10,
+      "maximum": 0,
+      "command": [
+        {
+          "name_en": "Sergeant (champion)",
+          "name_fr": "Sergent (champion)",
+          "points": 7
+        },
+        {
+          "name_en": "Standard bearer",
+          "name_fr": "Porte-étendard",
+          "points": 7,
+          "magic": {
+            "types": [
+              "banner"
+            ],
+            "maxPoints": 100
+          },
+          "notes": {
+            "name_en": "0-1 unit per army may purchase a magic standard",
+            "name_fr": "Une seule unité par armée peut acheter une bannière magique"
+          }
+        },
+        {
+          "name_en": "Musician",
+          "name_fr": "Musicien",
+          "points": 7
+        }
+      ],
+      "equipment": [
+        {
+          "name_en": "Hand weapons, Great weapons",
+          "name_fr": "Armes de base, Armes lourdes",
+          "points": 0,
+          "perModel": true,
+          "active": true
+        }
+      ],
+      "armor": [
+        {
+          "name_en": "Full plate armour",
+          "name_fr": "Armure de plates complètes",
+          "points": 0,
+          "perModel": true,
+          "active": true
+        }
+      ],
+      "options": [
+        {
+          "name_en": "Shields",
+          "name_fr": "Boucliers",
+          "points": 1,
+          "perModel": true,
+          "exclusive": true
+        },
+        {
+          "name_en": "Pistols",
+          "name_fr": "Pistolets",
+          "points": 2,
+          "perModel": true,
+          "exclusive": true
+        }
+      ],
+      "mounts": [],
+      "specialRules": {
+        "name_en": "Fatalistic, Hardy Northerners, Close Order, Regimental Unit, Veteran, Stubborn, Shieldwall, Furious Charge, Tzarina's Guard, Overseers",
+        "name_fr": "Fatalistes, Résistants du Nord, Ordre Serré, Unité Régimentaire, Vétérans, Obstiné, Mur de Bouclier, Charge Furieuse, Gardes de la Tsarine, Tuteurs"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "special"
+        }
+      }
+    },
+    {
+      "name_en": "Gryphon Legion",
+      "name_fr": "Légion du Griffon",
+      "id": "gryphon-legion",
+      "points": 32,
+      "minimum": 4,
+      "maximum": 0,
+      "command": [
+        {
+          "name_en": "Marshal (champion)",
+          "name_fr": "Maréchal (champion)",
+          "points": 7
+        },
+        {
+          "name_en": "Standard bearer",
+          "name_fr": "Porte-étendard",
+          "points": 7,
+          "magic": {
+            "types": [
+              "banner"
+            ],
+            "maxPoints": 75
+          }
+        },
+        {
+          "name_en": "Musician",
+          "name_fr": "Musicien",
+          "points": 7
+        }
+      ],
+      "equipment": [
+        {
+          "name_en": "Hand weapons, Lances, Shields",
+          "name_fr": "Armes de base, Lances de joute, Boucliers",
+          "points": 0,
+          "perModel": true,
+          "active": true
+        }
+      ],
+      "armor": [
+        {
+          "name_en": "Full plate armour, Barding",
+          "name_fr": "Armure de plates complètes, Caparaçon",
+          "points": 0,
+          "perModel": true,
+          "active": true
+        }
+      ],
+      "options": [
+        {
+          "name_en": "Stubborn",
+          "name_fr": "Obstiné",
+          "points": 2,
+          "perModel": true
+        }
+      ],
+      "mounts": [],
+      "specialRules": {
+        "name_en": "Fatalistic, Hardy Northerners, Swiftstride, Overseers, First Charge, Glorious Charge, Close Order, Counter Charge, Veteran, Furious Charge (rider), Drilled",
+        "name_fr": "Fatalistes, Résistants du Nord, Rapide, Tuteurs, Première Charge, Glorieuse Charge, Ordre Serré, Contre-Charge, Vétérans, Charge Furieuse (cavalier), Bien Entraînés"
+      },
+      "notes": {
+        "name_en": "0-1 unit of Gryphon Legion per 1000 points",
+        "name_fr": "0-1 unité de Légion du Griffon par tranche de 1000 points"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "special",
+          "notes": {
+            "name_en": "0-1 unit of Gryphon Legion per 1000 points",
+            "name_fr": "0-1 unité de Légion du Griffon par tranche de 1000 points"
+          }
+        }
+      }
+    },
+    {
+      "name_en": "Kislev Heavy Chariot",
+      "name_fr": "Char Lourd du Kislev",
+      "id": "kislev-heavy-chariot",
+      "points": 135,
+      "command": [],
+      "equipment": [
+        {
+          "name_en": "Hand weapons, Streltsi weapons, Sharp claws",
+          "name_fr": "Armes de base, Armes de Streltsi, Griffes acérées",
+          "points": 0,
+          "active": true
+        }
+      ],
+      "armor": [
+        {
+          "name_en": "Armour save 3+",
+          "name_fr": "Valeur d'armure 3+",
+          "points": 0,
+          "active": true
+        }
+      ],
+      "options": [],
+      "mounts": [],
+      "specialRules": {
+        "name_en": "Fatalistic, Hardy Northerners, First Charge, Glorious Charge, Close Order, Impact Hits (D6+1), Veteran, Trained for War, Stable Firing Platform, Stubborn",
+        "name_fr": "Fatalistes, Résistants du Nord, Première Charge, Glorieuse Charge, Ordre Serré, Touches d'impact (D6+1), Vétérans, Dressé pour la Guerre, Plate-forme de tir stable, Obstiné"
+      },
+      "notes": {
+        "name_en": "0-1 Kislev Heavy Chariot per 1000 points",
+        "name_fr": "0-1 Char Lourd du Kislev par tranche de 1000 points"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "special",
+          "notes": {
+            "name_en": "0-1 Kislev Heavy Chariot per 1000 points",
+            "name_fr": "0-1 Char Lourd du Kislev par tranche de 1000 points"
+          }
+        }
+      }
+    }
+  ],
+  "rare": [
+    {
+      "name_en": "Sons of Ursun",
+      "name_fr": "Fils d'Ursun",
+      "id": "sons-of-ursun",
+      "points": 60,
+      "minimum": 2,
+      "maximum": 5,
+      "command": [
+        {
+          "name_en": "Commander (champion)",
+          "name_fr": "Commandant (champion)",
+          "points": 7
+        },
+        {
+          "name_en": "Standard bearer",
+          "name_fr": "Porte-étendard",
+          "points": 7,
+          "magic": {
+            "types": [
+              "banner"
+            ],
+            "maxPoints": 50
+          },
+          "notes": {
+            "name_en": "0-1 unit per 1000 points may purchase a magic standard",
+            "name_fr": "0-1 unité par tranche de 1000 points peut acheter une bannière magique"
+          }
+        },
+        {
+          "name_en": "Musician",
+          "name_fr": "Musicien",
+          "points": 7
+        }
+      ],
+      "equipment": [
+        {
+          "name_en": "Hand weapons, Lances, Shields, Sharp claws",
+          "name_fr": "Armes de base, Lances de joute, Boucliers, Griffes acérées",
+          "points": 0,
+          "perModel": true,
+          "active": true,
+          "exclusive": true
+        },
+        {
+          "name_en": "Hand weapons, Halberds, Shields, Sharp claws",
+          "name_fr": "Armes de base, Hallebardes, Boucliers, Griffes acérées",
+          "points": 0,
+          "perModel": true,
+          "exclusive": true
+        }
+      ],
+      "armor": [
+        {
+          "name_en": "Heavy armour, Armoured Hide (1)",
+          "name_fr": "Armure lourde, Peau Blindée (1)",
+          "points": 0,
+          "perModel": true,
+          "active": true,
+          "exclusive": true
+        },
+        {
+          "name_en": "Full plate armour, Armoured Hide (1)",
+          "name_fr": "Armure de plates complètes, Peau Blindée (1)",
+          "points": 5,
+          "perModel": true,
+          "exclusive": true,
+          "notes": {
+            "name_en": "0-1 unit per 1000 points",
+            "name_fr": "0-1 unité par tranche de 1000 points"
+          }
+        }
+      ],
+      "options": [
+        {
+          "name_en": "Stubborn",
+          "name_fr": "Obstiné",
+          "points": 2,
+          "perModel": true,
+          "notes": {
+            "name_en": "0-1 unit per 1000 points",
+            "name_fr": "0-1 unité par tranche de 1000 points"
+          }
+        }
+      ],
+      "mounts": [],
+      "specialRules": {
+        "name_en": "Fatalistic, Hardy Northerners, Close Order, Fear, Impact Hits (1), First Charge, Overseers, Glorious Charge, Massive, Veteran, Trained for War, Furious Charge (rider)",
+        "name_fr": "Fatalistes, Résistants du Nord, Ordre Serré, Peur, Touches d'impact (1), Première Charge, Tuteurs, Glorieuse Charge, Massif, Vétérans, Dressé pour la Guerre, Charge Furieuse (cavalier)"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "rare"
+        }
+      }
+    },
+    {
+      "name_en": "Little Grom",
+      "name_fr": "Grand Grom",
+      "id": "little-grom",
+      "points": 210,
+      "command": [],
+      "equipment": [
+        {
+          "name_en": "Little Grom Cannon, Hand weapons, Great weapons, Sharp claws",
+          "name_fr": "Canon Grand Grom, Armes de base, Armes lourdes, Griffes acérées",
+          "points": 0,
+          "active": true
+        }
+      ],
+      "armor": [
+        {
+          "name_en": "Armour save 3+",
+          "name_fr": "Valeur d'armure 3+",
+          "points": 0,
+          "active": true
+        }
+      ],
+      "options": [],
+      "mounts": [],
+      "specialRules": {
+        "name_en": "Fatalistic, Hardy Northerners, Close Order, Impact Hits (D6+2), Veteran, Fear, Stubborn, Overseers, Glorious Charge, Trained for War, Little Grom, Concussive, Bounce, Cumbersome, Cannon Fire",
+        "name_fr": "Fatalistes, Résistants du Nord, Ordre Serré, Touches d'impact (1D6+2), Vétérans, Peur, Obstiné, Tuteurs, Glorieuse Charge, Dressé pour la Guerre, Grand Grom, Percutant, Rebond, Encombrant, Tir au Canon"
+      },
+      "notes": {
+        "name_en": "0-1 Little Grom",
+        "name_fr": "0-1 Grand Grom"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "rare",
+          "notes": {
+            "name_en": "0-1 Little Grom",
+            "name_fr": "0-1 Grand Grom"
+          }
+        }
+      }
+    },
+    {
+      "name_en": "Elemental Bear",
+      "name_fr": "Ours Élémentaire",
+      "id": "elemental-bear",
+      "points": 230,
+      "command": [],
+      "equipment": [
+        {
+          "name_en": "Frozen Claws and Fangs",
+          "name_fr": "Griffes et Crocs glacés",
+          "points": 0,
+          "active": true
+        }
+      ],
+      "armor": [
+        {
+          "name_en": "Frosted Hide (4+)",
+          "name_fr": "Peau Gelée (4+)",
+          "points": 0,
+          "active": true
+        }
+      ],
+      "options": [],
+      "mounts": [],
+      "specialRules": {
+        "name_en": "Hardy Northerners, First Charge, Unbreakable, Close Order, Impact Hits (D3+1), Stomp Attacks (D3+1), Magical Attacks, Terror, Aetheric Chill Aura, Immune to Psychology, Bound by Magic, Ice Elemental, Daemon Hunter, Ice Sisterhood",
+        "name_fr": "Résistant du Nord, Première Charge, Indémoralisable, Ordre Serré, Touches d'impact (D3+1), Piétinement (D3+1), Attaques Magiques, Terreur, Aura de Froid aethérique, Immunisé à la Psychologie, Lié par la Magie, Élémentaire de Glace, Chasseur de Démons, Sororité des Glaces"
+      },
+      "notes": {
+        "name_en": "0-1 Elemental Bear (Only if your muster list includes an Ice Witch)",
+        "name_fr": "0-1 Ours Élémentaire du Kislev (Uniquement si votre liste de mobilisation contient une Sorcière des Glaces)"
+      },
+      "armyComposition": {
+        "kislev": {
+          "category": "rare",
+          "notes": {
+            "name_en": "0-1 Elemental Bear (Only if your muster list includes an Ice Witch)",
+            "name_fr": "0-1 Ours Élémentaire du Kislev (Uniquement si votre liste de mobilisation contient une Sorcière des Glaces)"
+          }
+        }
+      }
+    }
+  ],
+  "mercenaries": [],
+  "allies": []
+}

@@ -6,17 +6,21 @@ const abortFetch = () => {
   controller && controller.abort();
 };
 export const fetcher = ({
-  url,
-  baseUrl = "/",
-  appendJson = true,
-  version,
-  onSuccess,
-  onError,
-}) => {
+                          url,
+                          baseUrl = import.meta.env.BASE_URL,
+                          appendJson = true,
+                          version,
+                          onSuccess,
+                          onError,
+                        }) => {
   controller = new AbortController();
 
+  const resolvedBase =
+    baseUrl === "/" ? import.meta.env.BASE_URL : baseUrl;
+  const cleanUrl = url.replace(/^\/+/, "");
+
   fetch(
-    `${baseUrl}${url}${appendJson ? ".json" : ""}?v=${
+    `${resolvedBase}${cleanUrl}${appendJson ? ".json" : ""}?v=${
       version || import.meta.env.VITE_VERSION
     }`,
     {

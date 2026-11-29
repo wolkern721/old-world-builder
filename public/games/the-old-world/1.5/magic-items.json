@@ -6044,7 +6044,10 @@
       "points": 10,
       "type": "elven-honour",
       "name": "chracian hunter",
-      "armyComposition": ["high-elf-realms", "the-chracian-warhost"],
+      "armyComposition": [
+        "high-elf-realms",
+        "the-chracian-warhost"
+      ],
       "onePerArmy": false
     },
     {
@@ -6087,7 +6090,10 @@
       "points": 0,
       "type": "elven-honour",
       "name": "sea guard",
-      "armyComposition": ["high-elf-realms", "sea-guard-garrison"],
+      "armyComposition": [
+        "high-elf-realms",
+        "sea-guard-garrison"
+      ],
       "onePerArmy": false
     }
   ],
@@ -8797,6 +8803,96 @@
       "type": "incantation-scroll",
       "onePerArmy": false,
       "name": "scroll of righteous smiting"
+    }
+  ],
+  "kislev": [
+    {
+      "name_en": "Axe of Ursun",
+      "name_fr": "Hache d'Ursun",
+      "name": "axe of ursun",
+      "points": 75,
+      "type": "weapon",
+      "onePerArmy": true
+    },
+    {
+      "name_en": "Bow of the Lynsk",
+      "name_fr": "Arc du Lynsk",
+      "name": "bow of the lynsk",
+      "points": 40,
+      "type": "weapon",
+      "onePerArmy": true
+    },
+    {
+      "name_en": "Ursun-Imbued Weapon",
+      "name_fr": "Arme Imprégnée d'Ursun",
+      "name": "ursun-imbued weapon",
+      "points": 35,
+      "type": "weapon",
+      "onePerArmy": true
+    },
+    {
+      "name_en": "Armour of the Bear",
+      "name_fr": "Armure de l'Ours",
+      "name": "armour of the bear",
+      "points": 50,
+      "type": "armor",
+      "onePerArmy": true
+    },
+    {
+      "name_en": "Drape of the Ice Court",
+      "name_fr": "Drapé de la Cour de Givre",
+      "name": "drape of the ice court",
+      "points": 20,
+      "type": "armor-mages",
+      "onePerArmy": true
+    },
+    {
+      "name_en": "Shield of Praag",
+      "name_fr": "Bouclier de Praag",
+      "name": "shield of praag",
+      "points": 25,
+      "type": "armor",
+      "onePerArmy": true
+    },
+    {
+      "name_en": "Pendant of the Gospodars",
+      "name_fr": "Pendentif des Gospodars",
+      "name": "pendant of the gospodars",
+      "points": 20,
+      "type": "talisman",
+      "onePerArmy": true
+    },
+    {
+      "name_en": "Sceptre of the Romanovs",
+      "name_fr": "Sceptre des Romanov",
+      "name": "sceptre of the romanovs",
+      "points": 35,
+      "type": "arcane-item",
+      "onePerArmy": true
+    },
+    {
+      "name_en": "Standard of Erengrad",
+      "name_fr": "Étendard d'Erengrad",
+      "name": "standard of erengrad",
+      "points": 25,
+      "type": "banner",
+      "onePerArmy": true
+    },
+    {
+      "name_en": "Standard of Praag",
+      "name_fr": "Étendard de Praag",
+      "name": "standard of praag",
+      "points": 50,
+      "type": "banner",
+      "onePerArmy": true
+    },
+    {
+      "name_en": "Banner of the Gospodars",
+      "name_fr": "Bannière des Gospodars",
+      "name": "banner of the gospodars",
+      "points": 40,
+      "type": "banner",
+      "onePerArmy": true
     }
   ]
 }

@@ -872,4 +872,10 @@ export const nameMap = {
     name_cn: "Hordes of Chaos",
     name_fr: "Hordes of Chaos",
   },
+  kislev: {
+    name_de: "Kislev",
+    name_en: "Kislev",
+    name_cn: "基斯里夫",
+    name_fr: "Kislev",
+  },
 };

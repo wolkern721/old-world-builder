@@ -4503,6 +4503,89 @@ export const rules = {
       maxPercent: 25,
     },
   },
+  kislev: {
+    characters: {
+      maxPercent: 50,
+      units: [
+        {
+          ids: ["boyard", "ice-witch"],
+          min: 0,
+          max: 1,
+          points: 1000,
+        },
+      ],
+    },
+    core: {
+      minPercent: 25,
+      units: [
+        {
+          ids: ["ungol-horse-archers"],
+          min: 0,
+          max: 1,
+          points: 1000,
+        },
+        {
+          ids: ["veteran-kossars"],
+          min: 0,
+          max: 1,
+          points: 1000,
+        },
+      ],
+    },
+    special: {
+      maxPercent: 50,
+      units: [
+        {
+          ids: ["streltsi"],
+          min: 0,
+          max: 2,
+          points: 1000,
+        },
+        {
+          ids: ["kislev-heavy-chariot"],
+          min: 0,
+          max: 1,
+          points: 1000,
+        },
+        {
+          ids: ["gryphon-legion"],
+          min: 0,
+          max: 1,
+          points: 1000,
+        },
+      ],
+    },
+    rare: {
+      maxPercent: 25,
+      units: [
+        {
+          ids: ["little-grom"],
+          min: 0,
+          max: 1,
+        },
+        {
+          ids: ["elemental-bear"],
+          min: 0,
+          max: 1,
+          requiresType: "characters",
+          requires: ["ice-witch"],
+        },
+      ],
+    },
+    mercenaries: {
+      maxPercent: 20,
+      units: [
+        {
+          ids: ["ogre-bulls"],
+          min: 0,
+          max: 1,
+        },
+      ],
+    },
+    allies: {
+      maxPercent: 25,
+    },
+  },
 };
 
 export const rules15 = {
@@ -5221,6 +5304,89 @@ export const rules15 = {
     },
     mercenaries: { maxPercent: 20 },
     allies: { maxPercent: 25 },
+  },
+  kislev: {
+    characters: {
+      maxPercent: 50,
+      units: [
+        {
+          ids: ["boyard", "ice-witch"],
+          min: 0,
+          max: 1,
+          points: 1000,
+        },
+      ],
+    },
+    core: {
+      minPercent: 25,
+      units: [
+        {
+          ids: ["ungol-horse-archers"],
+          min: 0,
+          max: 1,
+          points: 1000,
+        },
+        {
+          ids: ["veteran-kossars"],
+          min: 0,
+          max: 1,
+          points: 1000,
+        },
+      ],
+    },
+    special: {
+      maxPercent: 50,
+      units: [
+        {
+          ids: ["streltsi"],
+          min: 0,
+          max: 2,
+          points: 1000,
+        },
+        {
+          ids: ["kislev-heavy-chariot"],
+          min: 0,
+          max: 1,
+          points: 1000,
+        },
+        {
+          ids: ["gryphon-legion"],
+          min: 0,
+          max: 1,
+          points: 1000,
+        },
+      ],
+    },
+    rare: {
+      maxPercent: 25,
+      units: [
+        {
+          ids: ["little-grom"],
+          min: 0,
+          max: 1,
+        },
+        {
+          ids: ["elemental-bear"],
+          min: 0,
+          max: 1,
+          requiresType: "characters",
+          requires: ["ice-witch"],
+        },
+      ],
+    },
+    mercenaries: {
+      maxPercent: 20,
+      units: [
+        {
+          ids: ["ogre-bulls"],
+          min: 0,
+          max: 1,
+        },
+      ],
+    },
+    allies: {
+      maxPercent: 25,
+    },
   },
 };
 

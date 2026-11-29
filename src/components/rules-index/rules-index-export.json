@@ -43,7 +43,10 @@
     "url": "special-rules/eshin-infiltration",
     "page": "SK, p. 5"
   },
-  "mob rule": { "url": "special-rules/mob-rule", "page": "RH, p. 14" },
+  "mob rule": {
+    "url": "special-rules/mob-rule",
+    "page": "RH, p. 14"
+  },
   "ancestral grudge": {
     "url": "special-rules/ancestral-grudge",
     "page": "FoF, p. 12"
@@ -112,12 +115,18 @@
     "url": "special-rules/big-guns-know-no-fear",
     "page": "AJ:EoM, p. 29"
   },
-  "brayhorn": { "url": "special-rules/brayhorn", "page": "RH, p. 92" },
+  "brayhorn": {
+    "url": "special-rules/brayhorn",
+    "page": "RH, p. 92"
+  },
   "ancestral fury": {
     "url": "special-rules/ancestral-fury",
     "page": "AJ:DMH, p. 29"
   },
-  "goad beast": { "url": "special-rules/goad-beast", "page": "DE, p. 5" },
+  "goad beast": {
+    "url": "special-rules/goad-beast",
+    "page": "DE, p. 5"
+  },
   "aura of the lady": {
     "url": "special-rules/aura-of-the-lady",
     "page": "FoF, p. 87"
@@ -126,7 +135,10 @@
     "url": "special-rules/cathayan-black-powder",
     "page": "AJ:DotSD, p. 45"
   },
-  "arcane shield": { "url": "special-rules/arcane-shield", "page": "LM, p. 3" },
+  "arcane shield": {
+    "url": "special-rules/arcane-shield",
+    "page": "LM, p. 3"
+  },
   "\"hold the line!\"": {
     "url": "special-rules/hold-the-line",
     "page": "FoF, p. 48"
@@ -143,9 +155,18 @@
     "url": "special-rules/non-combatant",
     "page": "BMGC, p. 37"
   },
-  "guardians": { "url": "special-rules/guardians", "page": "LM, p. 6" },
-  "hidden skaven": { "url": "special-rules/hidden-skaven", "page": "SK, p. 5" },
-  "bull charge": { "url": "special-rules/bull-charge", "page": "OK, p. 3" },
+  "guardians": {
+    "url": "special-rules/guardians",
+    "page": "LM, p. 6"
+  },
+  "hidden skaven": {
+    "url": "special-rules/hidden-skaven",
+    "page": "SK, p. 5"
+  },
+  "bull charge": {
+    "url": "special-rules/bull-charge",
+    "page": "OK, p. 3"
+  },
   "warriors of the field": {
     "url": "special-rules/warriors-of-the-field",
     "page": "AJ:TBotGB, p. 43"
@@ -206,7 +227,10 @@
     "url": "special-rules/mercenary-handgun-drill",
     "page": "AJ:DotSD, p. 45"
   },
-  "oathstone": { "url": "special-rules/oathstone", "page": "FoF, p. 13" },
+  "oathstone": {
+    "url": "special-rules/oathstone",
+    "page": "FoF, p. 13"
+  },
   "master of battle": {
     "url": "special-rules/master-of-battle",
     "page": "FoF, p. 50"
@@ -215,7 +239,9 @@
     "url": "special-rules/shield-of-the-lady",
     "page": "FoF, p. 87"
   },
-  "troubadour of loec": { "url": "special-rules/troubadour-of-loec" },
+  "troubadour of loec": {
+    "url": "special-rules/troubadour-of-loec"
+  },
   "hidden trails": {
     "url": "special-rules/hidden-trails",
     "page": "AJ:HER, p. 29"
@@ -224,7 +250,10 @@
     "url": "special-rules/naval-discipline",
     "page": "FoF, p. 162"
   },
-  "big stabbas": { "url": "special-rules/big-stabbas", "page": "RH, p. 22" },
+  "big stabbas": {
+    "url": "special-rules/big-stabbas",
+    "page": "RH, p. 22"
+  },
   "mastery of the storm winds": {
     "url": "special-rules/mastery-of-the-storm-winds",
     "page": "AJ:AoGC, p. 27"
@@ -245,18 +274,30 @@
     "url": "special-rules/the-spirit-of-kurnous",
     "page": "AJ:WER, p. 29"
   },
-  "gorefeast": { "url": "special-rules/gorefeast", "page": "DoC, p. 7" },
-  "cry of war": { "url": "special-rules/cry-of-war", "page": "DE, p. 6" },
+  "gorefeast": {
+    "url": "special-rules/gorefeast",
+    "page": "DoC, p. 7"
+  },
+  "cry of war": {
+    "url": "special-rules/cry-of-war",
+    "page": "DE, p. 6"
+  },
   "rune of khaine": {
     "url": "special-rules/rune-of-khaine",
     "page": "DE, p. 6"
   },
-  "witchbrew": { "url": "special-rules/witchbrew", "page": "DE, p. 6" },
+  "witchbrew": {
+    "url": "special-rules/witchbrew",
+    "page": "DE, p. 6"
+  },
   "peasant's duty": {
     "url": "special-rules/peasants-duty",
     "page": "FoF, p. 88"
   },
-  "quell panic": { "url": "special-rules/quell-panic", "page": "CD, p. 6" },
+  "quell panic": {
+    "url": "special-rules/quell-panic",
+    "page": "CD, p. 6"
+  },
   "supreme matriarch of nan-gau": {
     "url": "special-rules/supreme-matriarch-of-nan-gau",
     "page": "AJ:AoGC, p. 27"
@@ -309,7 +350,10 @@
     "url": "special-rules/worthy-of-kurnous",
     "page": "AJ:WER, p. 29"
   },
-  "phalanx": { "url": "special-rules/phalanx", "page": "AJ:TWoSF, p. 37" },
+  "phalanx": {
+    "url": "special-rules/phalanx",
+    "page": "AJ:TWoSF, p. 37"
+  },
   "skirmish screen": {
     "url": "special-rules/skirmish-screen",
     "page": "LM, p. 8"
@@ -350,7 +394,10 @@
     "url": "special-rules/bestial-charge",
     "page": "RH, p. 97, AJ:BB, p. 40"
   },
-  "borne aloft": { "url": "special-rules/borne-aloft", "page": "FoF, p. 13" },
+  "borne aloft": {
+    "url": "special-rules/borne-aloft",
+    "page": "FoF, p. 13"
+  },
   "hidden dark elves": {
     "url": "special-rules/hidden-dark-elves",
     "page": "DE, p. 7"
@@ -363,7 +410,10 @@
     "url": "special-rules/hunting-packs",
     "page": "AJ:O&GT, p. 29"
   },
-  "suffer not...": { "url": "special-rules/suffer-not", "page": "FoF, p. 51" },
+  "suffer not...": {
+    "url": "special-rules/suffer-not",
+    "page": "FoF, p. 51"
+  },
   "gun limbers": {
     "url": "special-rules/gun-limbers",
     "page": "AJ:EoM, p. 29"
@@ -376,12 +426,18 @@
     "url": "special-rules/expeditionary-marksmen",
     "page": "AJ:DMH, p. 33"
   },
-  "sacrifice": { "url": "special-rules/sacrifice", "page": "AJ:TMoC, p. 44" },
+  "sacrifice": {
+    "url": "special-rules/sacrifice",
+    "page": "AJ:TMoC, p. 44"
+  },
   "warriors of the wilderness": {
     "url": "special-rules/warriors-of-the-wilderness",
     "page": "AJ:HER, p. 29"
   },
-  "netters": { "url": "special-rules/netters", "page": "RH, p. 25" },
+  "netters": {
+    "url": "special-rules/netters",
+    "page": "RH, p. 25"
+  },
   "warriors of the wind": {
     "url": "special-rules/warriors-of-the-wind",
     "page": "AJ:TBotGB, p. 43"
@@ -390,7 +446,10 @@
     "url": "special-rules/spawn-of-nurgle",
     "page": "RH, p. 66"
   },
-  "storm call": { "url": "spell/storm-call", "page": "RB, p. 326" },
+  "storm call": {
+    "url": "spell/storm-call",
+    "page": "RB, p. 326"
+  },
   "cult of the carrion crow": {
     "url": "special-rules/cult-of-the-carrion-crow",
     "page": "AJ:TRoW, p. 43"
@@ -415,7 +474,10 @@
     "url": "special-rules/prayers-of-sigmar",
     "page": "FoF, p. 52"
   },
-  "king's guard": { "url": "special-rules/kings-guard", "page": "FoF, p. 163" },
+  "king's guard": {
+    "url": "special-rules/kings-guard",
+    "page": "FoF, p. 163"
+  },
   "wrath of the storm": {
     "url": "special-rules/wrath-of-the-storm",
     "page": "AJ:AoGC, p. 27"
@@ -432,7 +494,10 @@
     "url": "special-rules/brazen-wheels",
     "page": "DoC, p. 8"
   },
-  "toad rage": { "url": "special-rules/toad-rage", "page": "LM, p. 11" },
+  "toad rage": {
+    "url": "special-rules/toad-rage",
+    "page": "LM, p. 11"
+  },
   "crown of antlers": {
     "url": "magic-item/crown-of-antlers",
     "page": "AJ:WER, p. 48"
@@ -445,7 +510,10 @@
     "url": "special-rules/magics-of-the-dark-gods",
     "page": "AJ:BB, p. 29"
   },
-  "the hunger": { "url": "special-rules/the-hunger", "page": "VC, p. 6" },
+  "the hunger": {
+    "url": "special-rules/the-hunger",
+    "page": "VC, p. 6"
+  },
   "ancient enemies": {
     "url": "special-rules/ancient-enemies",
     "page": "AJ:WER, p. 33"
@@ -462,15 +530,30 @@
     "url": "special-rules/handgun-drill",
     "page": "AJ:EoM, p. 29"
   },
-  "arise!": { "url": "special-rules/arise", "page": "RH, p. 128" },
-  "on da move": { "url": "special-rules/on-da-move", "page": "AJ:O&GT, p. 29" },
+  "arise!": {
+    "url": "special-rules/arise",
+    "page": "RH, p. 128"
+  },
+  "on da move": {
+    "url": "special-rules/on-da-move",
+    "page": "AJ:O&GT, p. 29"
+  },
   "masterful outriders": {
     "url": "special-rules/masterful-outriders",
     "page": "AJ:TKoK, p. 31"
   },
-  "black lotus": { "url": "special-rules/black-lotus", "page": "DE, p. 7" },
-  "dark venom": { "url": "special-rules/dark-venom", "page": "DE, p. 7" },
-  "manbane": { "url": "special-rules/manbane", "page": "DE, p. 7" },
+  "black lotus": {
+    "url": "special-rules/black-lotus",
+    "page": "DE, p. 7"
+  },
+  "dark venom": {
+    "url": "special-rules/dark-venom",
+    "page": "DE, p. 7"
+  },
+  "manbane": {
+    "url": "special-rules/manbane",
+    "page": "DE, p. 7"
+  },
   "from beneath the sands": {
     "url": "special-rules/from-beneath-the-sands",
     "page": "RH, p. 129"
@@ -518,7 +601,10 @@
     "url": "special-rules/prayers-of-ulric",
     "page": "FoF, p. 53"
   },
-  "dark pawns": { "url": "special-rules/dark-pawns", "page": "AJ:TMoC, p. 45" },
+  "dark pawns": {
+    "url": "special-rules/dark-pawns",
+    "page": "AJ:TMoC, p. 45"
+  },
   "spawn of slaanesh": {
     "url": "special-rules/spawn-of-slaanesh",
     "page": "RH, p. 66"
@@ -559,7 +645,9 @@
     "url": "special-rules/ancient-sorcery",
     "page": "AJ:BB, p. 33"
   },
-  "wight banner": { "url": "special-rules/wight-banner" },
+  "wight banner": {
+    "url": "special-rules/wight-banner"
+  },
   "strike the runes": {
     "url": "special-rules/strike-the-runes",
     "page": "FoF, p. 15"
@@ -571,7 +659,10 @@
     "url": "special-rules/weapon-team-leadership",
     "page": "SK, p. 8"
   },
-  "blood frenzy": { "url": "special-rules/blood-frenzy", "page": "LM, p. 12" },
+  "blood frenzy": {
+    "url": "special-rules/blood-frenzy",
+    "page": "LM, p. 12"
+  },
   "worst among equals": {
     "url": "special-rules/worst-among-equals",
     "page": "AJ:TWoSF, p. 47"
@@ -612,9 +703,18 @@
     "url": "special-rules/enhanced-regeneration",
     "page": "AJ:O&GT, p. 33"
   },
-  "cursed coven": { "url": "special-rules/cursed-coven", "page": "DE, p. 14" },
-  "slime trail": { "url": "special-rules/slime-trail", "page": "DoC, p. 11" },
-  "dark coven": { "url": "special-rules/dark-coven", "page": "AJ:BB, p. 33" },
+  "cursed coven": {
+    "url": "special-rules/cursed-coven",
+    "page": "DE, p. 14"
+  },
+  "slime trail": {
+    "url": "special-rules/slime-trail",
+    "page": "DoC, p. 11"
+  },
+  "dark coven": {
+    "url": "special-rules/dark-coven",
+    "page": "AJ:BB, p. 33"
+  },
   "lumbering destruction": {
     "url": "special-rules/lumbering-destruction",
     "page": "CD, p. 11"
@@ -623,7 +723,10 @@
     "url": "special-rules/from-the-mists",
     "page": "AJ:HER, p. 33"
   },
-  "human form": { "url": "special-rules/human-form", "page": "AJ:AoGC, p. 28" },
+  "human form": {
+    "url": "special-rules/human-form",
+    "page": "AJ:AoGC, p. 28"
+  },
   "deflect shots": {
     "url": "special-rules/deflect-shots",
     "page": "FoF, p. 164"
@@ -640,7 +743,10 @@
     "url": "special-rules/subterranean-ambush",
     "page": "AJ:DMH, p. 33"
   },
-  "forgefire": { "url": "special-rules/forgefire", "page": "FoF, p. 16" },
+  "forgefire": {
+    "url": "special-rules/forgefire",
+    "page": "FoF, p. 16"
+  },
   "the wandering duelists": {
     "url": "special-rules/the-wandering-duelists",
     "page": "AJ:TWoSF, p. 37"
@@ -689,7 +795,9 @@
     "url": "special-rules/targeting-weapon-teams",
     "page": "SK, p. 8"
   },
-  "traps & snares": { "url": "special-rules/traps-and-snares" },
+  "traps & snares": {
+    "url": "special-rules/traps-and-snares"
+  },
   "implacable defence": {
     "url": "special-rules/implacable-defence",
     "page": "VC, p. 9"
@@ -722,7 +830,10 @@
     "url": "special-rules/the-knightly-orders",
     "page": "AJ:EoM, p. 33"
   },
-  "grudgelore": { "url": "special-rules/grudgelore", "page": "AJ:DMH, p. 35" },
+  "grudgelore": {
+    "url": "special-rules/grudgelore",
+    "page": "AJ:DMH, p. 35"
+  },
   "harmonious incantations": {
     "url": "special-rules/harmonious-incantations",
     "page": "AJ:TKoK, p. 35"
@@ -743,7 +854,10 @@
     "url": "special-rules/bound-spirits",
     "page": "VC, p. 12"
   },
-  "pavise": { "url": "special-rules/pavise", "page": "SK, p. 10" },
+  "pavise": {
+    "url": "special-rules/pavise",
+    "page": "SK, p. 10"
+  },
   "ravenous hunger": {
     "url": "special-rules/ravenous-hunger",
     "page": "OK, p. 19"
@@ -752,7 +866,10 @@
     "url": "special-rules/arcane-configuration",
     "page": "LM, p. 13"
   },
-  "dark runes": { "url": "special-rules/dark-runes", "page": "DE, p. 14" },
+  "dark runes": {
+    "url": "special-rules/dark-runes",
+    "page": "DE, p. 14"
+  },
   "stony stare": {
     "url": "special-rules/stony-stare",
     "page": "RH, p. 106, DE, p. 17 & 20"
@@ -761,7 +878,10 @@
     "url": "special-rules/scintillating-sorcery",
     "page": "DoC, p. 20"
   },
-  "cannonade": { "url": "special-rules/cannonade", "page": "CD, p. 11" },
+  "cannonade": {
+    "url": "special-rules/cannonade",
+    "page": "CD, p. 11"
+  },
   "warriors of the white tower": {
     "url": "special-rules/warriors-of-the-white-tower",
     "page": "FoF, p. 164"
@@ -770,7 +890,10 @@
     "url": "special-rules/master-of-ballistics",
     "page": "FoF, p. 54"
   },
-  "ker-splat": { "url": "special-rules/ker-splat", "page": "RH, p. 37" },
+  "ker-splat": {
+    "url": "special-rules/ker-splat",
+    "page": "RH, p. 37"
+  },
   "slayer of daemons": {
     "url": "special-rules/slayer-of-daemons",
     "page": "FoF, p. 17"
@@ -779,7 +902,10 @@
     "url": "special-rules/eternal-taskmaster",
     "page": "RH, p. 130"
   },
-  "handler": { "url": "special-rules/handler", "page": "RH, p. 70" },
+  "handler": {
+    "url": "special-rules/handler",
+    "page": "RH, p. 70"
+  },
   "wilful beast": {
     "url": "special-rules/wilful-beast",
     "page": "DE, p. 19, RH, p. 73"
@@ -792,7 +918,10 @@
     "url": "special-rules/slayer-of-dragons",
     "page": "FoF, p. 17"
   },
-  "skullcracker": { "url": "special-rules/skullcracker", "page": "CD, p. 11" },
+  "skullcracker": {
+    "url": "special-rules/skullcracker",
+    "page": "CD, p. 11"
+  },
   "fanatical zeal": {
     "url": "special-rules/fanatical-zeal",
     "page": "FoF, p. 61"
@@ -837,8 +966,14 @@
     "url": "special-rules/accursed-weapons",
     "page": "VC, p. 13"
   },
-  "ghostsight": { "url": "special-rules/ghostsight", "page": "RH, p. 107" },
-  "ambushers": { "url": "special-rules/ambushers", "page": "RB, p. 166" },
+  "ghostsight": {
+    "url": "special-rules/ghostsight",
+    "page": "RH, p. 107"
+  },
+  "ambushers": {
+    "url": "special-rules/ambushers",
+    "page": "RB, p. 166"
+  },
   "daughters of eternity": {
     "url": "special-rules/daughters-of-eternity",
     "page": "FoF, p. 135"
@@ -879,7 +1014,10 @@
     "url": "special-rules/aura-of-the-fay",
     "page": "AJ:KoB, p. 36"
   },
-  "armour bane": { "url": "special-rules/armour-bane", "page": "RB, p. 166" },
+  "armour bane": {
+    "url": "special-rules/armour-bane",
+    "page": "RB, p. 166"
+  },
   "boldest of the bold": {
     "url": "special-rules/boldest-of-the-bold",
     "page": "AJ:WER, p. 37"
@@ -896,7 +1034,10 @@
     "url": "special-rules/the-terrors-below",
     "page": "AJ:TKoK, p. 35"
   },
-  "soul-eater": { "url": "special-rules/soul-eater", "page": "RH, p. 107" },
+  "soul-eater": {
+    "url": "special-rules/soul-eater",
+    "page": "RH, p. 107"
+  },
   "unstoppable assault": {
     "url": "special-rules/unstoppable-assault",
     "page": "RH, p. 145"
@@ -909,7 +1050,10 @@
     "url": "special-rules/artillery-master",
     "page": "FoF, p. 18"
   },
-  "feel no pain": { "url": "special-rules/feel-no-pain", "page": "FoF, p. 61" },
+  "feel no pain": {
+    "url": "special-rules/feel-no-pain",
+    "page": "FoF, p. 61"
+  },
   "transformation": {
     "url": "special-rules/transformation",
     "page": "AJ:AoGC, p. 28"
@@ -922,7 +1066,10 @@
     "url": "special-rules/warriors-of-nagarythe",
     "page": "FoF, p. 166"
   },
-  "born of fire": { "url": "special-rules/born-of-fire", "page": "CD, p. 12" },
+  "born of fire": {
+    "url": "special-rules/born-of-fire",
+    "page": "CD, p. 12"
+  },
   "jump up & down": {
     "url": "special-rules/jump-up-and-down",
     "page": "RH, p. 38 & 108, OK, p. 17"
@@ -963,7 +1110,10 @@
     "url": "special-rules/knights-of-the-white-wolf",
     "page": "AJ:EoM, p. 33"
   },
-  "abyssal howl": { "url": "special-rules/abyssal-howl", "page": "DE, p. 22" },
+  "abyssal howl": {
+    "url": "special-rules/abyssal-howl",
+    "page": "DE, p. 22"
+  },
   "look-out gnoblar": {
     "url": "special-rules/look-out-gnoblar",
     "page": "OK, p. 24"
@@ -992,7 +1142,9 @@
     "url": "special-rules/blessed-knight",
     "page": "AJ:KoB, p. 37"
   },
-  "safe from harm": { "url": "special-rules/safe-from-harm" },
+  "safe from harm": {
+    "url": "special-rules/safe-from-harm"
+  },
   "soporific musk": {
     "url": "magic-item/soporific-musk",
     "page": "DoC, p. 30"
@@ -1001,8 +1153,14 @@
     "url": "special-rules/leering-spirit",
     "page": "AJ:BB, p. 35"
   },
-  "daemonic": { "url": "special-rules/daemonic", "page": "DoC, p. 32" },
-  "ark of sotek": { "url": "special-rules/ark-of-sotek", "page": "LM, p. 14" },
+  "daemonic": {
+    "url": "special-rules/daemonic",
+    "page": "DoC, p. 32"
+  },
+  "ark of sotek": {
+    "url": "special-rules/ark-of-sotek",
+    "page": "LM, p. 14"
+  },
   "elven reflexes": {
     "url": "special-rules/elven-reflexes",
     "page": "DE, p. 25, FoF, p. 145 & 185"
@@ -1011,8 +1169,14 @@
     "url": "special-rules/commander-of-legions",
     "page": "AJ:TKoK, p. 36"
   },
-  "entrenchment": { "url": "special-rules/entrenchment", "page": "FoF, p. 18" },
-  "soul reaper": { "url": "special-rules/soul-reaper", "page": "RH, p. 146" },
+  "entrenchment": {
+    "url": "special-rules/entrenchment",
+    "page": "FoF, p. 18"
+  },
+  "soul reaper": {
+    "url": "special-rules/soul-reaper",
+    "page": "RH, p. 146"
+  },
   "knights of the blazing sun": {
     "url": "special-rules/knights-of-the-blazing-sun",
     "page": "AJ:EoM, p. 33"
@@ -1049,13 +1213,22 @@
     "url": "special-rules/harmony-of-stone-and-steel",
     "page": "AJ:AoGC, p. 30"
   },
-  "caged fury": { "url": "special-rules/caged-fury", "page": "RH, p. 76" },
-  "'it & run": { "url": "special-rules/it-and-run", "page": "AJ:O&GT, p. 35" },
+  "caged fury": {
+    "url": "special-rules/caged-fury",
+    "page": "RH, p. 76"
+  },
+  "'it & run": {
+    "url": "special-rules/it-and-run",
+    "page": "AJ:O&GT, p. 35"
+  },
   "sons of caledor": {
     "url": "special-rules/sons-of-caledor",
     "page": "FoF, p. 170"
   },
-  "inner circle": { "url": "special-rules/inner-circle", "page": "FoF, p. 65" },
+  "inner circle": {
+    "url": "special-rules/inner-circle",
+    "page": "FoF, p. 65"
+  },
   "sorcerous miasma": {
     "url": "special-rules/sorcerous-miasma",
     "page": "CD, p. 13"
@@ -1088,7 +1261,10 @@
     "url": "special-rules/slithering-serpents",
     "page": "LM, p. 14"
   },
-  "holy fervour": { "url": "special-rules/holy-fervour", "page": "FoF, p. 67" },
+  "holy fervour": {
+    "url": "special-rules/holy-fervour",
+    "page": "FoF, p. 67"
+  },
   "settra does not kneel!": {
     "url": "special-rules/settra-does-not-kneel",
     "page": "AJ:TKoK, p. 36"
@@ -1113,7 +1289,10 @@
     "url": "special-rules/screaming-skulls",
     "page": "RH, p. 147"
   },
-  "quake": { "url": "special-rules/quake", "page": "CD, p. 15" },
+  "quake": {
+    "url": "special-rules/quake",
+    "page": "CD, p. 15"
+  },
   "finest warhorses": {
     "url": "special-rules/finest-warhorses",
     "page": "FoF, p. 107"
@@ -1146,7 +1325,10 @@
     "url": "special-rules/hekartis-blessing",
     "page": "DE, p. 25"
   },
-  "blood greed": { "url": "special-rules/blood-greed", "page": "RH, p. 115" },
+  "blood greed": {
+    "url": "special-rules/blood-greed",
+    "page": "RH, p. 115"
+  },
   "hellcannon misfire table": {
     "url": "special-rules/hellcannon-misfire-table",
     "page": "RH, p. 76"
@@ -1171,8 +1353,14 @@
     "url": "special-rules/tolling-the-bell",
     "page": "SK, p. 15"
   },
-  "bully": { "url": "special-rules/bully", "page": "RH, p. 41" },
-  "\"dig in!\"": { "url": "special-rules/dig-in", "page": "AJ:DMH, p. 40" },
+  "bully": {
+    "url": "special-rules/bully",
+    "page": "RH, p. 41"
+  },
+  "\"dig in!\"": {
+    "url": "special-rules/dig-in",
+    "page": "AJ:DMH, p. 40"
+  },
   "protect da boss": {
     "url": "special-rules/protect-da-boss",
     "page": "AJ:O&GT, p. 37"
@@ -1205,7 +1393,10 @@
     "url": "special-rules/courage-beyond-compare",
     "page": "AJ:WER, p. 38"
   },
-  "great censer": { "url": "special-rules/great-censer", "page": "SK, p. 16" },
+  "great censer": {
+    "url": "special-rules/great-censer",
+    "page": "SK, p. 16"
+  },
   "the sons of ghorros": {
     "url": "special-rules/the-sons-of-ghorros",
     "page": "AJ:BB, p. 37"
@@ -1214,7 +1405,10 @@
     "url": "special-rules/spawn-of-sotek",
     "page": "LM, p. 14"
   },
-  "murderous": { "url": "special-rules/murderous", "page": "DE, p. 25" },
+  "murderous": {
+    "url": "special-rules/murderous",
+    "page": "DE, p. 25"
+  },
   "daemonic locus": {
     "url": "special-rules/daemonic-locus",
     "page": "DoC, p. 32"
@@ -1223,7 +1417,10 @@
     "url": "special-rules/chaos-armour-warriors-of-chaos",
     "page": "RH, p. 81"
   },
-  "slow reload": { "url": "special-rules/slow-reload", "page": "CD, p. 15" },
+  "slow reload": {
+    "url": "special-rules/slow-reload",
+    "page": "CD, p. 15"
+  },
   "wake of fire": {
     "url": "special-rules/wake-of-fire",
     "page": "FoF, p. 175"
@@ -1232,7 +1429,10 @@
     "url": "special-rules/defensive-stance",
     "page": "AJ:AoGC, p. 32"
   },
-  "tree spirit": { "url": "special-rules/tree-spirit", "page": "FoF, p. 145" },
+  "tree spirit": {
+    "url": "special-rules/tree-spirit",
+    "page": "FoF, p. 145"
+  },
   "lance formation": {
     "url": "special-rules/lance-formation",
     "page": "FoF, p. 107"
@@ -1241,16 +1441,34 @@
     "url": "special-rules/symbol-of-might",
     "page": "FoF, p. 67"
   },
-  "venerable": { "url": "special-rules/venerable", "page": "FoF, p. 20" },
+  "venerable": {
+    "url": "special-rules/venerable",
+    "page": "FoF, p. 20"
+  },
   "skulls of the foe": {
     "url": "special-rules/skulls-of-the-foe",
     "page": "RH, p. 147"
   },
-  "blood rage": { "url": "special-rules/blood-rage", "page": "RH, p. 115" },
-  "big 'uns": { "url": "special-rules/big-uns", "page": "RH, p. 45" },
-  "scrying pool": { "url": "special-rules/scrying-pool", "page": "VC, p. 16" },
-  "solar engine": { "url": "special-rules/solar-engine", "page": "LM, p. 14" },
-  "tree whack": { "url": "special-rules/tree-whack", "page": "FoF, p. 145" },
+  "blood rage": {
+    "url": "special-rules/blood-rage",
+    "page": "RH, p. 115"
+  },
+  "big 'uns": {
+    "url": "special-rules/big-uns",
+    "page": "RH, p. 45"
+  },
+  "scrying pool": {
+    "url": "special-rules/scrying-pool",
+    "page": "VC, p. 16"
+  },
+  "solar engine": {
+    "url": "special-rules/solar-engine",
+    "page": "LM, p. 14"
+  },
+  "tree whack": {
+    "url": "special-rules/tree-whack",
+    "page": "FoF, p. 145"
+  },
   "syphoned strength": {
     "url": "special-rules/syphoned-strength",
     "page": "AJ:O&GT, p. 37"
@@ -1271,10 +1489,22 @@
     "url": "special-rules/covenant-of-power",
     "page": "RH, p. 147"
   },
-  "peasantry": { "url": "special-rules/peasantry", "page": "FoF, p. 107" },
-  "bull-gors": { "url": "special-rules/bull-gors", "page": "RH, p. 115" },
-  "close order": { "url": "special-rules/close-order", "page": "RB, p. 167" },
-  "witch bane": { "url": "special-rules/witch-bane", "page": "FoF, p. 67" },
+  "peasantry": {
+    "url": "special-rules/peasantry",
+    "page": "FoF, p. 107"
+  },
+  "bull-gors": {
+    "url": "special-rules/bull-gors",
+    "page": "RH, p. 115"
+  },
+  "close order": {
+    "url": "special-rules/close-order",
+    "page": "RB, p. 167"
+  },
+  "witch bane": {
+    "url": "special-rules/witch-bane",
+    "page": "FoF, p. 67"
+  },
   "untutored arcanist": {
     "url": "special-rules/untutored-arcanist",
     "page": "AJ:KoB, p. 42"
@@ -1287,7 +1517,10 @@
     "url": "special-rules/blizzard-aura",
     "page": "FoF, p. 176"
   },
-  "choppas": { "url": "special-rules/choppas", "page": "RH, p. 45" },
+  "choppas": {
+    "url": "special-rules/choppas",
+    "page": "RH, p. 45"
+  },
   "cathayan cataphracts": {
     "url": "special-rules/cathayan-cataphracts",
     "page": "AJ:AoGC, p. 33"
@@ -1312,8 +1545,14 @@
     "url": "special-rules/infernal-favour",
     "page": "DoC, p. 32"
   },
-  "backstab": { "url": "special-rules/backstab", "page": "CD, p. 20" },
-  "royal guard": { "url": "special-rules/royal-guard", "page": "FoF, p. 23" },
+  "backstab": {
+    "url": "special-rules/backstab",
+    "page": "CD, p. 20"
+  },
+  "royal guard": {
+    "url": "special-rules/royal-guard",
+    "page": "FoF, p. 23"
+  },
   "grand master of the knights panther": {
     "url": "special-rules/grand-master-of-the-knights-panther",
     "page": "AJ:EoM, p. 35"
@@ -1342,7 +1581,10 @@
     "url": "special-rules/thunderous-charge",
     "page": "OK, p. 24"
   },
-  "da boyz": { "url": "special-rules/da-boyz", "page": "RH, p. 45" },
+  "da boyz": {
+    "url": "special-rules/da-boyz",
+    "page": "RH, p. 45"
+  },
   "leader of the pack beastmen": {
     "url": "special-rules/leader-of-the-pack-beastmen",
     "page": "AJ:BB, p. 39"
@@ -1359,7 +1601,10 @@
     "url": "special-rules/gaze-of-the-gods",
     "page": "RH, p. 81 & 116"
   },
-  "drunken": { "url": "special-rules/drunken", "page": "RH, p. 115" },
+  "drunken": {
+    "url": "special-rules/drunken",
+    "page": "RH, p. 115"
+  },
   "champions of chrace": {
     "url": "special-rules/champions-of-chrace",
     "page": "AJ:HER, p. 42"
@@ -1423,7 +1668,10 @@
     "url": "special-rules/woodland-ambush",
     "page": "FoF, p. 145"
   },
-  "zzzzap!": { "url": "special-rules/zzzzap", "page": "SK, p. 17" },
+  "zzzzap!": {
+    "url": "special-rules/zzzzap",
+    "page": "SK, p. 17"
+  },
   "blasphemous tome": {
     "url": "special-rules/blasphemous-tome",
     "page": "VC, p. 17"
@@ -1432,7 +1680,10 @@
     "url": "special-rules/beam-of-chotec",
     "page": "LM, p. 14"
   },
-  "cumbersome": { "url": "special-rules/cumbersome", "page": "RB, p. 167" },
+  "cumbersome": {
+    "url": "special-rules/cumbersome",
+    "page": "RB, p. 167"
+  },
   "fear of elves": {
     "url": "special-rules/fear-of-elves",
     "page": "RH, p. 45"
@@ -1441,8 +1692,14 @@
     "url": "special-rules/endless-malice",
     "page": "AJ:BB, p. 41"
   },
-  "mixed unit": { "url": "special-rules/mixed-unit", "page": "AJ:BB, p. 40" },
-  "blazing body": { "url": "special-rules/blazing-body", "page": "CD, p. 20" },
+  "mixed unit": {
+    "url": "special-rules/mixed-unit",
+    "page": "AJ:BB, p. 40"
+  },
+  "blazing body": {
+    "url": "special-rules/blazing-body",
+    "page": "CD, p. 20"
+  },
   "motherly love": {
     "url": "special-rules/motherly-love",
     "page": "AJ:O&GT, p. 39"
@@ -1451,7 +1708,10 @@
     "url": "special-rules/first-to-the-fray",
     "page": "AJ:DMH, p. 41"
   },
-  "steam power": { "url": "special-rules/steam-power", "page": "FoF, p. 68" },
+  "steam power": {
+    "url": "special-rules/steam-power",
+    "page": "FoF, p. 68"
+  },
   "blessings of asuryan": {
     "url": "special-rules/blessings-of-asuryan",
     "page": "FoF, p. 184"
@@ -1480,12 +1740,18 @@
     "url": "special-rules/abyssal-cloak",
     "page": "AJ:HER, p. 45"
   },
-  "foe render": { "url": "special-rules/foe-render", "page": "RH, p. 115" },
+  "foe render": {
+    "url": "special-rules/foe-render",
+    "page": "RH, p. 115"
+  },
   "marks of chaos": {
     "url": "special-rules/marks-of-chaos",
     "page": "RH, p. 82"
   },
-  "disengage": { "url": "special-rules/disengage", "page": "AJ:AoGC, p. 34" },
+  "disengage": {
+    "url": "special-rules/disengage",
+    "page": "AJ:AoGC, p. 34"
+  },
   "unbound spirits": {
     "url": "special-rules/unbound-spirits",
     "page": "RH, p. 149"
@@ -1506,8 +1772,14 @@
     "url": "special-rules/the-grail-vow",
     "page": "FoF, p. 108"
   },
-  "feed": { "url": "special-rules/feed", "page": "SK, p. 18" },
-  "herdstones": { "url": "special-rules/herdstones", "page": "AJ:BB, p. 43" },
+  "feed": {
+    "url": "special-rules/feed",
+    "page": "SK, p. 18"
+  },
+  "herdstones": {
+    "url": "special-rules/herdstones",
+    "page": "AJ:BB, p. 43"
+  },
   "strategic mastery": {
     "url": "special-rules/strategic-mastery",
     "page": "AJ:EoM, p. 37"
@@ -1516,7 +1788,9 @@
     "url": "special-rules/balefire-brazier",
     "page": "VC, p. 18"
   },
-  "runes of warding": { "url": "special-rules/runes-of-warding" },
+  "runes of warding": {
+    "url": "special-rules/runes-of-warding"
+  },
   "heavenly beacon": {
     "url": "special-rules/heavenly-beacon",
     "page": "AJ:AoGC, p. 35"
@@ -1529,8 +1803,14 @@
     "url": "special-rules/dragon-armour",
     "page": "FoF, p. 184"
   },
-  "detachment": { "url": "special-rules/detachment", "page": "RB, p. 167" },
-  "hellbound": { "url": "special-rules/hellbound", "page": "CD, p. 20" },
+  "detachment": {
+    "url": "special-rules/detachment",
+    "page": "RB, p. 167"
+  },
+  "hellbound": {
+    "url": "special-rules/hellbound",
+    "page": "CD, p. 20"
+  },
   "settra's champion": {
     "url": "special-rules/settras-champion",
     "page": "AJ:TKoK, p. 41"
@@ -1555,7 +1835,10 @@
     "url": "special-rules/mark-of-chaos-undivided",
     "page": "RH, p. 82 & 116"
   },
-  "primal fury": { "url": "special-rules/primal-fury", "page": "RH, p. 116" },
+  "primal fury": {
+    "url": "special-rules/primal-fury",
+    "page": "RH, p. 116"
+  },
   "daemon of nurgle": {
     "url": "special-rules/daemon-of-nurgle",
     "page": "DoC, p. 33"
@@ -1588,28 +1871,46 @@
     "url": "special-rules/mark-of-khorne",
     "page": "RH, p. 82"
   },
-  "stampede": { "url": "special-rules/stampede", "page": "CD, p. 20" },
+  "stampede": {
+    "url": "special-rules/stampede",
+    "page": "CD, p. 20"
+  },
   "bonegrinder giant attacks": {
     "url": "special-rules/bonegrinder-giant-attacks",
     "page": "AJ:O&GT, p. 42"
   },
-  "implacable": { "url": "special-rules/implacable", "page": "AJ:AoGC, p. 36" },
+  "implacable": {
+    "url": "special-rules/implacable",
+    "page": "AJ:AoGC, p. 36"
+  },
   "forming the lance": {
     "url": "special-rules/forming-the-lance",
     "page": "FoF, p. 110"
   },
-  "zealot": { "url": "special-rules/zealot", "page": "AJ:EoM, p. 38" },
-  "two heads": { "url": "special-rules/two-heads", "page": "FoF, p. 70" },
+  "zealot": {
+    "url": "special-rules/zealot",
+    "page": "AJ:EoM, p. 38"
+  },
+  "two heads": {
+    "url": "special-rules/two-heads",
+    "page": "FoF, p. 70"
+  },
   "prayer of the damned": {
     "url": "special-rules/prayer-of-the-damned",
     "page": "AJ:EoM, p. 38"
   },
-  "\"fight me!\"": { "url": "special-rules/fight-me", "page": "FoF, p. 27" },
+  "\"fight me!\"": {
+    "url": "special-rules/fight-me",
+    "page": "FoF, p. 27"
+  },
   "arrows of asaph": {
     "url": "special-rules/arrows-of-asaph",
     "page": "RH, p. 153"
   },
-  "ignore panic": { "url": "special-rules/ignore-panic", "page": "RH, p. 46" },
+  "ignore panic": {
+    "url": "special-rules/ignore-panic",
+    "page": "RH, p. 46"
+  },
   "dragged along": {
     "url": "special-rules/dragged-along",
     "page": "RB, p. 167"
@@ -1630,7 +1931,10 @@
     "url": "special-rules/stone-shaper",
     "page": "AJ:TKoK, p. 42"
   },
-  "drilled": { "url": "special-rules/drilled", "page": "RB, p. 167" },
+  "drilled": {
+    "url": "special-rules/drilled",
+    "page": "RB, p. 167"
+  },
   "crush underfoot": {
     "url": "special-rules/crush-underfoot",
     "page": "AJ:O&GT, p. 43"
@@ -1663,7 +1967,10 @@
     "url": "special-rules/mark-of-nurgle",
     "page": "RH, p. 82"
   },
-  "aquatic": { "url": "special-rules/aquatic", "page": "LM, p. 20" },
+  "aquatic": {
+    "url": "special-rules/aquatic",
+    "page": "LM, p. 20"
+  },
   "quell impetuosity": {
     "url": "special-rules/quell-impetuosity",
     "page": "RH, p. 46"
@@ -1676,13 +1983,22 @@
     "url": "special-rules/terracotta-sentinel",
     "page": "AJ:AoGC, p. 37"
   },
-  "helblaster": { "url": "special-rules/helblaster", "page": "FoF, p. 72" },
-  "dive bomb": { "url": "special-rules/dive-bomb", "page": "FoF, p. 28" },
+  "helblaster": {
+    "url": "special-rules/helblaster",
+    "page": "FoF, p. 72"
+  },
+  "dive bomb": {
+    "url": "special-rules/dive-bomb",
+    "page": "FoF, p. 28"
+  },
   "beast handlers": {
     "url": "special-rules/beast-handlers",
     "page": "LM, p. 20"
   },
-  "hit & run": { "url": "special-rules/hit-and-run", "page": "AJ:DMH, p. 44" },
+  "hit & run": {
+    "url": "special-rules/hit-and-run",
+    "page": "AJ:DMH, p. 44"
+  },
   "mark of slaanesh": {
     "url": "special-rules/mark-of-slaanesh",
     "page": "RH, p. 82"
@@ -1699,12 +2015,18 @@
     "url": "special-rules/carrion-feeders",
     "page": "VC, p. 20"
   },
-  "ethereal": { "url": "special-rules/ethereal", "page": "RB, p. 167" },
+  "ethereal": {
+    "url": "special-rules/ethereal",
+    "page": "RB, p. 167"
+  },
   "guardians of the temple": {
     "url": "special-rules/guardians-of-the-temple",
     "page": "AJ:EoM, p. 39"
   },
-  "helstorm": { "url": "special-rules/helstorm", "page": "FoF, p. 73" },
+  "helstorm": {
+    "url": "special-rules/helstorm",
+    "page": "FoF, p. 73"
+  },
   "lightning strike": {
     "url": "special-rules/lightning-strike",
     "page": "SK, p. 19"
@@ -1729,10 +2051,22 @@
     "url": "special-rules/bugmans-cart",
     "page": "AJ:DMH, p. 45"
   },
-  "waaagh!": { "url": "special-rules/waaagh", "page": "RH, p. 46" },
-  "bombing run": { "url": "special-rules/bombing-run", "page": "FoF, p. 29" },
-  "infested": { "url": "special-rules/infested", "page": "VC, p. 21" },
-  "cold blooded": { "url": "special-rules/cold-blooded", "page": "LM, p. 20" },
+  "waaagh!": {
+    "url": "special-rules/waaagh",
+    "page": "RH, p. 46"
+  },
+  "bombing run": {
+    "url": "special-rules/bombing-run",
+    "page": "FoF, p. 29"
+  },
+  "infested": {
+    "url": "special-rules/infested",
+    "page": "VC, p. 21"
+  },
+  "cold blooded": {
+    "url": "special-rules/cold-blooded",
+    "page": "LM, p. 20"
+  },
   "mark of tzeentch": {
     "url": "special-rules/mark-of-tzeentch",
     "page": "RH, p. 82"
@@ -1745,12 +2079,18 @@
     "url": "special-rules/obsidian-sentinel",
     "page": "AJ:AoGC, p. 37"
   },
-  "evasive": { "url": "special-rules/evasive", "page": "RB, p. 168" },
+  "evasive": {
+    "url": "special-rules/evasive",
+    "page": "RB, p. 168"
+  },
   "lileath's blessing": {
     "url": "special-rules/lileaths-blessing",
     "page": "FoF, p. 185"
   },
-  "dry as dust": { "url": "special-rules/dry-as-dust", "page": "RH, p. 153" },
+  "dry as dust": {
+    "url": "special-rules/dry-as-dust",
+    "page": "RH, p. 153"
+  },
   "crushing weight": {
     "url": "special-rules/crushing-weight",
     "page": "AJ:EoM, p. 42"
@@ -1759,8 +2099,14 @@
     "url": "special-rules/poisoned-wind",
     "page": "SK, p. 23"
   },
-  "deathblow": { "url": "special-rules/deathblow", "page": "FoF, p. 39" },
-  "scurry away": { "url": "special-rules/scurry-away", "page": "SK, p. 23" },
+  "deathblow": {
+    "url": "special-rules/deathblow",
+    "page": "FoF, p. 39"
+  },
+  "scurry away": {
+    "url": "special-rules/scurry-away",
+    "page": "SK, p. 23"
+  },
   "miner's cart": {
     "url": "special-rules/miners-cart",
     "page": "AJ:DMH, p. 45"
@@ -1769,17 +2115,27 @@
     "url": "special-rules/granite-sentinel",
     "page": "AJ:AoGC, p. 37"
   },
-  "drop rocks": { "url": "special-rules/drop-rocks", "page": "LM, p. 20" },
+  "drop rocks": {
+    "url": "special-rules/drop-rocks",
+    "page": "LM, p. 20"
+  },
   "extra attacks": {
     "url": "special-rules/extra-attacks",
     "page": "RB, p. 168"
   },
-  "lion cloak": { "url": "special-rules/lion-cloak", "page": "FoF, p. 185" },
+  "lion cloak": {
+    "url": "special-rules/lion-cloak",
+    "page": "FoF, p. 185"
+  },
   "stable firing platform": {
     "url": "special-rules/stable-firing-platform",
-    "page": "AJ:EoM, p. 42"
+    "page": "AJ: Kislev",
+    "description": "Les armes à projectile de l'équipage gagnent la règle Tir Rapide"
   },
-  "warpaint": { "url": "special-rules/warpaint", "page": "RH, p. 46" },
+  "warpaint": {
+    "url": "special-rules/warpaint",
+    "page": "RH, p. 46"
+  },
   "favour of the gods": {
     "url": "magic-item/favour-of-the-gods",
     "page": "RH, p. 80"
@@ -1792,7 +2148,10 @@
     "url": "special-rules/casualty-removal",
     "page": "FoF, p. 111"
   },
-  "bestial fury": { "url": "special-rules/bestial-fury", "page": "VC, p. 22" },
+  "bestial fury": {
+    "url": "special-rules/bestial-fury",
+    "page": "VC, p. 22"
+  },
   "whirling doom": {
     "url": "special-rules/whirling-doom",
     "page": "AJ:DMH, p. 46"
@@ -1817,7 +2176,10 @@
     "url": "special-rules/dwarf-crafted",
     "page": "FoF, p. 39"
   },
-  "khopesh": { "url": "special-rules/khopesh", "page": "RH, p. 154" },
+  "khopesh": {
+    "url": "special-rules/khopesh",
+    "page": "RH, p. 154"
+  },
   "scurrying masses": {
     "url": "special-rules/scurrying-masses",
     "page": "SK, p. 23"
@@ -1826,7 +2188,10 @@
     "url": "special-rules/obsidian-blades",
     "page": "LM, p. 20"
   },
-  "fast cavalry": { "url": "special-rules/fast-cavalry", "page": "RB, p. 168" },
+  "fast cavalry": {
+    "url": "special-rules/fast-cavalry",
+    "page": "RB, p. 168"
+  },
   "dark vitality": {
     "url": "special-rules/dark-vitality",
     "page": "VC, p. 27"
@@ -1835,12 +2200,18 @@
     "url": "special-rules/valour-of-ages",
     "page": "FoF, p. 185"
   },
-  "vomit": { "url": "special-rules/vomit", "page": "AJ:O&GT, p. 43" },
+  "vomit": {
+    "url": "special-rules/vomit",
+    "page": "AJ:O&GT, p. 43"
+  },
   "verminous valour": {
     "url": "special-rules/verminous-valour",
     "page": "SK, p. 23"
   },
-  "wallop": { "url": "special-rules/wallop", "page": "AJ:O&GT, p. 43" },
+  "wallop": {
+    "url": "special-rules/wallop",
+    "page": "AJ:O&GT, p. 43"
+  },
   "necromantic undead": {
     "url": "special-rules/necromantic-undead",
     "page": "VC, p. 27"
@@ -1857,7 +2228,10 @@
     "url": "special-rules/gromril-armour",
     "page": "FoF, p. 39"
   },
-  "fear": { "url": "special-rules/fear", "page": "RB, p. 168" },
+  "fear": {
+    "url": "special-rules/fear",
+    "page": "RB, p. 168"
+  },
   "wailing spirits": {
     "url": "special-rules/wailing-spirits",
     "page": "AJ:AoGC, p. 39"
@@ -1917,22 +2291,34 @@
     "url": "special-rules/steeds-of-darkness",
     "page": "AJ:WoC, p. 33"
   },
-  "fire & flee": { "url": "special-rules/fire-and-flee", "page": "RB, p. 169" },
+  "fire & flee": {
+    "url": "special-rules/fire-and-flee",
+    "page": "RB, p. 169"
+  },
   "the shadow grows": {
     "url": "special-rules/the-shadow-grows",
     "page": "AJ:WoC, p. 33, AJ:TMoC, p. 43"
   },
-  "rune lore": { "url": "special-rules/rune-lore", "page": "FoF, p. 39" },
+  "rune lore": {
+    "url": "special-rules/rune-lore",
+    "page": "FoF, p. 39"
+  },
   "mercenary crew": {
     "url": "special-rules/mercenary-crew",
     "page": "AJ:AoGC, p. 41"
   },
-  "first charge": { "url": "special-rules/first-charge", "page": "RB, p. 169" },
+  "first charge": {
+    "url": "special-rules/first-charge",
+    "page": "RB, p. 169"
+  },
   "celestial forged armour": {
     "url": "special-rules/celestial-forged-armour-x",
     "page": "AJ:AoGC, p. 45, AJ:TBotGB, p. 48"
   },
-  "chainmaker": { "url": "special-rules/chainmaker", "page": "AJ:WoC, p. 35" },
+  "chainmaker": {
+    "url": "special-rules/chainmaker",
+    "page": "AJ:WoC, p. 35"
+  },
   "commander & captain": {
     "url": "special-rules/commander-and-captain",
     "page": "AJ:WoC, p. 35"
@@ -1953,12 +2339,18 @@
     "url": "special-rules/will-of-the-dragons",
     "page": "AJ:AoGC, p. 45, AJ:TBotGB, p. 48"
   },
-  "flammable": { "url": "special-rules/flammable", "page": "RB, p. 169" },
+  "flammable": {
+    "url": "special-rules/flammable",
+    "page": "RB, p. 169"
+  },
   "breath of change": {
     "url": "special-rules/breath-of-change",
     "page": "AJ:WoC, p. 36"
   },
-  "fly": { "url": "special-rules/fly", "page": "RB, p. 170" },
+  "fly": {
+    "url": "special-rules/fly",
+    "page": "RB, p. 170"
+  },
   "spirit of galrauch": {
     "url": "special-rules/spirit-of-galrauch",
     "page": "AJ:WoC, p. 37"
@@ -1971,7 +2363,10 @@
     "url": "special-rules/relentless-warriors",
     "page": "AJ:WoC, p. 39"
   },
-  "frenzy": { "url": "special-rules/frenzy", "page": "RB, p. 170" },
+  "frenzy": {
+    "url": "special-rules/frenzy",
+    "page": "RB, p. 170"
+  },
   "furious charge": {
     "url": "special-rules/furious-charge",
     "page": "RB, p. 171"
@@ -1984,17 +2379,26 @@
     "url": "special-rules/cursed-by-the-gods",
     "page": "AJ:WoC, p. 43"
   },
-  "hatred": { "url": "special-rules/hatred", "page": "RB, p. 171" },
+  "hatred": {
+    "url": "special-rules/hatred",
+    "page": "RB, p. 171"
+  },
   "explosive demise": {
     "url": "special-rules/explosive-demise",
     "page": "AJ:WoC, p. 44"
   },
-  "horde": { "url": "special-rules/horde", "page": "RB, p. 171" },
+  "horde": {
+    "url": "special-rules/horde",
+    "page": "RB, p. 171"
+  },
   "gigantic spawn of khorne": {
     "url": "special-rules/gigantic-spawn-of-khorne",
     "page": "AJ:WoC, p. 43"
   },
-  "howdah": { "url": "special-rules/howdah", "page": "RB, p. 171" },
+  "howdah": {
+    "url": "special-rules/howdah",
+    "page": "RB, p. 171"
+  },
   "gigantic spawn of nurgle": {
     "url": "special-rules/gigantic-spawn-of-nurgle",
     "page": "AJ:WoC, p. 43"
@@ -2023,12 +2427,30 @@
     "url": "special-rules/gigantic-spawn-of-tzeentch",
     "page": "AJ:WoC, p. 43"
   },
-  "impact hits": { "url": "special-rules/impact-hits", "page": "RB, p. 172" },
-  "impetuous": { "url": "special-rules/impetuous", "page": "RB, p. 172" },
-  "killing blow": { "url": "special-rules/killing-blow", "page": "RB, p. 172" },
-  "large target": { "url": "special-rules/large-target", "page": "RB, p. 172" },
-  "levies": { "url": "special-rules/levies", "page": "RB, p. 172" },
-  "loner": { "url": "special-rules/loner", "page": "RB, p. 172" },
+  "impact hits": {
+    "url": "special-rules/impact-hits",
+    "page": "RB, p. 172"
+  },
+  "impetuous": {
+    "url": "special-rules/impetuous",
+    "page": "RB, p. 172"
+  },
+  "killing blow": {
+    "url": "special-rules/killing-blow",
+    "page": "RB, p. 172"
+  },
+  "large target": {
+    "url": "special-rules/large-target",
+    "page": "RB, p. 172"
+  },
+  "levies": {
+    "url": "special-rules/levies",
+    "page": "RB, p. 172"
+  },
+  "loner": {
+    "url": "special-rules/loner",
+    "page": "RB, p. 172"
+  },
   "magical attacks": {
     "url": "special-rules/magical-attacks",
     "page": "RB, p. 172"
@@ -2037,7 +2459,10 @@
     "url": "special-rules/magic-resistance",
     "page": "RB, p. 173"
   },
-  "mercenaries": { "url": "special-rules/mercenaries", "page": "RB, p. 173" },
+  "mercenaries": {
+    "url": "special-rules/mercenaries",
+    "page": "RB, p. 173"
+  },
   "monster handlers": {
     "url": "special-rules/monster-handlers",
     "page": "RB, p. 173"
@@ -2046,7 +2471,10 @@
     "url": "special-rules/monster-slayer",
     "page": "RB, p. 173"
   },
-  "motley crew": { "url": "special-rules/motley-crew", "page": "RB, p. 174" },
+  "motley crew": {
+    "url": "special-rules/motley-crew",
+    "page": "RB, p. 174"
+  },
   "move & shoot": {
     "url": "special-rules/move-and-shoot",
     "page": "RB, p. 174"
@@ -2067,14 +2495,26 @@
     "url": "special-rules/multiple-wounds",
     "page": "RB, p. 175"
   },
-  "open order": { "url": "special-rules/open-order", "page": "RB, p. 175" },
+  "open order": {
+    "url": "special-rules/open-order",
+    "page": "RB, p. 175"
+  },
   "poisoned attacks": {
     "url": "special-rules/poisoned-attacks",
     "page": "RB, p. 175"
   },
-  "ponderous": { "url": "special-rules/ponderous", "page": "RB, p. 175" },
-  "quick shot": { "url": "special-rules/quick-shot", "page": "RB, p. 175" },
-  "rallying cry": { "url": "special-rules/rallying-cry", "page": "RB, p. 175" },
+  "ponderous": {
+    "url": "special-rules/ponderous",
+    "page": "RB, p. 175"
+  },
+  "quick shot": {
+    "url": "special-rules/quick-shot",
+    "page": "RB, p. 175"
+  },
+  "rallying cry": {
+    "url": "special-rules/rallying-cry",
+    "page": "RB, p. 175"
+  },
   "random attacks": {
     "url": "special-rules/random-attacks",
     "page": "RB, p. 176"
@@ -2083,7 +2523,10 @@
     "url": "special-rules/random-movement",
     "page": "RB, p. 176"
   },
-  "regeneration": { "url": "special-rules/regeneration", "page": "RB, p. 176" },
+  "regeneration": {
+    "url": "special-rules/regeneration",
+    "page": "RB, p. 176"
+  },
   "regimental unit": {
     "url": "special-rules/regimental-unit",
     "page": "RB, p. 176"
@@ -2092,29 +2535,86 @@
     "url": "special-rules/requires-two-hands",
     "page": "RB, p. 176"
   },
-  "reserve move": { "url": "special-rules/reserve-move", "page": "RB, p. 177" },
-  "scouts": { "url": "special-rules/scouts", "page": "RB, p. 177" },
-  "shieldwall": { "url": "special-rules/shieldwall", "page": "RB, p. 177" },
-  "skirmishers": { "url": "special-rules/skirmishers", "page": "RB, p. 177" },
+  "reserve move": {
+    "url": "special-rules/reserve-move",
+    "page": "RB, p. 177"
+  },
+  "scouts": {
+    "url": "special-rules/scouts",
+    "page": "RB, p. 177"
+  },
+  "shieldwall": {
+    "url": "special-rules/shieldwall",
+    "page": "RB, p. 177"
+  },
+  "skirmishers": {
+    "url": "special-rules/skirmishers",
+    "page": "RB, p. 177"
+  },
   "stomp attacks": {
     "url": "special-rules/stomp-attacks",
     "page": "RB, p. 177"
   },
-  "strike first": { "url": "special-rules/strike-first", "page": "RB, p. 177" },
-  "strike last": { "url": "special-rules/strike-last", "page": "RB, p. 178" },
-  "stubborn": { "url": "special-rules/stubborn", "page": "RB, p. 178" },
-  "stupidity": { "url": "special-rules/stupidity", "page": "RB, p. 178" },
-  "swiftstride": { "url": "special-rules/swiftstride", "page": "RB, p. 178" },
-  "terror": { "url": "special-rules/terror", "page": "RB, p. 179" },
-  "timmm-berrr!": { "url": "special-rules/timmm-berrr", "page": "RB, p. 179" },
-  "unbreakable": { "url": "special-rules/unbreakable", "page": "RB, p. 179" },
-  "unstable": { "url": "special-rules/unstable", "page": "RB, p. 180" },
-  "vanguard": { "url": "special-rules/vanguard", "page": "RB, p. 180" },
-  "veteran": { "url": "special-rules/veteran", "page": "RB, p. 180" },
-  "volley fire": { "url": "special-rules/volley-fire", "page": "RB, p. 180" },
-  "warband": { "url": "special-rules/warband", "page": "RB, p. 180" },
-  "warp-spawned": { "url": "special-rules/warp-spawned", "page": "RB, p. 180" },
-  "blowpipe": { "url": "weapons-of-war/blowpipe", "page": "LM, p. 4 & 7" },
+  "strike first": {
+    "url": "special-rules/strike-first",
+    "page": "RB, p. 177"
+  },
+  "strike last": {
+    "url": "special-rules/strike-last",
+    "page": "RB, p. 178"
+  },
+  "stubborn": {
+    "url": "special-rules/stubborn",
+    "page": "RB, p. 178"
+  },
+  "stupidity": {
+    "url": "special-rules/stupidity",
+    "page": "RB, p. 178"
+  },
+  "swiftstride": {
+    "url": "special-rules/swiftstride",
+    "page": "RB, p. 178"
+  },
+  "terror": {
+    "url": "special-rules/terror",
+    "page": "RB, p. 179"
+  },
+  "timmm-berrr!": {
+    "url": "special-rules/timmm-berrr",
+    "page": "RB, p. 179"
+  },
+  "unbreakable": {
+    "url": "special-rules/unbreakable",
+    "page": "RB, p. 179"
+  },
+  "unstable": {
+    "url": "special-rules/unstable",
+    "page": "RB, p. 180"
+  },
+  "vanguard": {
+    "url": "special-rules/vanguard",
+    "page": "RB, p. 180"
+  },
+  "veteran": {
+    "url": "special-rules/veteran",
+    "page": "RB, p. 180"
+  },
+  "volley fire": {
+    "url": "special-rules/volley-fire",
+    "page": "RB, p. 180"
+  },
+  "warband": {
+    "url": "special-rules/warband",
+    "page": "RB, p. 180"
+  },
+  "warp-spawned": {
+    "url": "special-rules/warp-spawned",
+    "page": "RB, p. 180"
+  },
+  "blowpipe": {
+    "url": "weapons-of-war/blowpipe",
+    "page": "LM, p. 4 & 7"
+  },
   "blessed triptych": {
     "url": "weapons-of-war/blessed-triptych",
     "page": "FoF, p. 92, AJ:KoB, p. 43"
@@ -2131,7 +2631,10 @@
     "url": "weapons-of-war/grisly-totem",
     "page": "AJ:BB, p. 35"
   },
-  "braystaff": { "url": "weapons-of-war/braystaff", "page": "RH, p. 93" },
+  "braystaff": {
+    "url": "weapons-of-war/braystaff",
+    "page": "RH, p. 93"
+  },
   "huge oaken fists": {
     "url": "weapons-of-war/huge-oaken-fists",
     "page": "AJ:TRoB, p. 42, AJ:TRoB, p. 43"
@@ -2152,7 +2655,10 @@
     "url": "weapons-of-war/sacrificial-dagger",
     "page": "AJ:TMoC, p. 44"
   },
-  "bloodflail": { "url": "weapons-of-war/bloodflail", "page": "DoC, p. 3" },
+  "bloodflail": {
+    "url": "weapons-of-war/bloodflail",
+    "page": "DoC, p. 3"
+  },
   "blunderbuss": {
     "url": "weapons-of-war/blunderbuss",
     "page": "AJ:KoB, p. 44, AJ:EoM, p. 43"
@@ -2213,7 +2719,10 @@
     "url": "weapons-of-war/spear-of-loec",
     "page": "FoF, p. 122"
   },
-  "greatbow": { "url": "weapons-of-war/greatbow", "page": "RH, p. 135" },
+  "greatbow": {
+    "url": "weapons-of-war/greatbow",
+    "page": "RH, p. 135"
+  },
   "filth-encrusted claws": {
     "url": "weapons-of-war/filth-encrusted-claws",
     "page": "VC, p. 11"
@@ -2230,7 +2739,10 @@
     "url": "weapons-of-war/polearm",
     "page": "FoF, p. 92, AJ:KoB, p. 43"
   },
-  "huge gob": { "url": "weapons-of-war/huge-gob", "page": "RH, p. 27 & 32" },
+  "huge gob": {
+    "url": "weapons-of-war/huge-gob",
+    "page": "RH, p. 27 & 32"
+  },
   "slythey tongue": {
     "url": "weapons-of-war/slythey-tongue",
     "page": "RH, p. 105"
@@ -2271,12 +2783,18 @@
     "url": "weapons-of-war/trampling-hooves",
     "page": "CD, p. 12"
   },
-  "great axe": { "url": "weapons-of-war/great-axe", "page": "DoC, p. 3" },
+  "great axe": {
+    "url": "weapons-of-war/great-axe",
+    "page": "DoC, p. 3"
+  },
   "fumes of contagion": {
     "url": "weapons-of-war/fumes-of-contagion",
     "page": "RH, p. 74, AJ:WoC, p. 37"
   },
-  "rivet gun": { "url": "weapons-of-war/rivet-gun", "page": "AJ:DMH, p. 39" },
+  "rivet gun": {
+    "url": "weapons-of-war/rivet-gun",
+    "page": "AJ:DMH, p. 39"
+  },
   "bonegrinder giant's club": {
     "url": "weapons-of-war/bonegrinder-giants-club",
     "page": "AJ:O&GT, p. 42"
@@ -2289,8 +2807,14 @@
     "url": "weapons-of-war/fiery-breath-lizardmen",
     "page": "LM, p. 9"
   },
-  "massive gob": { "url": "weapons-of-war/massive-gob", "page": "RH, p. 20" },
-  "bombard": { "url": "weapons-of-war/bombard", "page": "AJ:KoB, p. 45" },
+  "massive gob": {
+    "url": "weapons-of-war/massive-gob",
+    "page": "RH, p. 20"
+  },
+  "bombard": {
+    "url": "weapons-of-war/bombard",
+    "page": "AJ:KoB, p. 45"
+  },
   "har ganeth greatsword": {
     "url": "weapons-of-war/har-ganeth-greatsword",
     "page": "DE, p. 11"
@@ -2307,8 +2831,14 @@
     "url": "weapons-of-war/serrated-maw",
     "page": "DE, p. 18, FoF, p. 70, 100, 138, 139, 173 & 177"
   },
-  "razor barbs": { "url": "weapons-of-war/razor-barbs", "page": "LM, p. 9" },
-  "drakegun": { "url": "weapons-of-war/drakegun", "page": "FoF, p. 24" },
+  "razor barbs": {
+    "url": "weapons-of-war/razor-barbs",
+    "page": "LM, p. 9"
+  },
+  "drakegun": {
+    "url": "weapons-of-war/drakegun",
+    "page": "FoF, p. 24"
+  },
   "horns of stone": {
     "url": "weapons-of-war/horns-of-stone",
     "page": "OK, p. 7 & 15"
@@ -2337,8 +2867,14 @@
     "url": "weapons-of-war/sky-lantern-bombs",
     "page": "AJ:AoGC, p. 35"
   },
-  "goring horns": { "url": "weapons-of-war/goring-horns", "page": "CD, p. 12" },
-  "long rifle": { "url": "weapons-of-war/long-rifle", "page": "AJ:EoM, p. 40" },
+  "goring horns": {
+    "url": "weapons-of-war/goring-horns",
+    "page": "CD, p. 12"
+  },
+  "long rifle": {
+    "url": "weapons-of-war/long-rifle",
+    "page": "AJ:EoM, p. 40"
+  },
   "eagle-eye bolt thrower": {
     "url": "weapons-of-war/eagle-eye-bolt-thrower",
     "page": "FoF, p. 172"
@@ -2367,7 +2903,10 @@
     "url": "weapons-of-war/briny-breath",
     "page": "AJ:HER, p. 45"
   },
-  "oaken fists": { "url": "weapons-of-war/oaken-fists", "page": "FoF, p. 124" },
+  "oaken fists": {
+    "url": "weapons-of-war/oaken-fists",
+    "page": "FoF, p. 124"
+  },
   "ravager harpoon": {
     "url": "weapons-of-war/ravager-harpoon",
     "page": "DE, p. 16"
@@ -2419,12 +2958,18 @@
     "troopType": "WM",
     "page": "AJ:DMH, p. 46"
   },
-  "mace tail": { "url": "weapons-of-war/mace-tail", "page": "CD, p. 13" },
+  "mace tail": {
+    "url": "weapons-of-war/mace-tail",
+    "page": "CD, p. 13"
+  },
   "pestilential breath": {
     "url": "weapons-of-war/pestilential-breath",
     "page": "VC, p. 20"
   },
-  "doom-flayer": { "url": "weapons-of-war/doom-flayer", "page": "SK, p. 9" },
+  "doom-flayer": {
+    "url": "weapons-of-war/doom-flayer",
+    "page": "SK, p. 9"
+  },
   "great tusks": {
     "url": "weapons-of-war/great-tusks",
     "page": "OK, p. 7 & 16"
@@ -2488,8 +3033,14 @@
     "url": "weapons-of-war/acidic-vomit",
     "page": "RH, p. 106"
   },
-  "fiend tail": { "url": "weapons-of-war/fiend-tail", "page": "RH, p. 75" },
-  "hand weapon": { "url": "weapons-of-war/hand-weapon", "page": "RB, p. 213" },
+  "fiend tail": {
+    "url": "weapons-of-war/fiend-tail",
+    "page": "RH, p. 75"
+  },
+  "hand weapon": {
+    "url": "weapons-of-war/hand-weapon",
+    "page": "RB, p. 213"
+  },
   "defensive stakes": {
     "url": "weapons-of-war/defensive-stakes",
     "page": "FoF, p. 93"
@@ -2561,7 +3112,10 @@
     "troopType": "WM",
     "page": "FoF, p. 101"
   },
-  "hurl attack": { "url": "weapons-of-war/hurl-attack", "page": "RH, p. 107" },
+  "hurl attack": {
+    "url": "weapons-of-war/hurl-attack",
+    "page": "RH, p. 107"
+  },
   "ball & chain": {
     "url": "weapons-of-war/ball-and-chain",
     "page": "AJ:EoM, p. 40"
@@ -2574,7 +3128,10 @@
     "url": "weapons-of-war/poisoned-wind-mortar",
     "page": "SK, p. 9"
   },
-  "doomfire": { "url": "weapons-of-war/doomfire", "page": "RH, p. 76" },
+  "doomfire": {
+    "url": "weapons-of-war/doomfire",
+    "page": "RH, p. 76"
+  },
   "slashing talons lizardmen": {
     "url": "weapons-of-war/slashing-talons-lizardmen",
     "page": "LM, p. 12"
@@ -2626,13 +3183,22 @@
     "url": "weapons-of-war/great-blade",
     "page": "AJ:AoGC, p. 36"
   },
-  "ratling gun": { "url": "weapons-of-war/ratling-gun", "page": "SK, p. 9" },
-  "rancid maw": { "url": "weapons-of-war/rancid-maw", "page": "VC, p. 21" },
+  "ratling gun": {
+    "url": "weapons-of-war/ratling-gun",
+    "page": "SK, p. 9"
+  },
+  "rancid maw": {
+    "url": "weapons-of-war/rancid-maw",
+    "page": "VC, p. 21"
+  },
   "blasting charges": {
     "url": "weapons-of-war/blasting-charges",
     "page": "FoF, p. 26"
   },
-  "great horns": { "url": "weapons-of-war/great-horns", "page": "LM, p. 13" },
+  "great horns": {
+    "url": "weapons-of-war/great-horns",
+    "page": "LM, p. 13"
+  },
   "chracian great blade": {
     "url": "weapons-of-war/chracian-great-blade",
     "page": "FoF, p. 187"
@@ -2645,7 +3211,10 @@
     "url": "weapons-of-war/cleaver-limbs",
     "page": "RH, p. 110"
   },
-  "flail": { "url": "weapons-of-war/flail", "page": "RB, p. 214" },
+  "flail": {
+    "url": "weapons-of-war/flail",
+    "page": "RB, p. 214"
+  },
   "leadbelcher gun": {
     "url": "weapons-of-war/leadbelcher-gun",
     "page": "OK, p. 9"
@@ -2658,8 +3227,14 @@
     "url": "weapons-of-war/fiery-roar",
     "page": "RH, p. 143, AJ:TWoSF, p. 31"
   },
-  "venom surge": { "url": "weapons-of-war/venom-surge", "page": "RH, p. 35" },
-  "bilesword": { "url": "weapons-of-war/bilesword", "page": "DoC, p. 9" },
+  "venom surge": {
+    "url": "weapons-of-war/venom-surge",
+    "page": "RH, p. 35"
+  },
+  "bilesword": {
+    "url": "weapons-of-war/bilesword",
+    "page": "DoC, p. 9"
+  },
   "demolition rockets": {
     "url": "weapons-of-war/demolition-rockets",
     "page": "CD, p. 14"
@@ -2676,7 +3251,10 @@
     "url": "weapons-of-war/man-catcher",
     "page": "AJ:EoM, p. 40"
   },
-  "giant bow": { "url": "weapons-of-war/giant-bow", "page": "LM, p. 13" },
+  "giant bow": {
+    "url": "weapons-of-war/giant-bow",
+    "page": "LM, p. 13"
+  },
   "decapitating claws": {
     "url": "weapons-of-war/decapitating-claws",
     "page": "RH, p. 144"
@@ -2709,7 +3287,10 @@
     "url": "weapons-of-war/fiery-breath-dark-elves",
     "page": "DE, p. 20"
   },
-  "steam drill": { "url": "weapons-of-war/steam-drill", "page": "FoF, p. 26" },
+  "steam drill": {
+    "url": "weapons-of-war/steam-drill",
+    "page": "FoF, p. 26"
+  },
   "grand cannon": {
     "url": "weapons-of-war/grand-cannon",
     "page": "AJ:AoGC, p. 40"
@@ -2718,7 +3299,10 @@
     "url": "weapons-of-war/infernal-incendiaries",
     "page": "CD, p. 14"
   },
-  "plagueflail": { "url": "weapons-of-war/plagueflail", "page": "DoC, p. 9" },
+  "plagueflail": {
+    "url": "weapons-of-war/plagueflail",
+    "page": "DoC, p. 9"
+  },
   "sword of hoeth": {
     "url": "weapons-of-war/sword-of-hoeth",
     "page": "FoF, p. 187"
@@ -2814,17 +3398,26 @@
     "url": "weapons-of-war/monstrous-tusks",
     "page": "OK, p. 12"
   },
-  "warp grinder": { "url": "weapons-of-war/warp-grinder", "page": "SK, p. 9" },
+  "warp grinder": {
+    "url": "weapons-of-war/warp-grinder",
+    "page": "SK, p. 9"
+  },
   "steam gun dwarfs": {
     "url": "weapons-of-war/steam-gun-dwarfs",
     "page": "FoF, p. 28"
   },
-  "halberd": { "url": "weapons-of-war/halberd", "page": "RB, p. 214" },
+  "halberd": {
+    "url": "weapons-of-war/halberd",
+    "page": "RB, p. 214"
+  },
   "giant's club": {
     "url": "weapons-of-war/giants-club",
     "page": "RH, p. 39 & 109, OK, p. 18"
   },
-  "doom diver": { "url": "weapons-of-war/doom-diver", "page": "RH, p. 40" },
+  "doom diver": {
+    "url": "weapons-of-war/doom-diver",
+    "page": "RH, p. 40"
+  },
   "dragon fire pistol": {
     "url": "weapons-of-war/dragon-fire-pistol",
     "page": "AJ:AoGC, p. 48"
@@ -2881,7 +3474,10 @@
     "url": "weapons-of-war/gunpowder-bombs",
     "page": "AJ:AoGC, p. 48, AJ:TBotGB, p. 47"
   },
-  "whip": { "url": "weapons-of-war/whip", "page": "RB, p. 214" },
+  "whip": {
+    "url": "weapons-of-war/whip",
+    "page": "RB, p. 214"
+  },
   "decapitating strike": {
     "url": "weapons-of-war/decapitating-strike",
     "page": "RH, p. 146"
@@ -2890,7 +3486,10 @@
     "url": "weapons-of-war/soporific-breath",
     "page": "FoF, p. 138"
   },
-  "venom sting": { "url": "weapons-of-war/venom-sting", "page": "DoC, p. 12" },
+  "venom sting": {
+    "url": "weapons-of-war/venom-sting",
+    "page": "DoC, p. 12"
+  },
   "poisoned wind globes": {
     "url": "weapons-of-war/poisoned-wind-globes",
     "page": "SK, p. 10"
@@ -2911,12 +3510,18 @@
     "url": "weapons-of-war/things-catcher",
     "page": "SK, p. 11"
   },
-  "chaintrap": { "url": "weapons-of-war/chaintrap", "page": "OK, p. 15 & 16" },
+  "chaintrap": {
+    "url": "weapons-of-war/chaintrap",
+    "page": "OK, p. 15 & 16"
+  },
   "dragon fire bombs": {
     "url": "weapons-of-war/dragon-fire-bombs",
     "page": "AJ:AoGC, p. 48"
   },
-  "fireglaive": { "url": "weapons-of-war/fireglaive", "page": "CD, p. 22" },
+  "fireglaive": {
+    "url": "weapons-of-war/fireglaive",
+    "page": "CD, p. 22"
+  },
   "screaming skull catapult": {
     "url": "unit/screaming-skull-catapult",
     "stats": [
@@ -2948,7 +3553,10 @@
     "troopType": "WM",
     "page": "RH, p. 147"
   },
-  "venom spray": { "url": "weapons-of-war/venom-spray", "page": "LM, p. 15" },
+  "venom spray": {
+    "url": "weapons-of-war/venom-spray",
+    "page": "LM, p. 15"
+  },
   "blood vulture": {
     "url": "weapons-of-war/blood-vulture",
     "page": "OK, p. 15 & 16"
@@ -2965,13 +3573,22 @@
     "url": "weapons-of-war/enchanted-arrows",
     "page": "FoF, p. 147"
   },
-  "lance": { "url": "weapons-of-war/lance", "page": "RB, p. 215" },
+  "lance": {
+    "url": "weapons-of-war/lance",
+    "page": "RB, p. 215"
+  },
   "billowing death": {
     "url": "weapons-of-war/billowing-death",
     "page": "SK, p. 16"
   },
-  "warpflame": { "url": "weapons-of-war/warpflame", "page": "DoC, p. 23" },
-  "naptha bombs": { "url": "weapons-of-war/naptha-bombs", "page": "CD, p. 22" },
+  "warpflame": {
+    "url": "weapons-of-war/warpflame",
+    "page": "DoC, p. 23"
+  },
+  "naptha bombs": {
+    "url": "weapons-of-war/naptha-bombs",
+    "page": "CD, p. 22"
+  },
   "distensible jaw": {
     "url": "weapons-of-war/distensible-jaw",
     "page": "OK, p. 19"
@@ -3082,7 +3699,10 @@
     "troopType": "WM",
     "page": "SK, p. 19"
   },
-  "iron claw": { "url": "weapons-of-war/iron-claw", "page": "DoC, p. 26" },
+  "iron claw": {
+    "url": "weapons-of-war/iron-claw",
+    "page": "DoC, p. 26"
+  },
   "swiftshiver shards": {
     "url": "weapons-of-war/swiftshiver-shards",
     "page": "FoF, p. 147"
@@ -3107,12 +3727,30 @@
     "url": "weapons-of-war/baleful-torrent",
     "page": "DoC, p. 26"
   },
-  "longbow": { "url": "weapons-of-war/longbow", "page": "RB, p. 216" },
-  "warp gaze": { "url": "weapons-of-war/warp-gaze", "page": "DoC, p. 26" },
-  "hellblade": { "url": "weapons-of-war/hellblade", "page": "DoC, p. 35" },
-  "shortbow": { "url": "weapons-of-war/shortbow", "page": "RB, p. 216" },
-  "warbow": { "url": "weapons-of-war/warbow", "page": "RB, p. 216" },
-  "plaguesword": { "url": "weapons-of-war/plaguesword", "page": "DoC, p. 35" },
+  "longbow": {
+    "url": "weapons-of-war/longbow",
+    "page": "RB, p. 216"
+  },
+  "warp gaze": {
+    "url": "weapons-of-war/warp-gaze",
+    "page": "DoC, p. 26"
+  },
+  "hellblade": {
+    "url": "weapons-of-war/hellblade",
+    "page": "DoC, p. 35"
+  },
+  "shortbow": {
+    "url": "weapons-of-war/shortbow",
+    "page": "RB, p. 216"
+  },
+  "warbow": {
+    "url": "weapons-of-war/warbow",
+    "page": "RB, p. 216"
+  },
+  "plaguesword": {
+    "url": "weapons-of-war/plaguesword",
+    "page": "DoC, p. 35"
+  },
   "death's heads": {
     "url": "weapons-of-war/deaths-heads",
     "page": "DoC, p. 35"
@@ -3121,8 +3759,14 @@
     "url": "weapons-of-war/piercing-claws",
     "page": "DoC, p. 35"
   },
-  "handgun": { "url": "weapons-of-war/handgun", "page": "RB, p. 217" },
-  "pistol": { "url": "weapons-of-war/pistol", "page": "RB, p. 217" },
+  "handgun": {
+    "url": "weapons-of-war/handgun",
+    "page": "RB, p. 217"
+  },
+  "pistol": {
+    "url": "weapons-of-war/pistol",
+    "page": "RB, p. 217"
+  },
   "flames of tzeentch": {
     "url": "weapons-of-war/flames-of-tzeentch",
     "page": "DoC, p. 35"
@@ -3143,7 +3787,10 @@
     "url": "weapons-of-war/repeater-pistol",
     "page": "RB, p. 217"
   },
-  "crossbow": { "url": "weapons-of-war/crossbow", "page": "RB, p. 218" },
+  "crossbow": {
+    "url": "weapons-of-war/crossbow",
+    "page": "RB, p. 218"
+  },
   "repeater crossbow": {
     "url": "weapons-of-war/repeater-crossbow",
     "page": "RB, p. 218"
@@ -3160,8 +3807,14 @@
     "url": "weapons-of-war/throwing-weapons",
     "page": "RB, p. 219"
   },
-  "javelin": { "url": "weapons-of-war/javelin", "page": "RB, p. 219" },
-  "sling": { "url": "weapons-of-war/sling", "page": "RB, p. 219" },
+  "javelin": {
+    "url": "weapons-of-war/javelin",
+    "page": "RB, p. 219"
+  },
+  "sling": {
+    "url": "weapons-of-war/sling",
+    "page": "RB, p. 219"
+  },
   "warpfire blast": {
     "url": "weapons-of-war/warpfire-blast",
     "page": "AJ:WoC, p. 45"
@@ -3182,17 +3835,37 @@
     "url": "weapons-of-war/full-plate-armour",
     "page": "RB, p. 220"
   },
-  "shield": { "url": "weapons-of-war/shield", "page": "RB, p. 221" },
-  "barding": { "url": "weapons-of-war/barding", "page": "RB, p. 221" },
-  "warpflame renegade": { "url": "weapons-of-war/warpflame-renegade" },
-  "bolt thrower": { "url": "war-machines/bolt-throwers", "page": "RB, p. 223" },
+  "shield": {
+    "url": "weapons-of-war/shield",
+    "page": "RB, p. 221"
+  },
+  "barding": {
+    "url": "weapons-of-war/barding",
+    "page": "RB, p. 221"
+  },
+  "warpflame renegade": {
+    "url": "weapons-of-war/warpflame-renegade"
+  },
+  "bolt thrower": {
+    "url": "war-machines/bolt-throwers",
+    "page": "RB, p. 223"
+  },
   "stone thrower": {
     "url": "war-machines/stone-throwers",
     "page": "RB, p. 224"
   },
-  "cannon": { "url": "war-machines/cannon", "page": "RB, p. 226" },
-  "mortar": { "url": "war-machines/mortars", "page": "RB, p. 228" },
-  "fire thrower": { "url": "war-machines/fire-throwers", "page": "RB, p. 229" },
+  "cannon": {
+    "url": "war-machines/cannon",
+    "page": "RB, p. 226"
+  },
+  "mortar": {
+    "url": "war-machines/mortars",
+    "page": "RB, p. 228"
+  },
+  "fire thrower": {
+    "url": "war-machines/fire-throwers",
+    "page": "RB, p. 229"
+  },
   "lore of chaos": {
     "url": "the-lores-of-magic/lore-of-chaos",
     "page": "RH, p. 83"
@@ -3297,7 +3970,10 @@
     "url": "the-lores-of-magic/high-magic",
     "page": "RB, p. 328"
   },
-  "illusion": { "url": "the-lores-of-magic/illusion", "page": "RB, p. 330" },
+  "illusion": {
+    "url": "the-lores-of-magic/illusion",
+    "page": "RB, p. 330"
+  },
   "necromancy": {
     "url": "the-lores-of-magic/necromancy",
     "page": "RB, p. 332"
@@ -3309,7 +3985,10 @@
   "lore of daemons renegade": {
     "url": "the-lores-of-magic/lore-of-daemons-renegade"
   },
-  "'eadbuttin' 'at": { "url": "magic-item/eadbuttin-at", "page": "RH, p. 44" },
+  "'eadbuttin' 'at": {
+    "url": "magic-item/eadbuttin-at",
+    "page": "RH, p. 44"
+  },
   "a befuddlement of mischiefs": {
     "url": "magic-item/a-befuddlement-of-mischiefs",
     "page": "FoF, p. 141"
@@ -3334,8 +4013,14 @@
     "url": "magic-item/a-resplendence-of-luminescents",
     "page": "FoF, p. 141"
   },
-  "acid ichor": { "url": "magic-item/acid-ichor", "page": "RH, p. 77" },
-  "æther blade": { "url": "magic-item/aether-blade", "page": "DoC, p. 27" },
+  "acid ichor": {
+    "url": "magic-item/acid-ichor",
+    "page": "RH, p. 77"
+  },
+  "æther blade": {
+    "url": "magic-item/aether-blade",
+    "page": "DoC, p. 27"
+  },
   "alchemist's mask": {
     "url": "magic-item/alchemists-mask",
     "page": "AJ:AoGC, p. 44"
@@ -3416,7 +4101,10 @@
     "url": "magic-item/armour-of-meteoric-iron",
     "page": "RB, p. 340"
   },
-  "armour of mork": { "url": "magic-item/armour-of-mork", "page": "RH, p. 43" },
+  "armour of mork": {
+    "url": "magic-item/armour-of-mork",
+    "page": "RH, p. 43"
+  },
   "armour of silvered steel": {
     "url": "magic-item/armour-of-silvered-steel",
     "page": "RB, p. 340"
@@ -3437,7 +4125,10 @@
     "url": "magic-item/armour-of-the-damned",
     "page": "RH, p. 79"
   },
-  "ashen banner": { "url": "magic-item/ashen-banner", "page": "CD, p. 18" },
+  "ashen banner": {
+    "url": "magic-item/ashen-banner",
+    "page": "CD, p. 18"
+  },
   "aspect of the bear": {
     "url": "magic-item/aspect-of-the-bear",
     "page": "AJ:WER, p. 42"
@@ -3458,10 +4149,22 @@
     "url": "magic-item/asyendis-bane",
     "page": "FoF, p. 142"
   },
-  "aura of pain": { "url": "magic-item/aura-of-pain", "page": "RH, p. 77" },
-  "aura of quetzl": { "url": "magic-item/aura-of-quetzl", "page": "LM, p. 18" },
-  "axe of khorne": { "url": "magic-item/axe-of-khorne", "page": "DoC, p. 28" },
-  "axe of men": { "url": "magic-item/axe-of-men", "page": "RH, p. 112" },
+  "aura of pain": {
+    "url": "magic-item/aura-of-pain",
+    "page": "RH, p. 77"
+  },
+  "aura of quetzl": {
+    "url": "magic-item/aura-of-quetzl",
+    "page": "LM, p. 18"
+  },
+  "axe of khorne": {
+    "url": "magic-item/axe-of-khorne",
+    "page": "DoC, p. 28"
+  },
+  "axe of men": {
+    "url": "magic-item/axe-of-men",
+    "page": "RH, p. 112"
+  },
   "backstabber's blade": {
     "url": "magic-item/backstabbers-blade",
     "page": "AJ:O&GT, p. 46"
@@ -3526,7 +4229,10 @@
     "url": "magic-item/banner-of-outrage",
     "page": "RH, p. 113"
   },
-  "banner of rage": { "url": "magic-item/banner-of-rage", "page": "RH, p. 79" },
+  "banner of rage": {
+    "url": "magic-item/banner-of-rage",
+    "page": "RH, p. 79"
+  },
   "banner of renown": {
     "url": "magic-item/banner-of-renown",
     "page": "BMGC, p. 47"
@@ -3619,8 +4325,14 @@
     "url": "magic-item/banner-of-verminous-scurrying",
     "page": "SK, p. 21"
   },
-  "barrow-dirt": { "url": "magic-item/barrow-dirt", "page": "AJ:TRoB, p. 48" },
-  "battle banner": { "url": "magic-item/battle-banner", "page": "FoF, p. 182" },
+  "barrow-dirt": {
+    "url": "magic-item/barrow-dirt",
+    "page": "AJ:TRoB, p. 48"
+  },
+  "battle banner": {
+    "url": "magic-item/battle-banner",
+    "page": "FoF, p. 182"
+  },
   "battle hunger": {
     "url": "magic-item/battle-hunger",
     "page": "AJ:TRoW, p. 41"
@@ -3629,8 +4341,14 @@
     "url": "magic-item/battleaxe-of-the-last-big-waaagh",
     "page": "RH, p. 42"
   },
-  "beast reaver": { "url": "magic-item/beast-reaver", "page": "AJ:EoM, p. 35" },
-  "beastkiller": { "url": "magic-item/beastkiller", "page": "OK, p. 20" },
+  "beast reaver": {
+    "url": "magic-item/beast-reaver",
+    "page": "AJ:EoM, p. 35"
+  },
+  "beastkiller": {
+    "url": "magic-item/beastkiller",
+    "page": "OK, p. 20"
+  },
   "becalming cogitation": {
     "url": "magic-item/becalming-cogitation",
     "page": "LM, p. 16"
@@ -3643,17 +4361,26 @@
     "url": "magic-item/bedazzling-helm",
     "page": "RB, p. 340"
   },
-  "beguile": { "url": "magic-item/beguile", "page": "VC, p. 23" },
+  "beguile": {
+    "url": "magic-item/beguile",
+    "page": "VC, p. 23"
+  },
   "berserker blade": {
     "url": "magic-item/berserker-blade",
     "page": "RB, p. 339"
   },
-  "big boss 'at": { "url": "magic-item/big-boss-at", "page": "RH, p. 44" },
+  "big boss 'at": {
+    "url": "magic-item/big-boss-at",
+    "page": "RH, p. 44"
+  },
   "bigger, choppier axe": {
     "url": "magic-item/bigger-choppier-axe",
     "page": "AJ:O&GT, p. 46"
   },
-  "biting blade": { "url": "magic-item/biting-blade", "page": "RB, p. 339" },
+  "biting blade": {
+    "url": "magic-item/biting-blade",
+    "page": "RB, p. 339"
+  },
   "black dragon egg": {
     "url": "magic-item/black-dragon-egg",
     "page": "DE, p. 24"
@@ -3662,7 +4389,10 @@
     "url": "magic-item/black-hammer-of-hashut",
     "page": "CD, p. 17"
   },
-  "black staff": { "url": "magic-item/black-staff", "page": "DE, p. 24" },
+  "black staff": {
+    "url": "magic-item/black-staff",
+    "page": "DE, p. 24"
+  },
   "blade of antarhak": {
     "url": "magic-item/blade-of-antarhak",
     "page": "AJ:TKoK, p. 46"
@@ -3715,8 +4445,14 @@
     "url": "magic-item/blight-tipped-arrows",
     "page": "AJ:WER, p. 48"
   },
-  "blood armour": { "url": "magic-item/blood-armour", "page": "DE, p. 23" },
-  "blood drinker": { "url": "magic-item/blood-drinker", "page": "VC, p. 24" },
+  "blood armour": {
+    "url": "magic-item/blood-armour",
+    "page": "DE, p. 23"
+  },
+  "blood drinker": {
+    "url": "magic-item/blood-drinker",
+    "page": "VC, p. 24"
+  },
   "blood of caledor": {
     "url": "magic-item/blood-of-caledor",
     "page": "FoF, p. 180"
@@ -3725,7 +4461,10 @@
     "url": "magic-item/blood-of-the-shadowgave",
     "page": "AJ:BB, p. 48"
   },
-  "bloodcleaver": { "url": "magic-item/bloodcleaver", "page": "OK, p. 21" },
+  "bloodcleaver": {
+    "url": "magic-item/bloodcleaver",
+    "page": "OK, p. 21"
+  },
   "bloodskull pendant": {
     "url": "magic-item/bloodskull-pendant",
     "page": "AJ:WoC, p. 48"
@@ -3734,21 +4473,42 @@
     "url": "magic-item/bog-wood-staff",
     "page": "AJ:O&GT, p. 37"
   },
-  "book of ashur": { "url": "magic-item/book-of-ashur", "page": "FoF, p. 76" },
-  "bow of loren": { "url": "magic-item/bow-of-loren", "page": "FoF, p. 142" },
+  "book of ashur": {
+    "url": "magic-item/book-of-ashur",
+    "page": "FoF, p. 76"
+  },
+  "bow of loren": {
+    "url": "magic-item/bow-of-loren",
+    "page": "FoF, p. 142"
+  },
   "bow of the seafarer": {
     "url": "magic-item/bow-of-the-seafarer",
     "page": "AJ:HER, p. 46"
   },
-  "brass orb": { "url": "magic-item/brass-orb", "page": "SK, p. 22" },
-  "brazen collar": { "url": "magic-item/brazen-collar", "page": "RH, p. 79" },
-  "brazen will": { "url": "magic-item/brazen-will", "page": "AJ:TRoW, p. 41" },
+  "brass orb": {
+    "url": "magic-item/brass-orb",
+    "page": "SK, p. 22"
+  },
+  "brazen collar": {
+    "url": "magic-item/brazen-collar",
+    "page": "RH, p. 79"
+  },
+  "brazen will": {
+    "url": "magic-item/brazen-will",
+    "page": "AJ:TRoW, p. 41"
+  },
   "breath of hashut": {
     "url": "magic-item/breath-of-hashut",
     "page": "CD, p. 19"
   },
-  "bull standard": { "url": "magic-item/bull-standard", "page": "OK, p. 22" },
-  "burning blade": { "url": "magic-item/burning-blade", "page": "RB, p. 339" },
+  "bull standard": {
+    "url": "magic-item/bull-standard",
+    "page": "OK, p. 22"
+  },
+  "burning blade": {
+    "url": "magic-item/burning-blade",
+    "page": "RB, p. 339"
+  },
   "buzgob's knobbly staff": {
     "url": "magic-item/buzgobs-knobbly-staff",
     "page": "RH, p. 44"
@@ -3761,7 +4521,10 @@
     "url": "magic-item/cacophonous-dirge",
     "page": "AJ:BB, p. 48"
   },
-  "cannibal totem": { "url": "magic-item/cannibal-totem", "page": "OK, p. 22" },
+  "cannibal totem": {
+    "url": "magic-item/cannibal-totem",
+    "page": "OK, p. 22"
+  },
   "cathayan jet pendant": {
     "url": "magic-item/cathayan-jet-pendant",
     "page": "OK, p. 22"
@@ -3786,7 +4549,10 @@
     "url": "magic-item/charmed-shield",
     "page": "RB, p. 340"
   },
-  "chayal": { "url": "magic-item/chayal", "page": "AJ:HER, p. 35" },
+  "chayal": {
+    "url": "magic-item/chayal",
+    "page": "AJ:HER, p. 35"
+  },
   "chieftain's blade": {
     "url": "magic-item/chieftains-blade",
     "page": "AJ:WoC, p. 46"
@@ -3891,7 +4657,10 @@
     "url": "magic-item/crusaders-tapestry",
     "page": "AJ:KoB, p. 47"
   },
-  "crystal ball": { "url": "magic-item/crystal-ball", "page": "AJ:EoM, p. 48" },
+  "crystal ball": {
+    "url": "magic-item/crystal-ball",
+    "page": "AJ:EoM, p. 48"
+  },
   "crystal of kunlan": {
     "url": "magic-item/crystal-of-kunlan",
     "page": "AJ:AoGC, p. 43"
@@ -3952,13 +4721,22 @@
     "url": "magic-item/da-thinkin-orcs-at",
     "page": "AJ:O&GT, p. 48"
   },
-  "daemon flask": { "url": "magic-item/daemon-flask", "page": "CD, p. 19" },
-  "daemon heart": { "url": "magic-item/daemon-heart", "page": "AJ:BB, p. 48" },
+  "daemon flask": {
+    "url": "magic-item/daemon-flask",
+    "page": "CD, p. 19"
+  },
+  "daemon heart": {
+    "url": "magic-item/daemon-heart",
+    "page": "AJ:BB, p. 48"
+  },
   "daemon-blooded steed": {
     "url": "magic-item/daemon-blooded-steed",
     "page": "AJ:TMoC, p. 48"
   },
-  "daemon-flesh": { "url": "magic-item/daemon-flesh", "page": "RH, p. 77" },
+  "daemon-flesh": {
+    "url": "magic-item/daemon-flesh",
+    "page": "RH, p. 77"
+  },
   "daemon-forged barding": {
     "url": "magic-item/daemon-forged-barding",
     "page": "AJ:WoC, p. 48"
@@ -3979,7 +4757,10 @@
     "url": "magic-item/daemonic-robes",
     "page": "DoC, p. 27"
   },
-  "daemonsword": { "url": "magic-item/daemonsword", "page": "RH, p. 78" },
+  "daemonsword": {
+    "url": "magic-item/daemonsword",
+    "page": "RH, p. 78"
+  },
   "dagger of malice": {
     "url": "magic-item/dagger-of-malice",
     "page": "CD, p. 17"
@@ -3992,22 +4773,46 @@
     "url": "magic-item/daiths-reaper",
     "page": "AJ:WER, p. 46"
   },
-  "dark acolyte": { "url": "magic-item/dark-acolyte", "page": "VC, p. 23" },
-  "dark heart": { "url": "magic-item/dark-heart", "page": "RH, p. 113" },
-  "dark hearts": { "url": "magic-item/dark-hearts", "page": "AJ:TRoW, p. 41" },
-  "dark majesty": { "url": "magic-item/dark-majesty", "page": "RH, p. 77" },
-  "dark maul": { "url": "magic-item/dark-maul", "page": "CD, p. 17" },
-  "dawnstone": { "url": "magic-item/dawnstone", "page": "RB, p. 341" },
+  "dark acolyte": {
+    "url": "magic-item/dark-acolyte",
+    "page": "VC, p. 23"
+  },
+  "dark heart": {
+    "url": "magic-item/dark-heart",
+    "page": "RH, p. 113"
+  },
+  "dark hearts": {
+    "url": "magic-item/dark-hearts",
+    "page": "AJ:TRoW, p. 41"
+  },
+  "dark majesty": {
+    "url": "magic-item/dark-majesty",
+    "page": "RH, p. 77"
+  },
+  "dark maul": {
+    "url": "magic-item/dark-maul",
+    "page": "CD, p. 17"
+  },
+  "dawnstone": {
+    "url": "magic-item/dawnstone",
+    "page": "RB, p. 341"
+  },
   "dead 'ard armour": {
     "url": "magic-item/dead-ard-armour",
     "page": "AJ:O&GT, p. 47"
   },
-  "death globe": { "url": "magic-item/death-globe", "page": "SK, p. 20" },
+  "death globe": {
+    "url": "magic-item/death-globe",
+    "page": "SK, p. 20"
+  },
   "death mask of kharnutt": {
     "url": "magic-item/death-mask-of-kharnutt",
     "page": "RH, p. 152"
   },
-  "deathcheater": { "url": "magic-item/deathcheater", "page": "OK, p. 20" },
+  "deathcheater": {
+    "url": "magic-item/deathcheater",
+    "page": "OK, p. 20"
+  },
   "deepwood sphere": {
     "url": "magic-item/deepwood-sphere",
     "page": "FoF, p. 144"
@@ -4024,11 +4829,25 @@
     "url": "magic-item/diadem-of-power",
     "page": "AJ:KoB, p. 48"
   },
-  "diestro's blade": { "url": "magic-item/diestros-blade" },
-  "dispel scroll": { "url": "magic-item/dispel-scroll", "page": "RB, p. 343" },
-  "doom totem": { "url": "magic-item/doom-totem", "page": "RH, p. 79" },
-  "dragon bow": { "url": "magic-item/dragon-bow", "page": "FoF, p. 74" },
-  "dragon helm": { "url": "magic-item/dragon-helm", "page": "FoF, p. 182" },
+  "diestro's blade": {
+    "url": "magic-item/diestros-blade"
+  },
+  "dispel scroll": {
+    "url": "magic-item/dispel-scroll",
+    "page": "RB, p. 343"
+  },
+  "doom totem": {
+    "url": "magic-item/doom-totem",
+    "page": "RH, p. 79"
+  },
+  "dragon bow": {
+    "url": "magic-item/dragon-bow",
+    "page": "FoF, p. 74"
+  },
+  "dragon helm": {
+    "url": "magic-item/dragon-helm",
+    "page": "FoF, p. 182"
+  },
   "dragon slaying sword": {
     "url": "magic-item/dragon-slaying-sword",
     "page": "RB, p. 338"
@@ -4037,7 +4856,10 @@
     "url": "magic-item/dragons-eye-banner",
     "page": "AJ:AoGC, p. 43"
   },
-  "dragonblade": { "url": "magic-item/dragonblade", "page": "RoR PUDC, p. 1" },
+  "dragonblade": {
+    "url": "magic-item/dragonblade",
+    "page": "RoR PUDC, p. 1"
+  },
   "dragonhide banner": {
     "url": "magic-item/dragonhide-banner",
     "page": "OK, p. 22"
@@ -4050,7 +4872,10 @@
     "url": "magic-item/drakenhof-banner",
     "page": "VC, p. 25"
   },
-  "dreadlance": { "url": "magic-item/dreadlance", "page": "VC, p. 24" },
+  "dreadlance": {
+    "url": "magic-item/dreadlance",
+    "page": "VC, p. 24"
+  },
   "duellist's blades": {
     "url": "magic-item/duellists-blades",
     "page": "RB, p. 338"
@@ -4059,7 +4884,10 @@
     "url": "magic-item/dwarf-hide-banner",
     "page": "SK, p. 21"
   },
-  "earthing rod": { "url": "magic-item/earthing-rod", "page": "RB, p. 343" },
+  "earthing rod": {
+    "url": "magic-item/earthing-rod",
+    "page": "RB, p. 343"
+  },
   "effigy of mork": {
     "url": "magic-item/effigy-of-mork",
     "page": "AJ:O&GT, p. 47"
@@ -4072,7 +4900,9 @@
     "url": "magic-item/enchanted-almanack",
     "page": "BMGC, p. 48"
   },
-  "enchanted rune": { "url": "magic-item/enchanted-rune" },
+  "enchanted rune": {
+    "url": "magic-item/enchanted-rune"
+  },
   "enchanted shield": {
     "url": "magic-item/enchanted-shield",
     "page": "RB, p. 340"
@@ -4105,7 +4935,10 @@
     "url": "magic-item/executioners-axe",
     "page": "DE, p. 22"
   },
-  "extra arm": { "url": "magic-item/extra-arm", "page": "RH, p. 77" },
+  "extra arm": {
+    "url": "magic-item/extra-arm",
+    "page": "RH, p. 77"
+  },
   "falcon-horn of fredemund": {
     "url": "magic-item/falcon-horn-of-fredemund",
     "page": "FoF, p. 106"
@@ -4114,7 +4947,10 @@
     "url": "magic-item/feedback-scroll",
     "page": "RB, p. 343"
   },
-  "filth mace": { "url": "magic-item/filth-mace", "page": "RH, p. 78" },
+  "filth mace": {
+    "url": "magic-item/filth-mace",
+    "page": "RH, p. 78"
+  },
   "fistful of laurels": {
     "url": "magic-item/fistful-of-laurels",
     "page": "OK, p. 23"
@@ -4131,18 +4967,42 @@
     "url": "magic-item/flamestrike-wand",
     "page": "AJ:KoB, p. 48"
   },
-  "flying carpet": { "url": "magic-item/flying-carpet", "page": "RB, p. 342" },
-  "flying horror": { "url": "magic-item/flying-horror", "page": "VC, p. 23" },
-  "focus familiar": { "url": "magic-item/focus-familiar", "page": "DE, p. 24" },
-  "foe bane": { "url": "magic-item/foe-bane", "page": "FoF, p. 181" },
-  "foebreaker": { "url": "magic-item/foebreaker", "page": "AJ:KoB, p. 46" },
-  "frontier axe": { "url": "magic-item/frontier-axe", "page": "AJ:KoB, p. 46" },
-  "frostblade": { "url": "magic-item/frostblade", "page": "VC, p. 24" },
+  "flying carpet": {
+    "url": "magic-item/flying-carpet",
+    "page": "RB, p. 342"
+  },
+  "flying horror": {
+    "url": "magic-item/flying-horror",
+    "page": "VC, p. 23"
+  },
+  "focus familiar": {
+    "url": "magic-item/focus-familiar",
+    "page": "DE, p. 24"
+  },
+  "foe bane": {
+    "url": "magic-item/foe-bane",
+    "page": "FoF, p. 181"
+  },
+  "foebreaker": {
+    "url": "magic-item/foebreaker",
+    "page": "AJ:KoB, p. 46"
+  },
+  "frontier axe": {
+    "url": "magic-item/frontier-axe",
+    "page": "AJ:KoB, p. 46"
+  },
+  "frostblade": {
+    "url": "magic-item/frostblade",
+    "page": "VC, p. 24"
+  },
   "full plate chaos armour": {
     "url": "magic-item/full-plate-chaos-armour",
     "page": "AJ:BB, p. 47"
   },
-  "fungus wine": { "url": "magic-item/fungus-wine", "page": "RH, p. 44" },
+  "fungus wine": {
+    "url": "magic-item/fungus-wine",
+    "page": "RH, p. 44"
+  },
   "gauntlet of the duel": {
     "url": "magic-item/gauntlet-of-the-duel",
     "page": "FoF, p. 106"
@@ -4151,8 +5011,14 @@
     "url": "magic-item/gem-of-courage",
     "page": "AJ:HER, p. 48"
   },
-  "giant blade": { "url": "magic-item/giant-blade", "page": "RB, p. 339" },
-  "giantbreaker": { "url": "magic-item/giantbreaker", "page": "OK, p. 20" },
+  "giant blade": {
+    "url": "magic-item/giant-blade",
+    "page": "RB, p. 339"
+  },
+  "giantbreaker": {
+    "url": "magic-item/giantbreaker",
+    "page": "OK, p. 20"
+  },
   "gilded cuirass": {
     "url": "magic-item/gilded-cuirass",
     "page": "FoF, p. 105"
@@ -4161,7 +5027,10 @@
     "url": "magic-item/glamour-weave-kindred",
     "page": "AJ:WER, p. 43"
   },
-  "glamourweave": { "url": "magic-item/glamourweave", "page": "FoF, p. 143" },
+  "glamourweave": {
+    "url": "magic-item/glamourweave",
+    "page": "FoF, p. 143"
+  },
   "glittering scales": {
     "url": "magic-item/glittering-scales",
     "page": "RB, p. 340"
@@ -4174,11 +5043,26 @@
     "url": "magic-item/glowy-green-amulet",
     "page": "RH, p. 43"
   },
-  "glyph necklace": { "url": "magic-item/glyph-necklace", "page": "LM, p. 18" },
-  "gnarled hide": { "url": "magic-item/gnarled-hide", "page": "RH, p. 111" },
-  "golden lion": { "url": "magic-item/golden-lion", "page": "AJ:DotSD, p. 48" },
-  "goretooth": { "url": "magic-item/goretooth", "page": "AJ:BB, p. 48" },
-  "gouge-tusks": { "url": "magic-item/gouge-tusks", "page": "RH, p. 111" },
+  "glyph necklace": {
+    "url": "magic-item/glyph-necklace",
+    "page": "LM, p. 18"
+  },
+  "gnarled hide": {
+    "url": "magic-item/gnarled-hide",
+    "page": "RH, p. 111"
+  },
+  "golden lion": {
+    "url": "magic-item/golden-lion",
+    "page": "AJ:DotSD, p. 48"
+  },
+  "goretooth": {
+    "url": "magic-item/goretooth",
+    "page": "AJ:BB, p. 48"
+  },
+  "gouge-tusks": {
+    "url": "magic-item/gouge-tusks",
+    "page": "RH, p. 111"
+  },
   "grail pendant": {
     "url": "magic-item/grail-pendant",
     "page": "AJ:KoB, p. 47"
@@ -4211,9 +5095,17 @@
     "url": "magic-item/gromril-great-helm",
     "page": "FoF, p. 105"
   },
-  "grudge rune": { "url": "magic-item/grudge-rune", "page": "FoF, p. 34" },
-  "grudge-settler": { "url": "magic-item/grudge-settler" },
-  "grut's sickle": { "url": "magic-item/gruts-sickle", "page": "OK, p. 23" },
+  "grudge rune": {
+    "url": "magic-item/grudge-rune",
+    "page": "FoF, p. 34"
+  },
+  "grudge-settler": {
+    "url": "magic-item/grudge-settler"
+  },
+  "grut's sickle": {
+    "url": "magic-item/gruts-sickle",
+    "page": "OK, p. 23"
+  },
   "guardian feng shi bo": {
     "url": "magic-item/guardian-feng-shi-bo",
     "page": "AJ:AoGC, p. 44"
@@ -4222,7 +5114,10 @@
     "url": "magic-item/guffs-windy-banner",
     "page": "RH, p. 43"
   },
-  "gut maw": { "url": "magic-item/gut-maw", "page": "OK, p. 22" },
+  "gut maw": {
+    "url": "magic-item/gut-maw",
+    "page": "OK, p. 22"
+  },
   "hagtree fetish": {
     "url": "magic-item/hagtree-fetish",
     "page": "RH, p. 114"
@@ -4239,13 +5134,22 @@
     "url": "magic-item/hammer-of-righteousness",
     "page": "AJ:EoM, p. 46"
   },
-  "hand of dust": { "url": "magic-item/hand-of-dust", "page": "VC, p. 26" },
+  "hand of dust": {
+    "url": "magic-item/hand-of-dust",
+    "page": "VC, p. 26"
+  },
   "harrowing scrutiny": {
     "url": "magic-item/harrowing-scrutiny",
     "page": "LM, p. 16"
   },
-  "hawk's talon": { "url": "magic-item/hawks-talon", "page": "AJ:WER, p. 35" },
-  "headsman's axe": { "url": "magic-item/headsmans-axe", "page": "RB, p. 338" },
+  "hawk's talon": {
+    "url": "magic-item/hawks-talon",
+    "page": "AJ:WER, p. 35"
+  },
+  "headsman's axe": {
+    "url": "magic-item/headsmans-axe",
+    "page": "RB, p. 338"
+  },
   "healing potion": {
     "url": "magic-item/healing-potion",
     "page": "RB, p. 342"
@@ -4270,8 +5174,14 @@
     "url": "magic-item/hell-forged-axe",
     "page": "AJ:TRoW, p. 46"
   },
-  "hellheart": { "url": "magic-item/hellheart", "page": "OK, p. 23" },
-  "hellshard": { "url": "magic-item/hellshard", "page": "CD, p. 18" },
+  "hellheart": {
+    "url": "magic-item/hellheart",
+    "page": "OK, p. 23"
+  },
+  "hellshard": {
+    "url": "magic-item/hellshard",
+    "page": "CD, p. 18"
+  },
   "helm of commandment": {
     "url": "magic-item/helm-of-commandment",
     "page": "VC, p. 26"
@@ -4288,12 +5198,18 @@
     "url": "magic-item/helm-of-the-hunt",
     "page": "FoF, p. 143"
   },
-  "helmcutter": { "url": "magic-item/helmcutter", "page": "AJ:TRoB, p. 46" },
+  "helmcutter": {
+    "url": "magic-item/helmcutter",
+    "page": "AJ:TRoB, p. 46"
+  },
   "hide of the cold ones": {
     "url": "magic-item/hide-of-the-cold-ones",
     "page": "LM, p. 18"
   },
-  "hieratic jar": { "url": "magic-item/hieratic-jar", "page": "RH, p. 152" },
+  "hieratic jar": {
+    "url": "magic-item/hieratic-jar",
+    "page": "RH, p. 152"
+  },
   "higher state of mind": {
     "url": "magic-item/higher-state-of-mind",
     "page": "LM, p. 16"
@@ -4310,7 +5226,10 @@
     "url": "magic-item/horn-of-the-wild-hunt",
     "page": "AJ:WER, p. 35"
   },
-  "horned one": { "url": "magic-item/horned-one", "page": "LM, p. 19" },
+  "horned one": {
+    "url": "magic-item/horned-one",
+    "page": "LM, p. 19"
+  },
   "hunt master's pride": {
     "url": "magic-item/hunt-masters-pride",
     "page": "AJ:WER, p. 46"
@@ -4319,8 +5238,14 @@
     "url": "magic-item/hunters-scorn",
     "page": "AJ:TMoC, p. 46"
   },
-  "hunter's spear": { "url": "magic-item/hunters-spear", "page": "RH, p. 112" },
-  "hydra's tooth": { "url": "magic-item/hydras-tooth", "page": "DE, p. 24" },
+  "hunter's spear": {
+    "url": "magic-item/hunters-spear",
+    "page": "RH, p. 112"
+  },
+  "hydra's tooth": {
+    "url": "magic-item/hydras-tooth",
+    "page": "DE, p. 24"
+  },
   "icon of darkness": {
     "url": "magic-item/icon-of-darkness",
     "page": "AJ:WoC, p. 47"
@@ -4341,7 +5266,10 @@
     "url": "magic-item/icon-of-heavenly-fury",
     "page": "AJ:AoGC, p. 43"
   },
-  "icon of morr": { "url": "magic-item/icon-of-morr", "page": "AJ:EoM, p. 47" },
+  "icon of morr": {
+    "url": "magic-item/icon-of-morr",
+    "page": "AJ:EoM, p. 47"
+  },
   "icon of rakaph": {
     "url": "magic-item/icon-of-rakaph",
     "page": "RH, p. 151"
@@ -4362,7 +5290,10 @@
     "url": "magic-item/idol-of-gork",
     "page": "AJ:O&GT, p. 48"
   },
-  "idol of mork": { "url": "magic-item/idol-of-mork", "page": "RH, p. 44" },
+  "idol of mork": {
+    "url": "magic-item/idol-of-mork",
+    "page": "RH, p. 44"
+  },
   "imperial banner": {
     "url": "magic-item/imperial-banner",
     "page": "FoF, p. 75"
@@ -4395,8 +5326,14 @@
     "url": "magic-item/ironspike-shield",
     "page": "AJ:KoB, p. 47"
   },
-  "itxi grub": { "url": "magic-item/itxi-grub", "page": "LM, p. 19" },
-  "jade amulet": { "url": "magic-item/jade-amulet", "page": "FoF, p. 75" },
+  "itxi grub": {
+    "url": "magic-item/itxi-grub",
+    "page": "LM, p. 19"
+  },
+  "jade amulet": {
+    "url": "magic-item/jade-amulet",
+    "page": "FoF, p. 75"
+  },
   "jade armour of beichai": {
     "url": "magic-item/jade-armour-of-beichai",
     "page": "AJ:DotSD, p. 47"
@@ -4405,14 +5342,26 @@
     "url": "magic-item/jade-blade-of-the-great-fleet",
     "page": "AJ:AoGC, p. 42"
   },
-  "jade lion": { "url": "magic-item/jade-lion", "page": "OK, p. 23" },
-  "jagged dagger": { "url": "magic-item/jagged-dagger", "page": "RH, p. 114" },
+  "jade lion": {
+    "url": "magic-item/jade-lion",
+    "page": "OK, p. 23"
+  },
+  "jagged dagger": {
+    "url": "magic-item/jagged-dagger",
+    "page": "RH, p. 114"
+  },
   "jaguar standard": {
     "url": "magic-item/jaguar-standard",
     "page": "LM, p. 18"
   },
-  "judgement": { "url": "magic-item/judgement", "page": "AJ:EoM, p. 37" },
-  "kineater": { "url": "magic-item/kineater", "page": "OK, p. 20" },
+  "judgement": {
+    "url": "magic-item/judgement",
+    "page": "AJ:EoM, p. 37"
+  },
+  "kineater": {
+    "url": "magic-item/kineater",
+    "page": "OK, p. 20"
+  },
   "laurels of victory": {
     "url": "magic-item/laurels-of-victory",
     "page": "FoF, p. 76"
@@ -4425,9 +5374,18 @@
     "url": "magic-item/levitating-shield",
     "page": "AJ:TRoW, p. 47"
   },
-  "lifetaker": { "url": "magic-item/lifetaker", "page": "DE, p. 22" },
-  "lion standard": { "url": "magic-item/lion-standard", "page": "FoF, p. 182" },
-  "longstrider": { "url": "magic-item/longstrider", "page": "OK, p. 20" },
+  "lifetaker": {
+    "url": "magic-item/lifetaker",
+    "page": "DE, p. 22"
+  },
+  "lion standard": {
+    "url": "magic-item/lion-standard",
+    "page": "FoF, p. 182"
+  },
+  "longstrider": {
+    "url": "magic-item/longstrider",
+    "page": "OK, p. 20"
+  },
   "longstriders": {
     "url": "magic-item/longstriders",
     "page": "AJ:TRoW, p. 41"
@@ -4436,9 +5394,18 @@
     "url": "magic-item/lord-of-the-night",
     "page": "VC, p. 23"
   },
-  "lore familiar": { "url": "magic-item/lore-familiar", "page": "RB, p. 343" },
-  "loremaster": { "url": "magic-item/loremaster", "page": "FoF, p. 179" },
-  "luckstone": { "url": "magic-item/luckstone", "page": "RB, p. 341" },
+  "lore familiar": {
+    "url": "magic-item/lore-familiar",
+    "page": "RB, p. 343"
+  },
+  "loremaster": {
+    "url": "magic-item/loremaster",
+    "page": "FoF, p. 179"
+  },
+  "luckstone": {
+    "url": "magic-item/luckstone",
+    "page": "RB, p. 341"
+  },
   "lucky heirloom": {
     "url": "magic-item/lucky-heirloom",
     "page": "AJ:KoB, p. 47"
@@ -4451,8 +5418,14 @@
     "url": "magic-item/manbane-standard",
     "page": "RH, p. 113"
   },
-  "mangelder": { "url": "magic-item/mangelder", "page": "RH, p. 112" },
-  "mansmasher": { "url": "magic-item/mansmasher", "page": "AJ:BB, p. 37" },
+  "mangelder": {
+    "url": "magic-item/mangelder",
+    "page": "RH, p. 112"
+  },
+  "mansmasher": {
+    "url": "magic-item/mansmasher",
+    "page": "AJ:BB, p. 37"
+  },
   "mantle of drifting shadow": {
     "url": "magic-item/mantle-of-drifting-shadow",
     "page": "AJ:TMoC, p. 47"
@@ -4469,7 +5442,10 @@
     "url": "magic-item/mantle-of-the-damsel-elena",
     "page": "FoF, p. 105"
   },
-  "many arms": { "url": "magic-item/many-arms", "page": "DoC, p. 27" },
+  "many arms": {
+    "url": "magic-item/many-arms",
+    "page": "DoC, p. 27"
+  },
   "many-limbed fiend": {
     "url": "magic-item/many-limbed-fiend",
     "page": "RH, p. 111"
@@ -4537,12 +5513,16 @@
     "url": "magic-item/master-rune-of-immolation",
     "page": "FoF, p. 38"
   },
-  "master rune of piercing": { "url": "magic-item/master-rune-of-piercing" },
+  "master rune of piercing": {
+    "url": "magic-item/master-rune-of-piercing"
+  },
   "master rune of skalf blackhammer": {
     "url": "magic-item/master-rune-of-skalf-blackhammer",
     "page": "FoF, p. 33"
   },
-  "master rune of slaying": { "url": "magic-item/master-rune-of-slaying" },
+  "master rune of slaying": {
+    "url": "magic-item/master-rune-of-slaying"
+  },
   "master rune of smiting": {
     "url": "magic-item/master-rune-of-smiting",
     "page": "FoF, p. 33"
@@ -4567,8 +5547,14 @@
     "url": "magic-item/mathlanns-ire",
     "page": "AJ:HER, p. 37"
   },
-  "maw shard": { "url": "magic-item/maw-shard", "page": "AJ:AoGC, p. 44" },
-  "mawseeker": { "url": "magic-item/mawseeker", "page": "OK, p. 20" },
+  "maw shard": {
+    "url": "magic-item/maw-shard",
+    "page": "AJ:AoGC, p. 44"
+  },
+  "mawseeker": {
+    "url": "magic-item/mawseeker",
+    "page": "OK, p. 20"
+  },
   "merciw's locus": {
     "url": "magic-item/merciws-locus",
     "page": "FoF, p. 143"
@@ -4585,7 +5571,10 @@
     "url": "magic-item/mighty-serpents-scalemail",
     "page": "AJ:WoC, p. 47"
   },
-  "mirage banner": { "url": "magic-item/mirage-banner", "page": "RH, p. 151" },
+  "mirage banner": {
+    "url": "magic-item/mirage-banner",
+    "page": "RH, p. 151"
+  },
   "monster hunter's tapestry": {
     "url": "magic-item/monster-hunters-tapestry",
     "page": "AJ:TRoW, p. 47"
@@ -4602,7 +5591,10 @@
     "url": "magic-item/morning-star-of-fracasse",
     "page": "FoF, p. 104"
   },
-  "mountaineater": { "url": "magic-item/mountaineater", "page": "OK, p. 20" },
+  "mountaineater": {
+    "url": "magic-item/mountaineater",
+    "page": "OK, p. 20"
+  },
   "muscular monstrosity": {
     "url": "magic-item/muscular-monstrosity",
     "page": "RH, p. 111"
@@ -4611,12 +5603,18 @@
     "url": "magic-item/necklace-of-blessed-teef",
     "page": "AJ:O&GT, p. 48"
   },
-  "null stone": { "url": "magic-item/null-stone", "page": "FoF, p. 183" },
+  "null stone": {
+    "url": "magic-item/null-stone",
+    "page": "FoF, p. 183"
+  },
   "nurgling infestation": {
     "url": "magic-item/nurgling-infestation",
     "page": "DoC, p. 29"
   },
-  "oaken stave": { "url": "magic-item/oaken-stave", "page": "FoF, p. 144" },
+  "oaken stave": {
+    "url": "magic-item/oaken-stave",
+    "page": "FoF, p. 144"
+  },
   "obsidian dread-glaive": {
     "url": "magic-item/obsidian-dread-glaive",
     "page": "AJ:WoC, p. 46"
@@ -4629,13 +5627,22 @@
     "url": "magic-item/obsidian-vambraces",
     "page": "CD, p. 19"
   },
-  "ogre blade": { "url": "magic-item/ogre-blade", "page": "RB, p. 338" },
-  "opal amulet": { "url": "magic-item/opal-amulet", "page": "FoF, p. 182" },
+  "ogre blade": {
+    "url": "magic-item/ogre-blade",
+    "page": "RB, p. 338"
+  },
+  "opal amulet": {
+    "url": "magic-item/opal-amulet",
+    "page": "FoF, p. 182"
+  },
   "orb of midsummer": {
     "url": "magic-item/orb-of-midsummer",
     "page": "AJ:WER, p. 48"
   },
-  "orb of ptra": { "url": "magic-item/orb-of-ptra", "page": "AJ:TKoK, p. 48" },
+  "orb of ptra": {
+    "url": "magic-item/orb-of-ptra",
+    "page": "AJ:TKoK, p. 48"
+  },
   "order of the blazing sun": {
     "url": "magic-item/order-of-the-blazing-sun",
     "page": "AJ:EoM, p. 45"
@@ -4708,7 +5715,10 @@
     "url": "magic-item/phazerakts-kanopi",
     "page": "AJ:TKoK, p. 48"
   },
-  "piranha blade": { "url": "magic-item/piranha-blade", "page": "LM, p. 17" },
+  "piranha blade": {
+    "url": "magic-item/piranha-blade",
+    "page": "LM, p. 17"
+  },
   "poisonous slime": {
     "url": "magic-item/poisonous-slime",
     "page": "RH, p. 77"
@@ -4737,18 +5747,30 @@
     "url": "magic-item/potion-of-toughness",
     "page": "RB, p. 342"
   },
-  "power scroll": { "url": "magic-item/power-scroll", "page": "RB, p. 343" },
-  "power vortex": { "url": "magic-item/power-vortex", "page": "DoC, p. 31" },
+  "power scroll": {
+    "url": "magic-item/power-scroll",
+    "page": "RB, p. 343"
+  },
+  "power vortex": {
+    "url": "magic-item/power-vortex",
+    "page": "DoC, p. 31"
+  },
   "prayer icon of quenelles": {
     "url": "magic-item/prayer-icon-of-quenelles",
     "page": "FoF, p. 106"
   },
-  "primeval club": { "url": "magic-item/primeval-club", "page": "RH, p. 112" },
+  "primeval club": {
+    "url": "magic-item/primeval-club",
+    "page": "RH, p. 112"
+  },
   "prophetic foresight": {
     "url": "magic-item/prophetic-foresight",
     "page": "AJ:TRoW, p. 41"
   },
-  "pure of heart": { "url": "magic-item/pure-of-heart", "page": "FoF, p. 180" },
+  "pure of heart": {
+    "url": "magic-item/pure-of-heart",
+    "page": "FoF, p. 180"
+  },
   "railarian's mantle": {
     "url": "magic-item/railarians-mantle",
     "page": "FoF, p. 143"
@@ -4765,7 +5787,10 @@
     "url": "magic-item/razor-standard",
     "page": "RB, p. 341"
   },
-  "reaver bow": { "url": "magic-item/reaver-bow", "page": "FoF, p. 181" },
+  "reaver bow": {
+    "url": "magic-item/reaver-bow",
+    "page": "FoF, p. 181"
+  },
   "relic of the desert sun": {
     "url": "magic-item/relic-of-the-desert-sun",
     "page": "AJ:TKoK, p. 47"
@@ -4778,9 +5803,18 @@
     "url": "magic-item/ring-of-fortune",
     "page": "AJ:EoM, p. 48"
   },
-  "ring of fury": { "url": "magic-item/ring-of-fury", "page": "AJ:HER, p. 48" },
-  "ring of jet": { "url": "magic-item/ring-of-jet", "page": "AJ:DotSD, p. 48" },
-  "ring of taal": { "url": "magic-item/ring-of-taal", "page": "AJ:EoM, p. 48" },
+  "ring of fury": {
+    "url": "magic-item/ring-of-fury",
+    "page": "AJ:HER, p. 48"
+  },
+  "ring of jet": {
+    "url": "magic-item/ring-of-jet",
+    "page": "AJ:DotSD, p. 48"
+  },
+  "ring of taal": {
+    "url": "magic-item/ring-of-taal",
+    "page": "AJ:EoM, p. 48"
+  },
   "robes of phakth": {
     "url": "magic-item/robes-of-phakth",
     "page": "AJ:TRoB, p. 48"
@@ -4793,7 +5827,10 @@
     "url": "magic-item/rod-of-the-damned",
     "page": "AJ:WoC, p. 48"
   },
-  "rotten icon": { "url": "magic-item/rotten-icon", "page": "DoC, p. 29" },
+  "rotten icon": {
+    "url": "magic-item/rotten-icon",
+    "page": "DoC, p. 29"
+  },
   "royal mantle": {
     "url": "magic-item/royal-mantle",
     "page": "AJ:TKoK, p. 47"
@@ -4806,8 +5843,13 @@
     "url": "magic-item/ruby-ring-of-ruin",
     "page": "RB, p. 342"
   },
-  "rune maw": { "url": "magic-item/rune-maw", "page": "OK, p. 22" },
-  "rune of accuracy": { "url": "magic-item/rune-of-accuracy" },
+  "rune maw": {
+    "url": "magic-item/rune-maw",
+    "page": "OK, p. 22"
+  },
+  "rune of accuracy": {
+    "url": "magic-item/rune-of-accuracy"
+  },
   "rune of banishment": {
     "url": "magic-item/rune-of-banishment",
     "page": "FoF, p. 34"
@@ -4816,7 +5858,9 @@
     "url": "magic-item/rune-of-battle",
     "page": "FoF, p. 37"
   },
-  "rune of blazing fury": { "url": "magic-item/rune-of-blazing-fury" },
+  "rune of blazing fury": {
+    "url": "magic-item/rune-of-blazing-fury"
+  },
   "rune of burning": {
     "url": "magic-item/rune-of-burning",
     "page": "FoF, p. 38"
@@ -4825,7 +5869,9 @@
     "url": "magic-item/rune-of-cleaving",
     "page": "FoF, p. 34"
   },
-  "rune of concussive force": { "url": "magic-item/rune-of-concussive-force" },
+  "rune of concussive force": {
+    "url": "magic-item/rune-of-concussive-force"
+  },
   "rune of confusion": {
     "url": "magic-item/rune-of-confusion",
     "page": "FoF, p. 37"
@@ -4834,9 +5880,17 @@
     "url": "magic-item/rune-of-courage",
     "page": "FoF, p. 37"
   },
-  "rune of endless battle": { "url": "magic-item/rune-of-endless-battle" },
-  "rune of fear": { "url": "magic-item/rune-of-fear", "page": "FoF, p. 37" },
-  "rune of fire": { "url": "magic-item/rune-of-fire", "page": "FoF, p. 34" },
+  "rune of endless battle": {
+    "url": "magic-item/rune-of-endless-battle"
+  },
+  "rune of fear": {
+    "url": "magic-item/rune-of-fear",
+    "page": "FoF, p. 37"
+  },
+  "rune of fire": {
+    "url": "magic-item/rune-of-fire",
+    "page": "FoF, p. 34"
+  },
   "rune of forging": {
     "url": "magic-item/rune-of-forging",
     "page": "FoF, p. 38"
@@ -4845,12 +5899,28 @@
     "url": "magic-item/rune-of-fortitude",
     "page": "FoF, p. 35"
   },
-  "rune of fury": { "url": "magic-item/rune-of-fury", "page": "FoF, p. 34" },
-  "rune of grit": { "url": "magic-item/rune-of-grit" },
-  "rune of iron": { "url": "magic-item/rune-of-iron", "page": "FoF, p. 35" },
-  "rune of luck": { "url": "magic-item/rune-of-luck", "page": "FoF, p. 36" },
-  "rune of might": { "url": "magic-item/rune-of-might", "page": "FoF, p. 34" },
-  "rune of molten steel": { "url": "magic-item/rune-of-molten-steel" },
+  "rune of fury": {
+    "url": "magic-item/rune-of-fury",
+    "page": "FoF, p. 34"
+  },
+  "rune of grit": {
+    "url": "magic-item/rune-of-grit"
+  },
+  "rune of iron": {
+    "url": "magic-item/rune-of-iron",
+    "page": "FoF, p. 35"
+  },
+  "rune of luck": {
+    "url": "magic-item/rune-of-luck",
+    "page": "FoF, p. 36"
+  },
+  "rune of might": {
+    "url": "magic-item/rune-of-might",
+    "page": "FoF, p. 34"
+  },
+  "rune of molten steel": {
+    "url": "magic-item/rune-of-molten-steel"
+  },
   "rune of parrying": {
     "url": "magic-item/rune-of-parrying",
     "page": "FoF, p. 34"
@@ -4863,7 +5933,9 @@
     "url": "magic-item/rune-of-preservation",
     "page": "FoF, p. 35"
   },
-  "rune of rapid fire": { "url": "magic-item/rune-of-rapid-fire" },
+  "rune of rapid fire": {
+    "url": "magic-item/rune-of-rapid-fire"
+  },
   "rune of reloading": {
     "url": "magic-item/rune-of-reloading",
     "page": "FoF, p. 38"
@@ -4876,12 +5948,18 @@
     "url": "magic-item/rune-of-skewering",
     "page": "FoF, p. 38"
   },
-  "rune of speed": { "url": "magic-item/rune-of-speed", "page": "FoF, p. 34" },
+  "rune of speed": {
+    "url": "magic-item/rune-of-speed",
+    "page": "FoF, p. 34"
+  },
   "rune of spellbreaking": {
     "url": "magic-item/rune-of-spellbreaking",
     "page": "FoF, p. 36"
   },
-  "rune of stone": { "url": "magic-item/rune-of-stone", "page": "FoF, p. 35" },
+  "rune of stone": {
+    "url": "magic-item/rune-of-stone",
+    "page": "FoF, p. 35"
+  },
   "rune of striking": {
     "url": "magic-item/rune-of-striking",
     "page": "FoF, p. 34"
@@ -4890,14 +5968,22 @@
     "url": "magic-item/rune-of-the-beast-ascendant",
     "page": "RH, p. 111"
   },
-  "rune of the dauntless": { "url": "magic-item/rune-of-the-dauntless" },
-  "rune of the dishonoured": { "url": "magic-item/rune-of-the-dishonoured" },
+  "rune of the dauntless": {
+    "url": "magic-item/rune-of-the-dauntless"
+  },
+  "rune of the dishonoured": {
+    "url": "magic-item/rune-of-the-dishonoured"
+  },
   "rune of the furnace": {
     "url": "magic-item/rune-of-the-furnace",
     "page": "FoF, p. 36"
   },
-  "rune of the hateful": { "url": "magic-item/rune-of-the-hateful" },
-  "rune of the reckless": { "url": "magic-item/rune-of-the-reckless" },
+  "rune of the hateful": {
+    "url": "magic-item/rune-of-the-hateful"
+  },
+  "rune of the reckless": {
+    "url": "magic-item/rune-of-the-reckless"
+  },
   "rune of the true beast": {
     "url": "magic-item/rune-of-the-true-beast",
     "page": "RH, p. 113"
@@ -4906,8 +5992,13 @@
     "url": "magic-item/rune-of-warding",
     "page": "FoF, p. 36"
   },
-  "rune of wrath": { "url": "magic-item/rune-of-wrath" },
-  "runefang": { "url": "magic-item/runefang", "page": "FoF, p. 74" },
+  "rune of wrath": {
+    "url": "magic-item/rune-of-wrath"
+  },
+  "runefang": {
+    "url": "magic-item/runefang",
+    "page": "FoF, p. 74"
+  },
   "sacrament of the lady": {
     "url": "magic-item/sacrament-of-the-lady",
     "page": "FoF, p. 106"
@@ -4920,7 +6011,10 @@
     "url": "magic-item/scale-of-false-promise",
     "page": "AJ:TMoC, p. 47"
   },
-  "scarab brooch": { "url": "magic-item/scarab-brooch", "page": "RH, p. 152" },
+  "scarab brooch": {
+    "url": "magic-item/scarab-brooch",
+    "page": "RH, p. 152"
+  },
   "sceptre of de noirot": {
     "url": "magic-item/sceptre-of-de-noirot",
     "page": "VC, p. 26"
@@ -5001,7 +6095,10 @@
     "url": "magic-item/scrolls-of-wei-jin",
     "page": "AJ:DotSD, p. 48"
   },
-  "sea guard": { "url": "magic-item/sea-guard", "page": "FoF, p. 180" },
+  "sea guard": {
+    "url": "magic-item/sea-guard",
+    "page": "FoF, p. 180"
+  },
   "sea raider's crest": {
     "url": "magic-item/sea-raiders-crest",
     "page": "AJ:WoC, p. 47"
@@ -5014,8 +6111,14 @@
     "url": "magic-item/seed-of-rebirth",
     "page": "FoF, p. 183"
   },
-  "serpent staff": { "url": "magic-item/serpent-staff", "page": "RH, p. 150" },
-  "shadow magnet": { "url": "magic-item/shadow-magnet", "page": "SK, p. 21" },
+  "serpent staff": {
+    "url": "magic-item/serpent-staff",
+    "page": "RH, p. 150"
+  },
+  "shadow magnet": {
+    "url": "magic-item/shadow-magnet",
+    "page": "SK, p. 21"
+  },
   "shadow stalker": {
     "url": "magic-item/shadow-stalker",
     "page": "FoF, p. 179"
@@ -5072,9 +6175,18 @@
     "url": "magic-item/sigil-of-the-mage-queen",
     "page": "AJ:WER, p. 48"
   },
-  "silver mirror": { "url": "magic-item/silver-mirror", "page": "FoF, p. 106" },
-  "silvery wand": { "url": "magic-item/silvery-wand", "page": "FoF, p. 183" },
-  "siren song": { "url": "magic-item/siren-song", "page": "DoC, p. 30" },
+  "silver mirror": {
+    "url": "magic-item/silver-mirror",
+    "page": "FoF, p. 106"
+  },
+  "silvery wand": {
+    "url": "magic-item/silvery-wand",
+    "page": "FoF, p. 183"
+  },
+  "siren song": {
+    "url": "magic-item/siren-song",
+    "page": "DoC, p. 30"
+  },
   "siren standard": {
     "url": "magic-item/siren-standard",
     "page": "DoC, p. 30"
@@ -5083,21 +6195,42 @@
     "url": "magic-item/siriennes-locket",
     "page": "FoF, p. 105"
   },
-  "skalm": { "url": "magic-item/skalm", "page": "SK, p. 22" },
-  "skavenbrew": { "url": "magic-item/skavenbrew", "page": "SK, p. 22" },
+  "skalm": {
+    "url": "magic-item/skalm",
+    "page": "SK, p. 22"
+  },
+  "skavenbrew": {
+    "url": "magic-item/skavenbrew",
+    "page": "SK, p. 22"
+  },
   "skavenpelt banner": {
     "url": "magic-item/skavenpelt-banner",
     "page": "LM, p. 18"
   },
-  "skin of man": { "url": "magic-item/skin-of-man", "page": "RH, p. 114" },
+  "skin of man": {
+    "url": "magic-item/skin-of-man",
+    "page": "RH, p. 114"
+  },
   "skirmisher's blade": {
     "url": "magic-item/skirmishers-blade",
     "page": "BMGC, p. 46"
   },
-  "skull of katam": { "url": "magic-item/skull-of-katam", "page": "RH, p. 80" },
-  "skull staff": { "url": "magic-item/skull-staff", "page": "VC, p. 26" },
-  "skull totem": { "url": "magic-item/skull-totem", "page": "DoC, p. 28" },
-  "skullplucker": { "url": "magic-item/skullplucker", "page": "OK, p. 21" },
+  "skull of katam": {
+    "url": "magic-item/skull-of-katam",
+    "page": "RH, p. 80"
+  },
+  "skull staff": {
+    "url": "magic-item/skull-staff",
+    "page": "VC, p. 26"
+  },
+  "skull totem": {
+    "url": "magic-item/skull-totem",
+    "page": "DoC, p. 28"
+  },
+  "skullplucker": {
+    "url": "magic-item/skullplucker",
+    "page": "OK, p. 21"
+  },
   "slayer's hourglass": {
     "url": "magic-item/slayers-hourglass",
     "page": "AJ:EoM, p. 47"
@@ -5106,11 +6239,26 @@
     "url": "magic-item/sloppity-bilepiper",
     "page": "DoC, p. 29"
   },
-  "slug-skin": { "url": "magic-item/slug-skin", "page": "RH, p. 111" },
-  "sorcerous void": { "url": "magic-item/sorcerous-void", "page": "LM, p. 16" },
-  "sorrow's end": { "url": "magic-item/sorrows-end", "page": "AJ:KoB, p. 39" },
-  "soul of stone": { "url": "magic-item/soul-of-stone", "page": "LM, p. 16" },
-  "spangleshard": { "url": "magic-item/spangleshard", "page": "OK, p. 22" },
+  "slug-skin": {
+    "url": "magic-item/slug-skin",
+    "page": "RH, p. 111"
+  },
+  "sorcerous void": {
+    "url": "magic-item/sorcerous-void",
+    "page": "LM, p. 16"
+  },
+  "sorrow's end": {
+    "url": "magic-item/sorrows-end",
+    "page": "AJ:KoB, p. 39"
+  },
+  "soul of stone": {
+    "url": "magic-item/soul-of-stone",
+    "page": "LM, p. 16"
+  },
+  "spangleshard": {
+    "url": "magic-item/spangleshard",
+    "page": "OK, p. 22"
+  },
   "sparkly wizard finda": {
     "url": "magic-item/sparkly-wizard-finda",
     "page": "AJ:O&GT, p. 47"
@@ -5123,7 +6271,10 @@
     "url": "magic-item/spear-of-twilight",
     "page": "FoF, p. 142"
   },
-  "spell eater": { "url": "magic-item/spell-eater", "page": "DoC, p. 28" },
+  "spell eater": {
+    "url": "magic-item/spell-eater",
+    "page": "DoC, p. 28"
+  },
   "spell familiar": {
     "url": "magic-item/spell-familiar",
     "page": "VC, p. 26, RH, p. 80"
@@ -5132,7 +6283,10 @@
     "url": "magic-item/spelleater-axe",
     "page": "RB, p. 339"
   },
-  "spellshield": { "url": "magic-item/spellshield", "page": "RB, p. 340" },
+  "spellshield": {
+    "url": "magic-item/spellshield",
+    "page": "RB, p. 340"
+  },
   "spellthieving sword": {
     "url": "magic-item/spellthieving-sword",
     "page": "RH, p. 78"
@@ -5185,7 +6339,10 @@
     "url": "magic-item/staff-of-the-lost-sun",
     "page": "LM, p. 17"
   },
-  "stalwart rune": { "url": "magic-item/stalwart-rune", "page": "FoF, p. 38" },
+  "stalwart rune": {
+    "url": "magic-item/stalwart-rune",
+    "page": "FoF, p. 38"
+  },
   "standard of chaotic glory": {
     "url": "magic-item/standard-of-chaotic-glory",
     "page": "DoC, p. 27"
@@ -5218,13 +6375,22 @@
     "url": "magic-item/standard-of-wei-jin",
     "page": "AJ:AoGC, p. 43"
   },
-  "star lance": { "url": "magic-item/star-lance", "page": "AJ:HER, p. 46" },
+  "star lance": {
+    "url": "magic-item/star-lance",
+    "page": "AJ:HER, p. 46"
+  },
   "stone of spite": {
     "url": "magic-item/stone-of-spite",
     "page": "RH, p. 114"
   },
-  "storm banner": { "url": "magic-item/storm-banner", "page": "SK, p. 21" },
-  "storm daemon": { "url": "magic-item/storm-daemon", "page": "SK, p. 22" },
+  "storm banner": {
+    "url": "magic-item/storm-banner",
+    "page": "SK, p. 21"
+  },
+  "storm daemon": {
+    "url": "magic-item/storm-daemon",
+    "page": "SK, p. 22"
+  },
   "storm's wrath": {
     "url": "magic-item/storms-wrath",
     "page": "AJ:WoC, p. 34"
@@ -5233,7 +6399,10 @@
     "url": "magic-item/stream-of-contagion",
     "page": "DoC, p. 29"
   },
-  "strollaz' rune": { "url": "magic-item/strollaz-rune", "page": "FoF, p. 37" },
+  "strollaz' rune": {
+    "url": "magic-item/strollaz-rune",
+    "page": "FoF, p. 37"
+  },
   "sun & moon blades": {
     "url": "magic-item/sun-and-moon-blades",
     "page": "AJ:AoGC, p. 42"
@@ -5258,7 +6427,10 @@
     "url": "magic-item/sword-of-justice",
     "page": "FoF, p. 74"
   },
-  "sword of kings": { "url": "magic-item/sword-of-kings", "page": "VC, p. 24" },
+  "sword of kings": {
+    "url": "magic-item/sword-of-kings",
+    "page": "VC, p. 24"
+  },
   "sword of might": {
     "url": "magic-item/sword-of-might",
     "page": "RB, p. 339"
@@ -5267,7 +6439,10 @@
     "url": "magic-item/sword-of-reaving",
     "page": "AJ:TMoC, p. 46"
   },
-  "sword of ruin": { "url": "magic-item/sword-of-ruin", "page": "DE, p. 22" },
+  "sword of ruin": {
+    "url": "magic-item/sword-of-ruin",
+    "page": "DE, p. 22"
+  },
   "sword of sorrow": {
     "url": "magic-item/sword-of-sorrow",
     "page": "AJ:TRoW, p. 46"
@@ -5328,7 +6503,10 @@
     "url": "magic-item/taskmasters-scourge",
     "page": "AJ:WoC, p. 46"
   },
-  "tenderiser": { "url": "magic-item/tenderiser", "page": "OK, p. 21" },
+  "tenderiser": {
+    "url": "magic-item/tenderiser",
+    "page": "OK, p. 21"
+  },
   "the accursed armour": {
     "url": "magic-item/the-accursed-armour",
     "page": "VC, p. 25"
@@ -5361,7 +6539,9 @@
     "url": "magic-item/the-axe-of-abandon",
     "page": "AJ:TRoB, p. 46"
   },
-  "the axe of dargo": { "url": "magic-item/the-axe-of-dargo" },
+  "the axe of dargo": {
+    "url": "magic-item/the-axe-of-dargo"
+  },
   "the axes of khorgor": {
     "url": "magic-item/the-axes-of-khorgor",
     "page": "AJ:BB, p. 46"
@@ -5462,7 +6642,10 @@
     "url": "magic-item/the-dolorous-blade",
     "page": "AJ:KoB, p. 37"
   },
-  "the fellblade": { "url": "magic-item/the-fellblade", "page": "SK, p. 20" },
+  "the fellblade": {
+    "url": "magic-item/the-fellblade",
+    "page": "SK, p. 20"
+  },
   "the fires of nan-gau": {
     "url": "magic-item/the-fires-of-nan-gau",
     "page": "AJ:DotSD, p. 48"
@@ -5615,7 +6798,9 @@
     "url": "magic-item/the-skull-of-the-unicorn-lord",
     "page": "AJ:BB, p. 37"
   },
-  "the slayer crown": { "url": "magic-item/the-slayer-crown" },
+  "the slayer crown": {
+    "url": "magic-item/the-slayer-crown"
+  },
   "the soiled tapestry": {
     "url": "magic-item/the-soiled-tapestry",
     "page": "AJ:BB, p. 47"
@@ -5672,8 +6857,14 @@
     "url": "magic-item/thornspitter-stave",
     "page": "BMGC, p. 46"
   },
-  "thundermace": { "url": "magic-item/thundermace", "page": "OK, p. 21" },
-  "tome of furion": { "url": "magic-item/tome-of-furion", "page": "DE, p. 24" },
+  "thundermace": {
+    "url": "magic-item/thundermace",
+    "page": "OK, p. 21"
+  },
+  "tome of furion": {
+    "url": "magic-item/tome-of-furion",
+    "page": "DE, p. 24"
+  },
   "tome of midnight": {
     "url": "magic-item/tome-of-midnight",
     "page": "AJ:EoM, p. 48"
@@ -5694,7 +6885,10 @@
     "url": "magic-item/totem-of-prophecy",
     "page": "LM, p. 18"
   },
-  "totem of rust": { "url": "magic-item/totem-of-rust", "page": "RH, p. 113" },
+  "totem of rust": {
+    "url": "magic-item/totem-of-rust",
+    "page": "RH, p. 113"
+  },
   "totem of wrath": {
     "url": "magic-item/totem-of-wrath",
     "page": "AJ:TRoW, p. 47"
@@ -5727,7 +6921,10 @@
     "url": "magic-item/twice-blessed-armour",
     "page": "AJ:EoM, p. 47"
   },
-  "twin heads": { "url": "magic-item/twin-heads", "page": "DoC, p. 31" },
+  "twin heads": {
+    "url": "magic-item/twin-heads",
+    "page": "DoC, p. 31"
+  },
   "twin-tailed wand": {
     "url": "magic-item/twin-tailed-wand",
     "page": "AJ:EoM, p. 48"
@@ -5744,7 +6941,10 @@
     "url": "magic-item/valorous-standard",
     "page": "FoF, p. 105"
   },
-  "vaul's wrath": { "url": "magic-item/vauls-wrath", "page": "AJ:WER, p. 46" },
+  "vaul's wrath": {
+    "url": "magic-item/vauls-wrath",
+    "page": "AJ:WER, p. 46"
+  },
   "venom of the firefly frog": {
     "url": "magic-item/venom-of-the-firefly-frog",
     "page": "LM, p. 19"
@@ -5825,9 +7025,18 @@
     "url": "magic-item/von-trickschottes-wondrous-arquebus",
     "page": "AJ:EoM, p. 46"
   },
-  "waaagh! banner": { "url": "magic-item/waaagh-banner", "page": "RH, p. 43" },
-  "wailing arrow": { "url": "magic-item/wailing-arrow", "page": "FoF, p. 144" },
-  "wand of jet": { "url": "magic-item/wand-of-jet", "page": "RB, p. 343" },
+  "waaagh! banner": {
+    "url": "magic-item/waaagh-banner",
+    "page": "RH, p. 43"
+  },
+  "wailing arrow": {
+    "url": "magic-item/wailing-arrow",
+    "page": "FoF, p. 144"
+  },
+  "wand of jet": {
+    "url": "magic-item/wand-of-jet",
+    "page": "RB, p. 343"
+  },
   "wand of wych elm": {
     "url": "magic-item/wand-of-wych-elm",
     "page": "FoF, p. 144"
@@ -5836,7 +7045,10 @@
     "url": "magic-item/wandering-deliberations",
     "page": "LM, p. 16"
   },
-  "war banner": { "url": "magic-item/war-banner", "page": "RB, p. 341" },
+  "war banner": {
+    "url": "magic-item/war-banner",
+    "page": "RB, p. 341"
+  },
   "warden of saphery": {
     "url": "magic-item/warden-of-saphery",
     "page": "FoF, p. 180"
@@ -5845,7 +7057,10 @@
     "url": "magic-item/warding-splint",
     "page": "AJ:TKoK, p. 47"
   },
-  "warp condenser": { "url": "magic-item/warp-condenser", "page": "SK, p. 22" },
+  "warp condenser": {
+    "url": "magic-item/warp-condenser",
+    "page": "SK, p. 22"
+  },
   "warpstone amulet": {
     "url": "magic-item/warpstone-amulet",
     "page": "SK, p. 21"
@@ -5858,9 +7073,17 @@
     "url": "magic-item/warpstone-tokens",
     "page": "SK, p. 22"
   },
-  "warrior's rune": { "url": "magic-item/warriors-rune" },
-  "weeping blade": { "url": "magic-item/weeping-blade", "page": "SK, p. 20" },
-  "whip of agony": { "url": "magic-item/whip-of-agony", "page": "DE, p. 22" },
+  "warrior's rune": {
+    "url": "magic-item/warriors-rune"
+  },
+  "weeping blade": {
+    "url": "magic-item/weeping-blade",
+    "page": "SK, p. 20"
+  },
+  "whip of agony": {
+    "url": "magic-item/whip-of-agony",
+    "page": "DE, p. 22"
+  },
   "wild rider kindred": {
     "url": "magic-item/wild-rider-kindred",
     "page": "AJ:WER, p. 43"
@@ -5873,7 +7096,10 @@
     "url": "magic-item/will-of-tzeentch",
     "page": "DoC, p. 31"
   },
-  "winged horror": { "url": "magic-item/winged-horror", "page": "DoC, p. 27" },
+  "winged horror": {
+    "url": "magic-item/winged-horror",
+    "page": "DoC, p. 27"
+  },
   "witch hunter's ward": {
     "url": "magic-item/witch-hunters-ward",
     "page": "AJ:EoM, p. 47"
@@ -5882,8 +7108,14 @@
     "url": "magic-item/wizards-familiar",
     "page": "FoF, p. 76"
   },
-  "wizard's staff": { "url": "magic-item/wizards-staff", "page": "FoF, p. 76" },
-  "wizarding hat": { "url": "magic-item/wizarding-hat", "page": "RB, p. 342" },
+  "wizard's staff": {
+    "url": "magic-item/wizards-staff",
+    "page": "FoF, p. 76"
+  },
+  "wizarding hat": {
+    "url": "magic-item/wizarding-hat",
+    "page": "RB, p. 342"
+  },
   "wollopa's one hit wunda": {
     "url": "magic-item/wollopas-one-hit-wunda",
     "page": "RH, p. 42"
@@ -5892,7 +7124,10 @@
     "url": "magic-item/woodsmans-axe",
     "page": "AJ:HER, p. 46"
   },
-  "wraithstone": { "url": "magic-item/wraithstone", "page": "FoF, p. 144" },
+  "wraithstone": {
+    "url": "magic-item/wraithstone",
+    "page": "FoF, p. 144"
+  },
   "wyrdstone shard": {
     "url": "magic-item/wyrdstone-shard",
     "page": "BMGC, p. 48"
@@ -21560,7 +22795,10 @@
     "troopType": "WB",
     "page": "RH, p. 70"
   },
-  "'ere we go!": { "url": "spell/ere-we-go", "page": "RB, p. 335" },
+  "'ere we go!": {
+    "url": "spell/ere-we-go",
+    "page": "RB, p. 335"
+  },
   "'neath the shaden wodespan": {
     "url": "spell/neath-the-shaden-wodespan",
     "page": "AJ:BB, p. 45"
@@ -21569,30 +22807,64 @@
     "url": "spell/accursed-mirror",
     "page": "AJ:AoGC, p. 47"
   },
-  "acidic bile": { "url": "spell/acidic-bile" },
-  "acquiescence": { "url": "spell/acquiescence", "page": "RH, p. 83" },
+  "acidic bile": {
+    "url": "spell/acidic-bile"
+  },
+  "acquiescence": {
+    "url": "spell/acquiescence",
+    "page": "RH, p. 83"
+  },
   "ancestral warriors": {
     "url": "spell/ancestral-warriors",
     "page": "AJ:AoGC, p. 47"
   },
-  "apotheosis": { "url": "spell/apotheosis", "page": "LM, p. 21" },
-  "arcane urgency": { "url": "spell/arcane-urgency", "page": "RB, p. 321" },
+  "apotheosis": {
+    "url": "spell/apotheosis",
+    "page": "LM, p. 21"
+  },
+  "arcane urgency": {
+    "url": "spell/arcane-urgency",
+    "page": "RB, p. 321"
+  },
   "ariel's blessing": {
     "url": "spell/ariels-blessing",
     "page": "AJ:WER, p. 45"
   },
-  "bad moon rizin'": { "url": "spell/bad-moon-rizin", "page": "RB, p. 335" },
-  "battle lust": { "url": "spell/battle-lust", "page": "RB, p. 325" },
-  "big smartz": { "url": "spell/big-smartz" },
-  "black horror": { "url": "spell/black-horror", "page": "DE, p. 26" },
+  "bad moon rizin'": {
+    "url": "spell/bad-moon-rizin",
+    "page": "RB, p. 335"
+  },
+  "battle lust": {
+    "url": "spell/battle-lust",
+    "page": "RB, p. 325"
+  },
+  "big smartz": {
+    "url": "spell/big-smartz"
+  },
+  "black horror": {
+    "url": "spell/black-horror",
+    "page": "DE, p. 26"
+  },
   "blackened bolts": {
     "url": "spell/blackened-bolts",
     "page": "AJ:TRoW, p. 45"
   },
-  "blue fire": { "url": "spell/blue-fire", "page": "RH, p. 83" },
-  "brain bursta": { "url": "spell/brain-bursta", "page": "RH, p. 47" },
-  "burning gaze": { "url": "spell/burning-gaze", "page": "FoF, p. 109" },
-  "cacophonic hymn": { "url": "spell/cacophonic-hymn", "page": "DoC, p. 34" },
+  "blue fire": {
+    "url": "spell/blue-fire",
+    "page": "RH, p. 83"
+  },
+  "brain bursta": {
+    "url": "spell/brain-bursta",
+    "page": "RH, p. 47"
+  },
+  "burning gaze": {
+    "url": "spell/burning-gaze",
+    "page": "FoF, p. 109"
+  },
+  "cacophonic hymn": {
+    "url": "spell/cacophonic-hymn",
+    "page": "DoC, p. 34"
+  },
   "call of the wild": {
     "url": "spell/call-of-the-wild",
     "page": "AJ:BB, p. 45"
@@ -21625,7 +22897,10 @@
     "url": "spell/courage-of-aenarion",
     "page": "FoF, p. 186"
   },
-  "crawling mists": { "url": "spell/crawling-mists", "page": "AJ:TRoW, p. 45" },
+  "crawling mists": {
+    "url": "spell/crawling-mists",
+    "page": "AJ:TRoW, p. 45"
+  },
   "curse of arrow attraction": {
     "url": "spell/curse-of-arrow-attraction",
     "page": "RB, p. 321"
@@ -21634,35 +22909,86 @@
     "url": "spell/curse-of-cowardly-flight",
     "page": "RB, p. 321"
   },
-  "curse of hashut": { "url": "spell/curse-of-hashut", "page": "CD, p. 21" },
-  "curse of years": { "url": "spell/curse-of-years", "page": "RB, p. 333" },
-  "cursing word": { "url": "spell/cursing-word", "page": "DE, p. 26" },
+  "curse of hashut": {
+    "url": "spell/curse-of-hashut",
+    "page": "CD, p. 21"
+  },
+  "curse of years": {
+    "url": "spell/curse-of-years",
+    "page": "RB, p. 333"
+  },
+  "cursing word": {
+    "url": "spell/cursing-word",
+    "page": "DE, p. 26"
+  },
   "daemonic familiars": {
     "url": "spell/daemonic-familiars",
     "page": "RB, p. 323"
   },
-  "daemonic vessel": { "url": "spell/daemonic-vessel", "page": "RB, p. 323" },
-  "daemonic vigour": { "url": "spell/daemonic-vigour", "page": "RB, p. 323" },
-  "deathly cabal": { "url": "spell/deathly-cabal", "page": "RB, p. 333" },
-  "devolve": { "url": "spell/devolve", "page": "RH, p. 117" },
+  "daemonic vessel": {
+    "url": "spell/daemonic-vessel",
+    "page": "RB, p. 323"
+  },
+  "daemonic vigour": {
+    "url": "spell/daemonic-vigour",
+    "page": "RB, p. 323"
+  },
+  "deathly cabal": {
+    "url": "spell/deathly-cabal",
+    "page": "RB, p. 333"
+  },
+  "devolve": {
+    "url": "spell/devolve",
+    "page": "RH, p. 117"
+  },
   "djaf's incantation of cursed blades": {
     "url": "spell/djafs-incantation-of-cursed-blades",
     "page": "RH, p. 155"
   },
-  "doombolt": { "url": "spell/doombolt", "page": "RB, p. 324" },
-  "drain magic": { "url": "spell/drain-magic", "page": "RB, p. 328" },
-  "durthu's wrath": { "url": "spell/durthus-wrath", "page": "AJ:WER, p. 45" },
-  "earthen ramparts": { "url": "spell/earthen-ramparts", "page": "RB, p. 327" },
-  "evil sun shinin'": { "url": "spell/evil-sun-shinin", "page": "RB, p. 335" },
+  "doombolt": {
+    "url": "spell/doombolt",
+    "page": "RB, p. 324"
+  },
+  "drain magic": {
+    "url": "spell/drain-magic",
+    "page": "RB, p. 328"
+  },
+  "durthu's wrath": {
+    "url": "spell/durthus-wrath",
+    "page": "AJ:WER, p. 45"
+  },
+  "earthen ramparts": {
+    "url": "spell/earthen-ramparts",
+    "page": "RB, p. 327"
+  },
+  "evil sun shinin'": {
+    "url": "spell/evil-sun-shinin",
+    "page": "RB, p. 335"
+  },
   "fiery convocation": {
     "url": "spell/fiery-convocation",
     "page": "RB, p. 329"
   },
-  "fireball": { "url": "spell/fireball", "page": "RB, p. 321" },
-  "fist of gork": { "url": "spell/fist-of-gork-or-mork", "page": "RB, p. 334" },
-  "flames of hashut": { "url": "spell/flames-of-hashut", "page": "CD, p. 21" },
-  "flaming sword": { "url": "spell/flaming-sword", "page": "RB, p. 327" },
-  "fleshy abundance": { "url": "spell/fleshy-abundance", "page": "RH, p. 83" },
+  "fireball": {
+    "url": "spell/fireball",
+    "page": "RB, p. 321"
+  },
+  "fist of gork": {
+    "url": "spell/fist-of-gork-or-mork",
+    "page": "RB, p. 334"
+  },
+  "flames of hashut": {
+    "url": "spell/flames-of-hashut",
+    "page": "CD, p. 21"
+  },
+  "flaming sword": {
+    "url": "spell/flaming-sword",
+    "page": "RB, p. 327"
+  },
+  "fleshy abundance": {
+    "url": "spell/fleshy-abundance",
+    "page": "RH, p. 83"
+  },
   "flock of doom beastmen": {
     "url": "spell/flock-of-doom-beastmen",
     "page": "AJ:BB, p. 45"
@@ -21671,14 +22997,25 @@
     "url": "spell/flock-of-doom-wood-elves",
     "page": "FoF, p. 146"
   },
-  "foetid whirlpool": { "url": "spell/foetid-whirlpool" },
-  "foot of gork": { "url": "spell/foot-of-gork-or-mork", "page": "RB, p. 335" },
-  "forest walker": { "url": "spell/forest-walker", "page": "FoF, p. 146" },
+  "foetid whirlpool": {
+    "url": "spell/foetid-whirlpool"
+  },
+  "foot of gork": {
+    "url": "spell/foot-of-gork-or-mork",
+    "page": "RB, p. 335"
+  },
+  "forest walker": {
+    "url": "spell/forest-walker",
+    "page": "FoF, p. 146"
+  },
   "fury of athel loren": {
     "url": "spell/fury-of-athel-loren",
     "page": "AJ:WER, p. 45"
   },
-  "fury of khaine": { "url": "spell/fury-of-khaine", "page": "RB, p. 329" },
+  "fury of khaine": {
+    "url": "spell/fury-of-khaine",
+    "page": "RB, p. 329"
+  },
   "fury of the beast": {
     "url": "spell/fury-of-the-beast",
     "page": "AJ:BB, p. 45"
@@ -21687,14 +23024,38 @@
     "url": "spell/gathering-darkness",
     "page": "RB, p. 323"
   },
-  "gaze of gork": { "url": "spell/gaze-of-gork", "page": "RH, p. 47" },
-  "gift of mutation": { "url": "spell/gift-of-mutation", "page": "DoC, p. 34" },
-  "glittering robe": { "url": "spell/glittering-robe", "page": "RB, p. 330" },
-  "great bastion": { "url": "spell/great-bastion", "page": "AJ:AoGC, p. 46" },
-  "hammerhand": { "url": "spell/hammerhand", "page": "RB, p. 320" },
-  "hand of khaine": { "url": "spell/hand-of-khaine", "page": "FoF, p. 186" },
-  "hand of mork": { "url": "spell/hand-of-mork-or-gork", "page": "RB, p. 335" },
-  "hellish vigour": { "url": "spell/hellish-vigour", "page": "VC, p. 29" },
+  "gaze of gork": {
+    "url": "spell/gaze-of-gork",
+    "page": "RH, p. 47"
+  },
+  "gift of mutation": {
+    "url": "spell/gift-of-mutation",
+    "page": "DoC, p. 34"
+  },
+  "glittering robe": {
+    "url": "spell/glittering-robe",
+    "page": "RB, p. 330"
+  },
+  "great bastion": {
+    "url": "spell/great-bastion",
+    "page": "AJ:AoGC, p. 46"
+  },
+  "hammerhand": {
+    "url": "spell/hammerhand",
+    "page": "RB, p. 320"
+  },
+  "hand of khaine": {
+    "url": "spell/hand-of-khaine",
+    "page": "FoF, p. 186"
+  },
+  "hand of mork": {
+    "url": "spell/hand-of-mork-or-gork",
+    "page": "RB, p. 335"
+  },
+  "hellish vigour": {
+    "url": "spell/hellish-vigour",
+    "page": "VC, p. 29"
+  },
   "hidden pathways": {
     "url": "spell/hidden-pathways",
     "page": "AJ:WER, p. 45"
@@ -21703,13 +23064,22 @@
     "url": "spell/in-the-gloaming-wildwood",
     "page": "AJ:BB, p. 45"
   },
-  "infernal gateway": { "url": "spell/infernal-gateway", "page": "RB, p. 325" },
-  "itchy nuisance": { "url": "spell/itchy-nuisance", "page": "RH, p. 47" },
+  "infernal gateway": {
+    "url": "spell/infernal-gateway",
+    "page": "RB, p. 325"
+  },
+  "itchy nuisance": {
+    "url": "spell/itchy-nuisance",
+    "page": "RH, p. 47"
+  },
   "khsar's incantation of the desert wind": {
     "url": "spell/khsars-incantation-of-the-desert-wind",
     "page": "RH, p. 155"
   },
-  "light of death": { "url": "spell/light-of-death", "page": "RH, p. 149" },
+  "light of death": {
+    "url": "spell/light-of-death",
+    "page": "RH, p. 149"
+  },
   "light of protection": {
     "url": "spell/light-of-protection",
     "page": "RH, p. 149"
@@ -21718,28 +23088,68 @@
     "url": "spell/maelstrom-of-chaos",
     "page": "AJ:TRoW, p. 44"
   },
-  "mantle of ghorok": { "url": "spell/mantle-of-ghorok", "page": "RH, p. 117" },
-  "miasmic mirage": { "url": "spell/miasmic-mirage", "page": "RB, p. 331" },
+  "mantle of ghorok": {
+    "url": "spell/mantle-of-ghorok",
+    "page": "RH, p. 117"
+  },
+  "miasmic mirage": {
+    "url": "spell/miasmic-mirage",
+    "page": "RB, p. 331"
+  },
   "might of heaven & earth": {
     "url": "spell/might-of-heaven-and-earth",
     "page": "AJ:AoGC, p. 46"
   },
-  "mind razor": { "url": "spell/mind-razor", "page": "RB, p. 331" },
-  "monsoon": { "url": "spell/monsoon", "page": "LM, p. 21" },
-  "mork’s curse": { "url": "spell/morks-curse", "page": "RH, p. 47" },
-  "oaken shield": { "url": "spell/oaken-shield", "page": "RB, p. 321" },
-  "phantasmagoria": { "url": "spell/phantasmagoria", "page": "RB, p. 325" },
-  "pillar of fire": { "url": "spell/pillar-of-fire", "page": "RB, p. 321" },
-  "pink fire": { "url": "spell/pink-fire", "page": "DoC, p. 34" },
-  "plague of rust": { "url": "spell/plague-of-rust", "page": "RB, p. 327" },
-  "plague wind": { "url": "spell/plague-wind", "page": "DoC, p. 34" },
+  "mind razor": {
+    "url": "spell/mind-razor",
+    "page": "RB, p. 331"
+  },
+  "monsoon": {
+    "url": "spell/monsoon",
+    "page": "LM, p. 21"
+  },
+  "mork’s curse": {
+    "url": "spell/morks-curse",
+    "page": "RH, p. 47"
+  },
+  "oaken shield": {
+    "url": "spell/oaken-shield",
+    "page": "RB, p. 321"
+  },
+  "phantasmagoria": {
+    "url": "spell/phantasmagoria",
+    "page": "RB, p. 325"
+  },
+  "pillar of fire": {
+    "url": "spell/pillar-of-fire",
+    "page": "RB, p. 321"
+  },
+  "pink fire": {
+    "url": "spell/pink-fire",
+    "page": "DoC, p. 34"
+  },
+  "plague of rust": {
+    "url": "spell/plague-of-rust",
+    "page": "RB, p. 327"
+  },
+  "plague wind": {
+    "url": "spell/plague-wind",
+    "page": "DoC, p. 34"
+  },
   "primordial gloom": {
     "url": "spell/primordial-gloom",
     "page": "AJ:BB, p. 44"
   },
-  "raise dead": { "url": "spell/raise-dead", "page": "VC, p. 29" },
-  "rapid regeneration": { "url": "spell/rapid-regeneration" },
-  "ravenous recourse": { "url": "spell/ravenous-recourse" },
+  "raise dead": {
+    "url": "spell/raise-dead",
+    "page": "VC, p. 29"
+  },
+  "rapid regeneration": {
+    "url": "spell/rapid-regeneration"
+  },
+  "ravenous recourse": {
+    "url": "spell/ravenous-recourse"
+  },
   "rune of haste & urgency": {
     "url": "spell/rune-of-haste-and-urgency",
     "page": "FoF, p. 15"
@@ -21756,7 +23166,10 @@
     "url": "spell/rune-of-wrath-and-ruin",
     "page": "FoF, p. 15"
   },
-  "sapping blight": { "url": "spell/sapping-blight", "page": "AJ:WER, p. 45" },
+  "sapping blight": {
+    "url": "spell/sapping-blight",
+    "page": "AJ:WER, p. 45"
+  },
   "shadowed assailants": {
     "url": "spell/shadowed-assailants",
     "page": "AJ:TRoW, p. 45"
@@ -21769,26 +23182,50 @@
     "url": "spell/shimmering-dragon",
     "page": "RB, p. 331"
   },
-  "skitterleap": { "url": "spell/skitterleap", "page": "SK, p. 24" },
-  "soul eater": { "url": "spell/soul-eater", "page": "RB, p. 325" },
+  "skitterleap": {
+    "url": "spell/skitterleap",
+    "page": "SK, p. 24"
+  },
+  "soul eater": {
+    "url": "spell/soul-eater",
+    "page": "RB, p. 325"
+  },
   "spectral doppelganger": {
     "url": "spell/spectral-doppelganger",
     "page": "RB, p. 331"
   },
-  "spectral steed": { "url": "spell/spectral-steed", "page": "RB, p. 333" },
-  "spirit leech": { "url": "spell/spirit-leech", "page": "RB, p. 333" },
+  "spectral steed": {
+    "url": "spell/spectral-steed",
+    "page": "RB, p. 333"
+  },
+  "spirit leech": {
+    "url": "spell/spirit-leech",
+    "page": "RB, p. 333"
+  },
   "spirits of wind & shadow": {
     "url": "spell/spirits-of-wind-and-shadow",
     "page": "AJ:AoGC, p. 47"
   },
-  "spiritual vortex": { "url": "spell/spiritual-vortex", "page": "RB, p. 333" },
+  "spiritual vortex": {
+    "url": "spell/spiritual-vortex",
+    "page": "RB, p. 333"
+  },
   "spiteful torrent": {
     "url": "spell/spiteful-torrent",
     "page": "AJ:WER, p. 45"
   },
-  "steed of shadows": { "url": "spell/steed-of-shadows", "page": "RB, p. 323" },
-  "storm of ash": { "url": "spell/storm-of-ash", "page": "CD, p. 21" },
-  "strangleroot": { "url": "spell/strangleroot", "page": "AJ:BB, p. 45" },
+  "steed of shadows": {
+    "url": "spell/steed-of-shadows",
+    "page": "RB, p. 323"
+  },
+  "storm of ash": {
+    "url": "spell/storm-of-ash",
+    "page": "CD, p. 21"
+  },
+  "strangleroot": {
+    "url": "spell/strangleroot",
+    "page": "AJ:BB, p. 45"
+  },
   "stream of corruption": {
     "url": "spell/stream-of-corruption",
     "page": "RB, p. 325"
@@ -21797,29 +23234,60 @@
     "url": "spell/summon-elemental-spirit",
     "page": "RB, p. 327"
   },
-  "swirling mists": { "url": "spell/swirling-mists", "page": "AJ:WER, p. 44" },
-  "tempest": { "url": "spell/tempest", "page": "RB, p. 329" },
+  "swirling mists": {
+    "url": "spell/swirling-mists",
+    "page": "AJ:WER, p. 44"
+  },
+  "tempest": {
+    "url": "spell/tempest",
+    "page": "RB, p. 329"
+  },
   "the dwellers below": {
     "url": "spell/the-dwellers-below",
     "page": "RB, p. 332"
   },
-  "the lady's gift": { "url": "spell/the-ladys-gift", "page": "FoF, p. 109" },
-  "the lady's wrath": { "url": "spell/the-ladys-wrath", "page": "FoF, p. 109" },
+  "the lady's gift": {
+    "url": "spell/the-ladys-gift",
+    "page": "FoF, p. 109"
+  },
+  "the lady's wrath": {
+    "url": "spell/the-ladys-wrath",
+    "page": "FoF, p. 109"
+  },
   "the storm dragon's fury": {
     "url": "spell/the-storm-dragons-fury",
     "page": "AJ:AoGC, p. 27"
   },
-  "the summoning": { "url": "spell/the-summoning", "page": "RB, p. 322" },
-  "toothcracker": { "url": "spell/toothcracker", "page": "OK, p. 25" },
-  "torrent of filth": { "url": "spell/torrent-of-filth" },
+  "the summoning": {
+    "url": "spell/the-summoning",
+    "page": "RB, p. 322"
+  },
+  "toothcracker": {
+    "url": "spell/toothcracker",
+    "page": "OK, p. 25"
+  },
+  "torrent of filth": {
+    "url": "spell/torrent-of-filth"
+  },
   "travel mystical pathway": {
     "url": "spell/travel-mystical-pathway",
     "page": "RB, p. 327"
   },
-  "tree singing": { "url": "spell/tree-singing", "page": "FoF, p. 146" },
-  "troll brainz": { "url": "spell/troll-brainz" },
-  "trollguts": { "url": "spell/trollguts", "page": "OK, p. 25" },
-  "unquiet spirits": { "url": "spell/unquiet-spirits", "page": "RB, p. 333" },
+  "tree singing": {
+    "url": "spell/tree-singing",
+    "page": "FoF, p. 146"
+  },
+  "troll brainz": {
+    "url": "spell/troll-brainz"
+  },
+  "trollguts": {
+    "url": "spell/trollguts",
+    "page": "OK, p. 25"
+  },
+  "unquiet spirits": {
+    "url": "spell/unquiet-spirits",
+    "page": "RB, p. 333"
+  },
   "usekhp's incantation of desiccation": {
     "url": "spell/usekhps-incantation-of-desiccation",
     "page": "RH, p. 155"
@@ -21828,11 +23296,26 @@
     "url": "spell/vanhals-danse-macabre",
     "page": "VC, p. 29"
   },
-  "vaul's unmaking": { "url": "spell/vauls-unmaking", "page": "FoF, p. 186" },
-  "veil of gloom": { "url": "spell/veil-of-gloom", "page": "AJ:TRoW, p. 45" },
-  "viletide": { "url": "spell/viletide", "page": "RH, p. 117" },
-  "vindictive glare": { "url": "spell/vindictive-glare", "page": "RB, p. 335" },
-  "vortex of chaos": { "url": "spell/vortex-of-chaos", "page": "RB, p. 323" },
+  "vaul's unmaking": {
+    "url": "spell/vauls-unmaking",
+    "page": "FoF, p. 186"
+  },
+  "veil of gloom": {
+    "url": "spell/veil-of-gloom",
+    "page": "AJ:TRoW, p. 45"
+  },
+  "viletide": {
+    "url": "spell/viletide",
+    "page": "RH, p. 117"
+  },
+  "vindictive glare": {
+    "url": "spell/vindictive-glare",
+    "page": "RB, p. 335"
+  },
+  "vortex of chaos": {
+    "url": "spell/vortex-of-chaos",
+    "page": "RB, p. 323"
+  },
   "vortex of darkness": {
     "url": "spell/vortex-of-darkness",
     "page": "AJ:TRoW, p. 45"
@@ -21841,8 +23324,1054 @@
     "url": "spell/walk-between-worlds",
     "page": "RB, p. 329"
   },
-  "warp lightning": { "url": "spell/warp-lightning", "page": "SK, p. 24" },
-  "wind blast": { "url": "spell/wind-blast", "page": "RB, p. 327" },
-  "winds of chaos": { "url": "spell/winds-of-chaos", "page": "RH, p. 83" },
-  "word of pain": { "url": "spell/word-of-pain", "page": "RB, p. 325" }
+  "warp lightning": {
+    "url": "spell/warp-lightning",
+    "page": "SK, p. 24"
+  },
+  "wind blast": {
+    "url": "spell/wind-blast",
+    "page": "RB, p. 327"
+  },
+  "winds of chaos": {
+    "url": "spell/winds-of-chaos",
+    "page": "RH, p. 83"
+  },
+  "word of pain": {
+    "url": "spell/word-of-pain",
+    "page": "RB, p. 325"
+  },
+  "boyar": {
+    "url": "unit/boyar",
+    "stats": [
+      {
+        "Name": "Boyar",
+        "M": "4",
+        "WS": "5",
+        "BS": "4",
+        "S": "4",
+        "T": "4",
+        "W": "3",
+        "I": "4",
+        "A": "3",
+        "Ld": "8"
+      }
+    ],
+    "troopType": "RI",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "druzhina": {
+    "url": "unit/druzhina",
+    "stats": [
+      {
+        "Name": "Druzhina",
+        "M": "4",
+        "WS": "4",
+        "BS": "3",
+        "S": "4",
+        "T": "4",
+        "W": "2",
+        "I": "3",
+        "A": "2",
+        "Ld": "7"
+      }
+    ],
+    "troopType": "RI",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "ice witch": {
+    "url": "unit/ice-witch",
+    "stats": [
+      {
+        "Name": "Ice Witch",
+        "M": "4",
+        "WS": "3",
+        "BS": "3",
+        "S": "3",
+        "T": "3",
+        "W": "3",
+        "I": "3",
+        "A": "2",
+        "Ld": "8"
+      }
+    ],
+    "troopType": "RI",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "ice maiden": {
+    "url": "unit/ice-maiden",
+    "stats": [
+      {
+        "Name": "Ice Maiden",
+        "M": "4",
+        "WS": "3",
+        "BS": "3",
+        "S": "3",
+        "T": "3",
+        "W": "2",
+        "I": "3",
+        "A": "1",
+        "Ld": "7"
+      }
+    ],
+    "troopType": "RI",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "priest of ursun": {
+    "url": "unit/priest-of-ursun",
+    "stats": [
+      {
+        "Name": "Priest of Ursun",
+        "M": "4",
+        "WS": "4",
+        "BS": "3",
+        "S": "4",
+        "T": "4",
+        "W": "2",
+        "I": "3",
+        "A": "2",
+        "Ld": "8"
+      }
+    ],
+    "troopType": "RI",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "babayaga": {
+    "url": "unit/babayaga",
+    "stats": [
+      {
+        "Name": "Babayaga",
+        "M": "4",
+        "WS": "3",
+        "BS": "3",
+        "S": "3",
+        "T": "3",
+        "W": "2",
+        "I": "3",
+        "A": "1",
+        "Ld": "7"
+      }
+    ],
+    "troopType": "RI",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "war bear": {
+    "url": "unit/war-bear",
+    "stats": [
+      {
+        "Name": "War Bear",
+        "M": "6",
+        "WS": "4",
+        "BS": "0",
+        "S": "5",
+        "T": "5",
+        "W": "3",
+        "I": "3",
+        "A": "3",
+        "Ld": "7"
+      }
+    ],
+    "troopType": "MCa",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "kossars": {
+    "url": "unit/kossars",
+    "stats": [
+      {
+        "Name": "Kossar",
+        "M": "4",
+        "WS": "3",
+        "BS": "3",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "1",
+        "Ld": "7"
+      },
+      {
+        "Name": "Sergeant",
+        "M": "4",
+        "WS": "3",
+        "BS": "3",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "2",
+        "Ld": "7"
+      }
+    ],
+    "troopType": "RI",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "veteran kossars": {
+    "url": "unit/veteran-kossars",
+    "stats": [
+      {
+        "Name": "Veteran Kossar",
+        "M": "4",
+        "WS": "4",
+        "BS": "3",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "1",
+        "Ld": "8"
+      },
+      {
+        "Name": "Sergeant",
+        "M": "4",
+        "WS": "4",
+        "BS": "3",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "2",
+        "Ld": "8"
+      }
+    ],
+    "troopType": "RI",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "ungols": {
+    "url": "unit/ungols",
+    "stats": [
+      {
+        "Name": "Ungol",
+        "M": "5",
+        "WS": "3",
+        "BS": "3",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "1",
+        "Ld": "6"
+      },
+      {
+        "Name": "Ungol Hunter",
+        "M": "5",
+        "WS": "3",
+        "BS": "4",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "1",
+        "Ld": "6"
+      }
+    ],
+    "troopType": "RI",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "ungol horse archers": {
+    "url": "unit/ungol-horse-archers",
+    "stats": [
+      {
+        "Name": "Ungol Horse Archer",
+        "M": "-",
+        "WS": "3",
+        "BS": "3",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "1",
+        "Ld": "6"
+      },
+      {
+        "Name": "Ungol Horse Hunter",
+        "M": "-",
+        "WS": "3",
+        "BS": "4",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "1",
+        "Ld": "6"
+      },
+      {
+        "Name": "Warhorse",
+        "M": "8",
+        "WS": "3",
+        "BS": "-",
+        "S": "3",
+        "T": "-",
+        "W": "-",
+        "I": "3",
+        "A": "1",
+        "Ld": "-"
+      }
+    ],
+    "troopType": "LCa",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "winged lancers": {
+    "url": "unit/winged-lancers",
+    "stats": [
+      {
+        "Name": "Winged Lancer",
+        "M": "-",
+        "WS": "4",
+        "BS": "3",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "1",
+        "Ld": "8"
+      },
+      {
+        "Name": "Winged Sergeant",
+        "M": "-",
+        "WS": "4",
+        "BS": "3",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "2",
+        "Ld": "8"
+      },
+      {
+        "Name": "Barded Warhorse",
+        "M": "7",
+        "WS": "3",
+        "BS": "-",
+        "S": "3",
+        "T": "-",
+        "W": "-",
+        "I": "3",
+        "A": "1",
+        "Ld": "-"
+      }
+    ],
+    "troopType": "HCa",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "streltsi": {
+    "url": "unit/streltsi",
+    "stats": [
+      {
+        "Name": "Streltsi",
+        "M": "4",
+        "WS": "3",
+        "BS": "3",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "1",
+        "Ld": "7"
+      },
+      {
+        "Name": "Captain",
+        "M": "4",
+        "WS": "3",
+        "BS": "4",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "1",
+        "Ld": "7"
+      }
+    ],
+    "troopType": "RI",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "ice guard": {
+    "url": "unit/ice-guard",
+    "stats": [
+      {
+        "Name": "Ice Guard",
+        "M": "5",
+        "WS": "4",
+        "BS": "4",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "4",
+        "A": "1",
+        "Ld": "8"
+      },
+      {
+        "Name": "Frost Canoness",
+        "M": "5",
+        "WS": "4",
+        "BS": "4",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "4",
+        "A": "2",
+        "Ld": "8"
+      }
+    ],
+    "troopType": "RI",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "tzar guard": {
+    "url": "unit/tzar-guard",
+    "stats": [
+      {
+        "Name": "Tzar Guard",
+        "M": "4",
+        "WS": "4",
+        "BS": "3",
+        "S": "4",
+        "T": "4",
+        "W": "1",
+        "I": "3",
+        "A": "1",
+        "Ld": "8"
+      },
+      {
+        "Name": "Sergeant",
+        "M": "4",
+        "WS": "4",
+        "BS": "3",
+        "S": "4",
+        "T": "4",
+        "W": "1",
+        "I": "3",
+        "A": "2",
+        "Ld": "8"
+      }
+    ],
+    "troopType": "HI",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "gryphon legion": {
+    "url": "unit/gryphon-legion",
+    "stats": [
+      {
+        "Name": "Gryphon Legionnaire",
+        "M": "-",
+        "WS": "5",
+        "BS": "3",
+        "S": "4",
+        "T": "4",
+        "W": "1",
+        "I": "4",
+        "A": "1",
+        "Ld": "8"
+      },
+      {
+        "Name": "Marshal",
+        "M": "-",
+        "WS": "5",
+        "BS": "3",
+        "S": "4",
+        "T": "4",
+        "W": "1",
+        "I": "4",
+        "A": "2",
+        "Ld": "8"
+      },
+      {
+        "Name": "Barded Warhorse",
+        "M": "7",
+        "WS": "3",
+        "BS": "-",
+        "S": "3",
+        "T": "-",
+        "W": "-",
+        "I": "3",
+        "A": "1",
+        "Ld": "-"
+      }
+    ],
+    "troopType": "HCa",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "kislev heavy chariot": {
+    "url": "unit/kislev-heavy-chariot",
+    "stats": [
+      {
+        "Name": "Kislev Heavy Chariot",
+        "M": "-",
+        "WS": "-",
+        "BS": "-",
+        "S": "5",
+        "T": "5",
+        "W": "4",
+        "I": "-",
+        "A": "-",
+        "Ld": "-"
+      },
+      {
+        "Name": "Crew (x3)",
+        "M": "-",
+        "WS": "4",
+        "BS": "3",
+        "S": "3",
+        "T": "-",
+        "W": "-",
+        "I": "3",
+        "A": "1",
+        "Ld": "8"
+      },
+      {
+        "Name": "War Bear (x1)",
+        "M": "6",
+        "WS": "4",
+        "BS": "-",
+        "S": "5",
+        "T": "-",
+        "W": "-",
+        "I": "3",
+        "A": "3",
+        "Ld": "-"
+      }
+    ],
+    "troopType": "HCh",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "sons of ursun": {
+    "url": "unit/sons-of-ursun",
+    "stats": [
+      {
+        "Name": "Son of Ursun",
+        "M": "-",
+        "WS": "4",
+        "BS": "3",
+        "S": "4",
+        "T": "4",
+        "W": "3",
+        "I": "3",
+        "A": "2",
+        "Ld": "8"
+      },
+      {
+        "Name": "Commander",
+        "M": "-",
+        "WS": "4",
+        "BS": "3",
+        "S": "4",
+        "T": "4",
+        "W": "3",
+        "I": "3",
+        "A": "3",
+        "Ld": "8"
+      },
+      {
+        "Name": "War Bear",
+        "M": "6",
+        "WS": "4",
+        "BS": "-",
+        "S": "5",
+        "T": "-",
+        "W": "-",
+        "I": "3",
+        "A": "3",
+        "Ld": "-"
+      }
+    ],
+    "troopType": "MCa",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "little grom": {
+    "url": "war-machines/little-grom",
+    "page": "AJ: Kislev",
+    "description": "Le Grand Grom est un Canon tracté. Il peut tirer même après que le char se soit déplacé. S'il fait un incident de tir, le char perd un Pv et peut tirer normalement au prochain tour de joueur."
+  },
+  "elemental bear": {
+    "url": "unit/elemental-bear",
+    "stats": [
+      {
+        "Name": "Elemental Bear",
+        "M": "6",
+        "WS": "5",
+        "BS": "0",
+        "S": "6",
+        "T": "6",
+        "W": "6",
+        "I": "3",
+        "A": "5",
+        "Ld": "10"
+      }
+    ],
+    "troopType": "Be",
+    "page": "AJ: Kislev",
+    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+  },
+  "fatalistic": {
+    "url": "special-rules/fatalistic",
+    "page": "AJ: Kislev",
+    "description": "Chaque unité de la Grande Armée du Kislev peut relancer une fois par partie un test de Moral échoué, même en l'absence d'une grande bannière à proximité."
+  },
+  "fatalistic (kislev)": {
+    "url": "special-rules/fatalistic",
+    "page": "AJ: Kislev",
+    "description": "Chaque unité de la Grande Armée du Kislev peut relancer une fois par partie un test de Moral échoué, même en l'absence d'une grande bannière à proximité."
+  },
+  "hardy northerners": {
+    "url": "special-rules/hardy-northerners",
+    "page": "AJ: Kislev",
+    "description": "Chaque unité de la Grande Armée du Kislev peut relancer ses 1 à la touche lors de n'importe quel round de Corps à Corps contre les unités des armées de \"Guerriers du Chaos\", des \"Hommes Bêtes\" ou des \"Démons du Chaos\""
+  },
+  "overseers": {
+    "url": "special-rules/overseers",
+    "page": "AJ: Kislev",
+    "description": "Les unités disposant de cette règles permettent aux unités Ungols situées dans leur zone de Commandement d'utiliser leur propre Cd. De plus, les unités ungols ne provoquent jamais de panique aux unité ayant cette règle lorsqu'elles sont détruites, mises en déroute ou qu'elles fuient à travers elles."
+  },
+  "lore of kislev": {
+    "url": "the-lores-of-magic/lore-of-kislev",
+    "page": "AJ: Kislev",
+    "description": "Domaine de magie de Kislev (Sorcellerie des Glaces) : domaine magique utilisé par les Sorcières et Vierges des Glaces de Kislev, centré sur le gel, les tempêtes hivernales et le contrôle du terrain. Référez-vous à la section Magie de l'Arcane Journal Kislev."
+  },
+  "tunic of the court (5+)": {
+    "url": "weapons-of-war/tunic-of-the-court",
+    "page": "AJ: Kislev",
+    "description": "Équipement/Protection propre à Kislev (Sorcières et Vierges des Glaces) : confère une sauvegarde spéciale de 5+ selon les règles de l'Arcane Journal Kislev."
+  },
+  "prayers of ursun": {
+    "url": "special-rules/prayers-of-ursun",
+    "page": "AJ: Kislev",
+    "description": "Durant sa sous-phase de Cd, ce personnage peut faire une prière par tour (même s'il engagé au Cac) en utilisant son propre Cd. S'il le passe, l'effet est immédiat. • Colère de l'Ours : Jusqu'à votre prochain début de tour, ce personnage et l'unité qu'il a rejoint gagne la règle Haine (tous les ennemis). • Aura de l'Hiver : Jusqu'à votre prochain début de tour, ce personnage et l'unité qu'il a rejoint gagne la règle Aura de Glace (voir page 11). • Courage du Nord : Jusqu'à la fin de votre prochain début de tour, ce personnage et l'unité qu'il a rejoint peut se replier en bon ordre même si la Pu adverse est plus grande que le double de votre Pu."
+  },
+  "lore ungol": {
+    "url": "the-lores-of-magic/lore-ungol",
+    "page": "AJ: Kislev",
+    "description": "Domaine Ungol (Babayaga) : traditions chamaniques et magiques des tribus Ungol de Kislev. Référez-vous à la section Magie Ungol de l'Arcane Journal Kislev."
+  },
+  "ungol": {
+    "url": "special-rules/ungol",
+    "page": "AJ: Kislev",
+    "description": "Règle spéciale de tribu Ungol : représente les guerriers et cavaliers des steppes Ungol, agiles et adaptés aux manœuvres rapides et aux escarmouches. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
+  },
+  "glorious charge": {
+    "url": "special-rules/glorious-charge",
+    "page": "AJ: Kislev",
+    "description": "Une unité disposant de cette règle est immunisée à la psychologie durant le tour où elle effectue une charge."
+  },
+  "ice sisterhood": {
+    "url": "special-rules/ice-sisterhood",
+    "page": "AJ: Kislev",
+    "description": "Une unité avec cette règle ne peut utiliser la Présence Charismatique de votre général à moins qu'il ne soit une Sorcière ou une Vierge des Glaces."
+  },
+  "daemon hunter": {
+    "url": "special-rules/daemon-hunter",
+    "page": "AJ: Kislev",
+    "description": "Une unité disposant de cette règle gagne la Haine (Engeance du Warp) et obtient un bonus de +1 pour blesser au Corps à Corps les figurines disposant de la règle (Engeance du Warp)"
+  },
+  "frost aura": {
+    "url": "special-rules/frost-aura",
+    "page": "AJ: Kislev",
+    "description": "Aura de Glace : émane un froid mordant autour de la figurine ou de l'unité affectant les adversaires engagés. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
+  },
+  "convent guardian": {
+    "url": "special-rules/convent-guardian",
+    "page": "AJ: Kislev",
+    "description": "Gardienne du Couvent (Gardes de Glace) : règle liée à la protection et aux capacités des Gardes de Glace. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
+  },
+  "phalanx of praag": {
+    "url": "special-rules/phalanx-of-praag",
+    "page": "AJ: Kislev",
+    "description": "Une unité utilisant sa lance de givre et son bouclier gagne la règle Parade"
+  },
+  "tzarina's guard": {
+    "url": "special-rules/tzarinas-guard",
+    "page": "AJ: Kislev",
+    "description": "Gardes de la Tsarine (Tzar Guard) : règle spéciale de la garde d'élite de la Tsarine de Kislev. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
+  },
+  "trained for war": {
+    "url": "special-rules/trained-for-war",
+    "page": "AJ: Kislev",
+    "description": "Les griffes acérées des ours de guerre ont la règle Pa-2"
+  },
+  "massive": {
+    "url": "special-rules/massive",
+    "page": "AJ: Kislev",
+    "description": "Les touches d'impact des ours de guerre sont Pa-1"
+  },
+  "armoured hide (1)": {
+    "url": "special-rules/armoured-hide",
+    "page": "AJ: Kislev",
+    "description": "Peau Cuirassée (1) : améliore la protection naturelle/armure de la figurine selon sa valeur indiquée. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
+  },
+  "frosted hide (4+)": {
+    "url": "weapons-of-war/frosted-hide",
+    "page": "AJ: Kislev",
+    "description": "Peau Givrée (4+) : protection naturelle givrée associée aux créatures/montures de glace de Kislev. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
+  },
+  "concussive": {
+    "url": "special-rules/concussive",
+    "page": "AJ: Kislev",
+    "description": "Percutant : règle spéciale associée aux impacts lourds ou tirs/attaques de concussion (Grand Grom). Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
+  },
+  "bounce": {
+    "url": "special-rules/bounce",
+    "page": "AJ: Kislev",
+    "description": "Rebond : règle de trajectoire/rebond associée au tir ou à l'impact de la pièce d'artillerie Kislev. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
+  },
+  "cannon fire": {
+    "url": "special-rules/cannon-fire",
+    "page": "AJ: Kislev",
+    "description": "Tir au Canon : règle de tir d'artillerie appliquée au Grand Grom. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
+  },
+  "aetheric chill aura": {
+    "url": "special-rules/aetheric-chill-aura",
+    "page": "AJ: Kislev",
+    "description": "Aura de Froid Aethérique (Ours Élémentaire) : aura de froid surnaturel entourant l'Ours Élémentaire. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
+  },
+  "ice elemental": {
+    "url": "special-rules/ice-elemental",
+    "page": "AJ: Kislev",
+    "description": "Cette créature dispose d'une sauvegarde invulnérable de 5+ contre les attaques non-magiques"
+  },
+  "bound by magic": {
+    "url": "special-rules/bound-by-magic",
+    "page": "AJ: Kislev",
+    "description": "Si cette créature se trouve à 12ps d'une sorcière de glace qui n'est pas en fuite ni au corps à corps lors de votre début de tour, cette figurine regagne 1 pv précédemment perdu. Pour chaque sorcière de glace tuée ou mise en fuite hors de table durant la bataille, cette créature doit faire un test de Cd à la fin de la phase. S'il le test est échoué, cette figurine perd d3 Pv immédiatement."
+  },
+  "furious charge (rider)": {
+    "url": "special-rules/furious-charge",
+    "page": "AJ: Kislev",
+    "description": "Charge Furieuse (Cavalier) : applique les effets de Charge Furieuse aux attaques du cavalier lorsqu'il charge. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
+  },
+  "impact hits (1)": {
+    "url": "special-rules/impact-hits",
+    "page": "AJ: Kislev",
+    "description": "Touches d'Impact (1) : inflige 1 touche d'impact lors d'une charge réussie selon les règles de Warhammer : The Old World."
+  },
+  "impact hits (d3+1)": {
+    "url": "special-rules/impact-hits",
+    "page": "AJ: Kislev",
+    "description": "Touches d'Impact (D3+1) : inflige D3+1 touches d'impact lors d'une charge réussie selon les règles de Warhammer : The Old World."
+  },
+  "impact hits (d6+1)": {
+    "url": "special-rules/impact-hits",
+    "page": "AJ: Kislev",
+    "description": "Touches d'Impact (D6+1) : inflige D6+1 touches d'impact lors d'une charge réussie selon les règles de Warhammer : The Old World."
+  },
+  "impact hits (d6+2)": {
+    "url": "special-rules/impact-hits",
+    "page": "AJ: Kislev",
+    "description": "Touches d'Impact (D6+2) : inflige D6+2 touches d'impact lors d'une charge réussie selon les règles de Warhammer : The Old World."
+  },
+  "stomp attacks (d3+1)": {
+    "url": "special-rules/stomp-attacks",
+    "page": "AJ: Kislev",
+    "description": "Attaques de Piétinement (D3+1) : effectue D3+1 attaques de piétinement en corps à corps selon les règles de Warhammer : The Old World."
+  },
+  "frost glaives": {
+    "url": "weapons-of-war/frost-glaives",
+    "page": "AJ: Kislev",
+    "description": "Lance de Givre (Arsenal de Givre) — Mêlée, F Util, Pa-1, Attaques Magiques, Frappe sur plusieurs Rangs.",
+    "weaponStats": [
+      {
+        "Profil": "Lance de Givre",
+        "Portée": "Mêlée",
+        "Force": "Util",
+        "PA": "-1",
+        "Règles spéciales": "Attaques Magiques, Frappe sur plusieurs Rangs"
+      }
+    ]
+  },
+  "frost bows": {
+    "url": "weapons-of-war/frost-bows",
+    "page": "AJ: Kislev",
+    "description": "Arc de Givre (Arsenal de Givre) — Portée 24ps, F Util, Pa-1, Arme Perforante (1), Attaques Magiques, Tir de Volée.",
+    "weaponStats": [
+      {
+        "Profil": "Arc de Givre",
+        "Portée": "24ps",
+        "Force": "Util",
+        "PA": "-1",
+        "Règles spéciales": "Arme Perforante (1), Attaques Magiques, Tir de Volée"
+      }
+    ]
+  },
+  "streltsi weapon": {
+    "url": "weapons-of-war/streltsi-weapon",
+    "page": "AJ: Kislev",
+    "description": "Arme de Streltsi — Tir (Portée 24ps, F 4, Pa-1, Arme Perforante (1)) et Corps à Corps (Portée Cac, F+1, Pa-1, Arme Perforante (1)).",
+    "weaponStats": [
+      {
+        "Profil": "Tir",
+        "Portée": "24ps",
+        "Force": "4",
+        "PA": "-1",
+        "Règles spéciales": "Arme Perforante (1)"
+      },
+      {
+        "Profil": "Corps à corps",
+        "Portée": "Cac",
+        "Force": "+1",
+        "PA": "-1",
+        "Règles spéciales": "Arme Perforante (1)"
+      }
+    ]
+  },
+  "streltsi weapons": {
+    "url": "weapons-of-war/streltsi-weapon",
+    "page": "AJ: Kislev",
+    "description": "Arme de Streltsi — Tir (Portée 24ps, F 4, Pa-1, Arme Perforante (1)) et Corps à Corps (Portée Cac, F+1, Pa-1, Arme Perforante (1)).",
+    "weaponStats": [
+      {
+        "Profil": "Tir",
+        "Portée": "24ps",
+        "Force": "4",
+        "PA": "-1",
+        "Règles spéciales": "Arme Perforante (1)"
+      },
+      {
+        "Profil": "Corps à corps",
+        "Portée": "Cac",
+        "Force": "+1",
+        "PA": "-1",
+        "Règles spéciales": "Arme Perforante (1)"
+      }
+    ]
+  },
+  "ungol bows": {
+    "url": "weapons-of-war/ungol-bows",
+    "page": "AJ: Kislev",
+    "stats": [
+      {
+        "Name": "Ungol Bow",
+        "Range": "18\"",
+        "S": "3",
+        "AP": "-",
+        "Special Rules": "Quick Shot, Ungol (AJ: Kislev)"
+      }
+    ],
+    "description": "Arc des tribus Ungol. Caractéristiques de l'Arcane Journal Kislev : Portée 18\", Force 3, règles spéciales associées dans l'Arcane Journal Kislev."
+  },
+  "sharp claws": {
+    "url": "weapons-of-war/sharp-claws",
+    "page": "AJ: Kislev",
+    "stats": [
+      {
+        "Name": "Sharp Claws",
+        "S": "User",
+        "AP": "-1",
+        "Special Rules": "Armour Bane / Extra Attacks (AJ: Kislev)"
+      }
+    ],
+    "description": "Griffes acérées des bêtes/unités de Kislev. Caractéristiques de l'Arcane Journal Kislev : Force utilisateur, PA -1, règles spéciales associées dans l'Arcane Journal Kislev."
+  },
+  "frozen claws and fangs": {
+    "url": "special-rules/frozen-claws-and-fangs",
+    "page": "AJ: Kislev",
+    "description": "Les Attaques au corps à corps de cette créature ont Pa-2 Arme Perforante (1)"
+  },
+  "little grom cannon": {
+    "url": "weapons-of-war/little-grom-cannon",
+    "page": "AJ: Kislev",
+    "description": "Canon Grand Grom — Portée 36ps, F10, Pa-3, Arme Perforante (2), Blessures Multiples (d6), Rebond, Encombrant, Tir au Canon.",
+    "weaponStats": [
+      {
+        "Profil": "Canon Grand Grom",
+        "Portée": "36ps",
+        "Force": "10",
+        "PA": "-3",
+        "Règles spéciales": "Arme Perforante (2), Blessures Multiples (d6), Rebond, Encombrant, Tir au Canon"
+      }
+    ]
+  },
+  "lore de kislev": {
+    "url": "the-lores-of-magic/lore-de-kislev",
+    "page": "AJ: Kislev",
+    "description": "Domaine de magie de Kislev (Sorcellerie des Glaces) : domaine magique utilisé par les Sorcières et Vierges des Glaces de Kislev, centré sur le gel, les tempêtes hivernales et le contrôle du terrain. Référez-vous à la section Magie de l'Arcane Journal Kislev."
+  },
+  "ice aura": {
+    "url": "special-rules/ice-aura",
+    "page": "AJ: Kislev",
+    "description": "Tout unité ennemie en contact avec ce régiment subit un malus de -1 à son Initative"
+  },
+  "convent warden": {
+    "url": "special-rules/convent-warden",
+    "page": "AJ: Kislev",
+    "description": "Tant qu'ils sont accompagnés par votre général ou par une sorcière des Glaces, chaque figurine de ce régiment peut relever les défis à la place du personnage."
+  },
+  "rebound": {
+    "url": "special-rules/rebound-little-grom",
+    "page": "AJ: Kislev",
+    "description": "Si vous obtenez un incident de tir sur votre jet de rebond du tir de canon, vous pouvez le relancer."
+  },
+  "impactful": {
+    "url": "special-rules/impactful-little-grom",
+    "page": "AJ: Kislev",
+    "description": "N'importe qu'elle unité touchée par le tir au canon du Grand Grom subit un malus de -1 à son Mouvement jusqu'à votre prochain début de tour."
+  },
+  "frosted hide": {
+    "url": "special-rules/frosted-hide",
+    "page": "AJ: Kislev",
+    "description": "Cette créature dispose d'une sauvegarde d'armure de 4+"
+  },
+  "aetheric frost aura": {
+    "url": "special-rules/aetheric-frost-aura",
+    "page": "AJ: Kislev",
+    "description": "Tout unité ennemi en corps à corps avec cette figurine subit un malus de -1 à son Initiative et sa Cc."
+  },
+  "tsarina's guards": {
+    "url": "special-rules/tsarinas-guards",
+    "page": "AJ: Kislev",
+    "description": "Tant qu'ils sont accompagnés par votre général ou par un Boyard, chaque figurine de ce régiment peut relever les défis à la place du personnage."
+  },
+  "tunic of the court": {
+    "url": "magic-item/tunic-of-the-court",
+    "page": "AJ: Kislev",
+    "description": "Tunique de la Cour (X+) : Donne une invulnérable X+"
+  },
+  "hache d'ursun": {
+    "url": "magic-item/hache-d-ursun",
+    "page": "AJ: Kislev",
+    "description": "Arme à deux mains. Les attaques avec cette arme donne +3 en F, Pa-3, frappe en Dernier et Attaques Magiques à son porteur."
+  },
+  "axe of ursun": {
+    "url": "magic-item/hache-d-ursun",
+    "page": "AJ: Kislev",
+    "description": "Arme à deux mains. Les attaques avec cette arme donne +3 en F, Pa-3, frappe en Dernier et Attaques Magiques à son porteur."
+  },
+  "arc du lynsk": {
+    "url": "magic-item/arc-du-lynsk",
+    "page": "AJ: Kislev",
+    "description": "Cette arme est un arc. Portée 30ps, F5, Pa-1, Attaques magiques."
+  },
+  "bow of lynsk": {
+    "url": "magic-item/arc-du-lynsk",
+    "page": "AJ: Kislev",
+    "description": "Cette arme est un arc. Portée 30ps, F5, Pa-1, Attaques magiques."
+  },
+  "arme imprégnée d'ursun": {
+    "url": "magic-item/arme-impregnee-d-ursun",
+    "page": "AJ: Kislev",
+    "description": "Arme à une main. Les attaques avec cette arme donne +1F, Pa-1, Attaques magiques à son porteur. Toute figurine au contact du porteur de cette arme subit un malus de -1 à son initiative."
+  },
+  "ursun-imbued weapon": {
+    "url": "magic-item/arme-impregnee-d-ursun",
+    "page": "AJ: Kislev",
+    "description": "Arme à une main. Les attaques avec cette arme donne +1F, Pa-1, Attaques magiques à son porteur. Toute figurine au contact du porteur de cette arme subit un malus de -1 à son initiative."
+  },
+  "armure de l'ours": {
+    "url": "magic-item/armure-de-l-ours",
+    "page": "AJ: Kislev",
+    "description": "Armure de plates complètes. Une figurine portant cette armure gagne une sauvegarde invulnérable de 6+. De plus, les attaques au corps à corps résolues sur le porteur subissent un malus de -1 en Force."
+  },
+  "armour of the bear": {
+    "url": "magic-item/armure-de-l-ours",
+    "page": "AJ: Kislev",
+    "description": "Armure de plates complètes. Une figurine portant cette armure gagne une sauvegarde invulnérable de 6+. De plus, les attaques au corps à corps résolues sur le porteur subissent un malus de -1 en Force."
+  },
+  "drapé de la cour de givre": {
+    "url": "magic-item/drape-de-la-cour-de-givre",
+    "page": "AJ: Kislev",
+    "description": "Sorcière et vierge des glaces uniquement. La sauvegarde d'armure du porteur est améliorée de 2pts. Une magicienne peut en être équipé et lancer des sorts."
+  },
+  "ice court wrap": {
+    "url": "magic-item/drape-de-la-cour-de-givre",
+    "page": "AJ: Kislev",
+    "description": "Sorcière et vierge des glaces uniquement. La sauvegarde d'armure du porteur est améliorée de 2pts. Une magicienne peut en être équipé et lancer des sorts."
+  },
+  "bouclier de praag": {
+    "url": "magic-item/bouclier-de-praag",
+    "page": "AJ: Kislev",
+    "description": "Bouclier. Infanterie Uniquement. La sauvegarde d'armure du porteur est amélioré de 2pts au lieu d'1. De plus le porteur gagne une régénération 5+."
+  },
+  "shield of praag": {
+    "url": "magic-item/bouclier-de-praag",
+    "page": "AJ: Kislev",
+    "description": "Bouclier. Infanterie Uniquement. La sauvegarde d'armure du porteur est amélioré de 2pts au lieu d'1. De plus le porteur gagne une régénération 5+."
+  },
+  "pendentif des gospodars": {
+    "url": "magic-item/pendentif-des-gospodars",
+    "page": "AJ: Kislev",
+    "description": "Une seule utilisation. Au début de n'importe qu'elle phase, le porteur peut activé le pouvoir de ce pendentif. Le personnage et son unité gagne la règle Indémoralisable jusqu'à votre prochain début de tour."
+  },
+  "gospodar pendant": {
+    "url": "magic-item/pendentif-des-gospodars",
+    "page": "AJ: Kislev",
+    "description": "Une seule utilisation. Au début de n'importe qu'elle phase, le porteur peut activé le pouvoir de ce pendentif. Le personnage et son unité gagne la règle Indémoralisable jusqu'à votre prochain début de tour."
+  },
+  "sceptre des romanov": {
+    "url": "magic-item/sceptre-des-romanov",
+    "page": "AJ: Kislev",
+    "description": "Ajoute 1 à toutes tentative de Lancement de Sort ou de Dissipation de Sort. Cependant, si un fiasco est obtenu lors d'un lancement ou d'une dissipation, l'objet est définitivement détruit."
+  },
+  "romanov sceptre": {
+    "url": "magic-item/sceptre-des-romanov",
+    "page": "AJ: Kislev",
+    "description": "Ajoute 1 à toutes tentative de Lancement de Sort ou de Dissipation de Sort. Cependant, si un fiasco est obtenu lors d'un lancement ou d'une dissipation, l'objet est définitivement détruit."
+  },
+  "etendard d'erengrad": {
+    "url": "magic-item/etendard-d-erengrad",
+    "page": "AJ: Kislev",
+    "description": "Ajoute 1 à la Ct du régiment porteur de cet étendard."
+  },
+  "étendard d'erengrad": {
+    "url": "magic-item/etendard-d-erengrad",
+    "page": "AJ: Kislev",
+    "description": "Ajoute 1 à la Ct du régiment porteur de cet étendard."
+  },
+  "banner of erengrad": {
+    "url": "magic-item/etendard-d-erengrad",
+    "page": "AJ: Kislev",
+    "description": "Ajoute 1 à la Ct du régiment porteur de cet étendard."
+  },
+  "etendard de praag": {
+    "url": "magic-item/etendard-de-praag",
+    "page": "AJ: Kislev",
+    "description": "Le porteur de l'étendard de Praag et son unité sont indémoralisables."
+  },
+  "étendard de praag": {
+    "url": "magic-item/etendard-de-praag",
+    "page": "AJ: Kislev",
+    "description": "Le porteur de l'étendard de Praag et son unité sont indémoralisables."
+  },
+  "banner of praag": {
+    "url": "magic-item/etendard-de-praag",
+    "page": "AJ: Kislev",
+    "description": "Le porteur de l'étendard de Praag et son unité sont indémoralisables."
+  },
+  "bannière des gospodars": {
+    "url": "magic-item/banniere-des-gospodars",
+    "page": "AJ: Kislev",
+    "description": "Cavalerie uniquement. Le porteur et son unité peut relancer ses jets de charge ratées et relance ses jets pour toucher manqués lors d'un tour où il a chargé."
+  },
+  "gospodar banner": {
+    "url": "magic-item/banniere-des-gospodars",
+    "page": "AJ: Kislev",
+    "description": "Cavalerie uniquement. Le porteur et son unité peut relancer ses jets de charge ratées et relance ses jets pour toucher manqués lors d'un tour où il a chargé."
+  },
+  "champion of ursun": {
+    "name_fr": "Championne d'Ursun",
+    "description": "Une fois par bataille, à moins que Yéléna soit en fuite, vous pouvez activer le pouvoir d'Ursun, à votre phase de début de tour. Jusqu'à votre prochaine phase de début de tour, Yéléna et le régiment qu'elle à rejoint obtient une des règles spéciales suivantes : Indémoralisable, Charge Dévastatrice, Rapide, Attaques Magiques, Invulnérable 5+, Haine (tous les ennemis)."
+  },
+  "blade of the romanovs": {
+    "name_fr": "Lame des Romanov",
+    "description": "Arme Magique à 2 Mains. +2 F Pa N/A. Toute figurine qui désire frapper le porteur de cette arme doit Frapper en Dernier (Initiative 1)"
+  },
+  "armour of praag": {
+    "name_fr": "Armure de Praag",
+    "description": "Armure Magique. Confère une sauvegarde d'armure de 4+, et une relance des 1 au jet de sauvegarde d'armure"
+  },
+  "talisman of ursun": {
+    "name_fr": "Talisman d'Ursun",
+    "description": "Talisman Magique. Confère une Sauvegarde Invulnérable de 5+ au porteur et l'immunise à la règle Coup Fatal et Coup de Fendoir"
+  }
 }

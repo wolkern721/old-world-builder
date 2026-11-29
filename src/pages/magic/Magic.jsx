@@ -139,7 +139,7 @@ export const Magic = ({ isMobile }) => {
   const armyId = unit?.army || list?.army;
   const gameSystems = getGameSystems();
   const game = gameSystems.find((game) => game.id === list?.game);
-  const armyData = game?.armies.find((army) => army.id === list.army);
+  const armyData = game?.armies?.find((army) => army.id === list?.army);
   let army =
     list &&
     gameSystems
@@ -451,8 +451,15 @@ export const Magic = ({ isMobile }) => {
 
           const allItems = itemCategories.map((itemCategory) => {
             return {
-              items: data[itemCategory],
-              ...namesForSpread(nameMap[itemCategory]),
+              items: data[itemCategory] || [],
+              ...namesForSpread(
+                nameMap[itemCategory] || {
+                  name_en: itemCategory,
+                  name_fr: itemCategory,
+                  name_de: itemCategory,
+                  name_cn: itemCategory,
+                },
+              ),
               id: itemCategory,
             };
           });
@@ -654,7 +661,7 @@ export const Magic = ({ isMobile }) => {
 
   // Backwards compatibility for runes
   if (
-    list.army === "dwarfen-mountain-holds" &&
+    list?.army === "dwarfen-mountain-holds" &&
     maxItemsPerCategory < 1 &&
     !unit.army // if unit.army is defined, this is an ally unit
   ) {
@@ -754,7 +761,7 @@ export const Magic = ({ isMobile }) => {
             : unit.items[group].selected ?? [];
 
           return (
-            <Fragment key={itemGroup.name_de}>
+            <Fragment key={itemGroup.id || itemGroup.name_en}>
               {itemGroupItems.length > 0 && (
                 <h2 className="unit__subline">
                   {itemGroup[`name_${language}`] || itemGroup.name_en}
@@ -843,8 +850,9 @@ export const Magic = ({ isMobile }) => {
                       <>
                         <h3 className="magic__type">
                           <span>
-                            {nameMap[magicItem.type][`name_${language}`] ||
-                              nameMap[magicItem.type].name_en}
+                            {nameMap[magicItem.type]?.[`name_${language}`] ||
+                              nameMap[magicItem.type]?.name_en ||
+                              magicItem.type}
                           </span>
                           {maxItemsPerCategory > 0 && (
                             <i className="magic__item-count">{`${itemCountInCategory}/${maxItemsPerCategory}`}</i>

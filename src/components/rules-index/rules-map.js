@@ -119,6 +119,26 @@ const additionalOWBRules = {
   "dreadquake mortar weapon": {
     url: "weapons-of-war/dreadquake-mortar",
   },
+  "ungol bows": { url: "weapons-of-war/shortbow" },
+  "sharp claws": { url: "weapons-of-war/wicked-claws" },
+  "frozen claws and fangs": { url: "weapons-of-war/wicked-claws" },
+  "armour save 3+": { url: "weapons-of-war/full-plate-armour" },
+  "champion of ursun": {
+    name_fr: "Championne d'Ursun",
+    description: "Une fois par bataille, à moins que Yéléna soit en fuite, vous pouvez activer le pouvoir d'Ursun, à votre phase de début de tour. Jusqu'à votre prochaine phase de début de tour, Yéléna et le régiment qu'elle à rejoint obtient une des règles spéciales suivantes : Indémoralisable, Charge Dévastatrice, Rapide, Attaques Magiques, Invulnérable 5+, Haine (tous les ennemis).",
+  },
+  "blade of the romanovs": {
+    name_fr: "Lame des Romanov",
+    description: "Arme Magique à 2 Mains. +2 F Pa N/A. Toute figurine qui désire frapper le porteur de cette arme doit Frapper en Dernier (Initiative 1)",
+  },
+  "armour of praag": {
+    name_fr: "Armure de Praag",
+    description: "Armure Magique. Confère une sauvegarde d'armure de 4+, et une relance des 1 au jet de sauvegarde d'armure",
+  },
+  "talisman of ursun": {
+    name_fr: "Talisman d'Ursun",
+    description: "Talisman Magique. Confère une Sauvegarde Invulnérable de 5+ au porteur et l'immunise à la règle Coup Fatal et Coup de Fendoir",
+  },
 };
 
 export const synonyms = {
@@ -340,6 +360,11 @@ export const synonyms = {
   shadowlands: "lore of the shadowlands",
   "celestial dragon guard": "supreme matriarch of nan-gau",
   "long spears": "long spear",
+  "ungol hunter": "champions",
+  "ungol horse hunter": "champions",
+  "winged sergeant": "champions",
+  "frost canoness": "champions",
+  marshal: "champions",
 };
 
 // Profiles of {renegade} units come from the renegade rules index,
@@ -405,10 +430,12 @@ export const getRuleData = (name = "", armyComposition) => {
   const ruleData =
     rulesMap[normalizedName] || rulesMap[synonyms[normalizedName]];
 
-  return ruleData?.url
-    ? {
-        ...ruleData,
-        url: `${WHFB_RULES_URL}/${ruleData.url}?minimal=true&utm_source=owb&utm_medium=referral`,
-      }
-    : undefined;
+  if (ruleData?.url) {
+    return {
+      ...ruleData,
+      url: `${WHFB_RULES_URL}/${ruleData.url}?minimal=true&utm_source=owb&utm_medium=referral`,
+    };
+  }
+
+  return ruleData?.description ? ruleData : undefined;
 };

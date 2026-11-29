@@ -10,21 +10,33 @@
       "name_es": "Coronas Renegadas",
       "name_fr": "Couronnes Renégates",
       "group": "forces-of-fantasy",
-      "items": ["general"],
-      "armyComposition": ["renegade-crowns"],
+      "items": [
+        "general"
+      ],
+      "armyComposition": [
+        "renegade-crowns"
+      ],
       "mercenaries": {
         "renegade-crowns": [
           {
             "army": "dwarfen-mountain-holds",
-            "units": ["doomseeker-merc", "imperial-dwarf-mercenaries"]
+            "units": [
+              "doomseeker-merc",
+              "imperial-dwarf-mercenaries"
+            ]
           },
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls", "bonegrinder-giant"]
+            "units": [
+              "badland-ogre-bulls",
+              "bonegrinder-giant"
+            ]
           },
           {
             "army": "empire-of-man",
-            "units": ["imperial-ogres"]
+            "units": [
+              "imperial-ogres"
+            ]
           }
         ]
       },
@@ -48,7 +60,10 @@
       "name_es": "Imperio del Hombre",
       "name_fr": "Empire de l'Homme",
       "group": "forces-of-fantasy",
-      "items": ["general", "empire-of-man"],
+      "items": [
+        "general",
+        "empire-of-man"
+      ],
       "armyComposition": [
         "empire-of-man",
         "city-state-of-nuln",
@@ -111,11 +126,15 @@
           },
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls"]
+            "units": [
+              "badland-ogre-bulls"
+            ]
           },
           {
             "army": "empire-of-man",
-            "units": ["imperial-ogres"]
+            "units": [
+              "imperial-ogres"
+            ]
           }
         ],
         "city-state-of-nuln": [
@@ -129,7 +148,9 @@
           },
           {
             "army": "empire-of-man",
-            "units": ["imperial-ogres"]
+            "units": [
+              "imperial-ogres"
+            ]
           }
         ],
         "knightly-order-panther": [
@@ -151,7 +172,10 @@
       "name_es": "Tribus de Orcos y Goblins",
       "name_fr": "Tribus des Orques & Gobelins",
       "group": "ravening-hordes",
-      "items": ["general", "orc-and-goblin-tribes"],
+      "items": [
+        "general",
+        "orc-and-goblin-tribes"
+      ],
       "armyComposition": [
         "orc-and-goblin-tribes",
         "nomadic-waaagh",
@@ -185,19 +209,28 @@
         "orc-and-goblin-tribes": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls", "bonegrinder-giant"]
+            "units": [
+              "badland-ogre-bulls",
+              "bonegrinder-giant"
+            ]
           }
         ],
         "nomadic-waaagh": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls", "bonegrinder-giant"]
+            "units": [
+              "badland-ogre-bulls",
+              "bonegrinder-giant"
+            ]
           }
         ],
         "troll-horde": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls", "bonegrinder-giant"]
+            "units": [
+              "badland-ogre-bulls",
+              "bonegrinder-giant"
+            ]
           }
         ]
       }
@@ -210,7 +243,9 @@
       "name_es": "Bastiones Enanos",
       "name_fr": "Forteresses Naines",
       "group": "forces-of-fantasy",
-      "items": ["dwarfen-mountain-holds"],
+      "items": [
+        "dwarfen-mountain-holds"
+      ],
       "armyComposition": [
         "dwarfen-mountain-holds",
         "royal-clan",
@@ -255,11 +290,15 @@
           },
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls"]
+            "units": [
+              "badland-ogre-bulls"
+            ]
           },
           {
             "army": "empire-of-man",
-            "units": ["imperial-ogres"]
+            "units": [
+              "imperial-ogres"
+            ]
           }
         ],
         "royal-clan": [
@@ -287,7 +326,10 @@
         "slayer-host": [
           {
             "army": "dwarfen-mountain-holds",
-            "units": ["rangers", "prince-ulther's-dragon-company"]
+            "units": [
+              "rangers",
+              "prince-ulther's-dragon-company"
+            ]
           }
         ]
       }
@@ -345,19 +387,28 @@
         "warriors-of-chaos": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls", "bonegrinder-giant"]
+            "units": [
+              "badland-ogre-bulls",
+              "bonegrinder-giant"
+            ]
           }
         ],
         "wolves-of-the-sea": [
           {
             "army": "beastmen-brayherds",
-            "units": ["gor-herds", "ungor-herd"]
+            "units": [
+              "gor-herds",
+              "ungor-herd"
+            ]
           }
         ],
         "heralds-of-darkness": [
           {
             "army": "beastmen-brayherds",
-            "units": ["warhoof", "centigor-herds"]
+            "units": [
+              "warhoof",
+              "centigor-herds"
+            ]
           }
         ]
       }
@@ -419,19 +470,27 @@
         "kingdom-of-bretonnia": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls"]
+            "units": [
+              "badland-ogre-bulls"
+            ]
           }
         ],
         "errantry-crusades": [
           {
             "army": "empire-of-man",
-            "units": ["empire-knights", "inner-circle-knights"]
+            "units": [
+              "empire-knights",
+              "inner-circle-knights"
+            ]
           }
         ],
         "bretonnian-exiles": [
           {
             "army": "empire-of-man",
-            "units": ["free-company-militia", "empire-archers"]
+            "units": [
+              "free-company-militia",
+              "empire-archers"
+            ]
           }
         ]
       }
@@ -478,7 +537,10 @@
         "beastmen-brayherds": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls", "bonegrinder-giant"]
+            "units": [
+              "badland-ogre-bulls",
+              "bonegrinder-giant"
+            ]
           }
         ]
       }
@@ -534,7 +596,9 @@
         "wood-elf-realms": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls"]
+            "units": [
+              "badland-ogre-bulls"
+            ]
           }
         ]
       }
@@ -547,7 +611,11 @@
       "name_es": "Reyes Funerarios de Khemri",
       "name_fr": "Rois des Tombes de Khemri",
       "group": "ravening-hordes",
-      "items": ["general", "tomb-kings-of-khemri", "incantation-scrolls"],
+      "items": [
+        "general",
+        "tomb-kings-of-khemri",
+        "incantation-scrolls"
+      ],
       "armyComposition": [
         "tomb-kings-of-khemri",
         "nehekharan-royal-hosts",
@@ -585,7 +653,9 @@
         "tomb-kings-of-khemri": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls"]
+            "units": [
+              "badland-ogre-bulls"
+            ]
           }
         ]
       }
@@ -598,7 +668,11 @@
       "name_es": "Reinos de los Altos Elfos",
       "name_fr": "Royaumes Hauts Elfes",
       "group": "forces-of-fantasy",
-      "items": ["general", "high-elf-realms", "elven-honours"],
+      "items": [
+        "general",
+        "high-elf-realms",
+        "elven-honours"
+      ],
       "armyComposition": [
         "high-elf-realms",
         "the-chracian-warhost",
@@ -630,7 +704,9 @@
         "high-elf-realms": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls"]
+            "units": [
+              "badland-ogre-bulls"
+            ]
           }
         ]
       }
@@ -649,7 +725,10 @@
         "gifts-of-khaine",
         "forbidden-poisons"
       ],
-      "armyComposition": ["dark-elves", "de-renegade"],
+      "armyComposition": [
+        "dark-elves",
+        "de-renegade"
+      ],
       "versions": {
         "de-renegade": [
           {
@@ -670,13 +749,17 @@
         "dark-elves": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls"]
+            "units": [
+              "badland-ogre-bulls"
+            ]
           }
         ],
         "de-renegade": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls"]
+            "units": [
+              "badland-ogre-bulls"
+            ]
           }
         ]
       }
@@ -689,8 +772,14 @@
       "name_es": "Skaven",
       "name_fr": "Skavens",
       "group": "legends",
-      "items": ["general", "skaven"],
-      "armyComposition": ["skaven", "sk-renegade"],
+      "items": [
+        "general",
+        "skaven"
+      ],
+      "armyComposition": [
+        "skaven",
+        "sk-renegade"
+      ],
       "versions": {
         "sk-renegade": [
           {
@@ -711,13 +800,17 @@
         "skaven": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls"]
+            "units": [
+              "badland-ogre-bulls"
+            ]
           }
         ],
         "sk-renegade": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls"]
+            "units": [
+              "badland-ogre-bulls"
+            ]
           }
         ]
       }
@@ -730,8 +823,15 @@
       "name_es": "Condes Vampiro",
       "name_fr": "Comtes Vampires",
       "group": "legends",
-      "items": ["general", "vampire-counts", "vampiric-powers"],
-      "armyComposition": ["vampire-counts", "vc-renegade"],
+      "items": [
+        "general",
+        "vampire-counts",
+        "vampiric-powers"
+      ],
+      "armyComposition": [
+        "vampire-counts",
+        "vc-renegade"
+      ],
       "versions": {
         "vc-renegade": [
           {
@@ -747,7 +847,10 @@
         "vc-renegade": [
           {
             "army": "empire-of-man",
-            "units": ["free-company-militia", "empire-archers"]
+            "units": [
+              "free-company-militia",
+              "empire-archers"
+            ]
           }
         ]
       },
@@ -765,7 +868,10 @@
       "name_es": "Demonios del Caos",
       "name_fr": "Démons du Chaos",
       "group": "legends",
-      "armyComposition": ["daemons-of-chaos", "doc-renegade"],
+      "armyComposition": [
+        "daemons-of-chaos",
+        "doc-renegade"
+      ],
       "versions": {
         "doc-renegade": [
           {
@@ -822,8 +928,15 @@
       "name_es": "Reinos Ogros",
       "name_fr": "Royaumes Ogres",
       "group": "legends",
-      "items": ["general", "ogre-kingdoms", "big-names"],
-      "armyComposition": ["ogre-kingdoms", "ok-renegade"],
+      "items": [
+        "general",
+        "ogre-kingdoms",
+        "big-names"
+      ],
+      "armyComposition": [
+        "ogre-kingdoms",
+        "ok-renegade"
+      ],
       "versions": {
         "ok-renegade": [
           {
@@ -844,17 +957,23 @@
         "ogre-kingdoms": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls"]
+            "units": [
+              "badland-ogre-bulls"
+            ]
           }
         ],
         "ok-renegade": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["bonegrinder-giant"]
+            "units": [
+              "bonegrinder-giant"
+            ]
           },
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls"]
+            "units": [
+              "badland-ogre-bulls"
+            ]
           }
         ]
       }
@@ -867,8 +986,15 @@
       "name_es": "Hombres Lagarto",
       "name_fr": "Hommes-Lézards",
       "group": "legends",
-      "items": ["general", "lizardmen", "disciplines-old-ones"],
-      "armyComposition": ["lizardmen", "lm-renegade"],
+      "items": [
+        "general",
+        "lizardmen",
+        "disciplines-old-ones"
+      ],
+      "armyComposition": [
+        "lizardmen",
+        "lm-renegade"
+      ],
       "versions": {
         "lm-renegade": [
           {
@@ -889,13 +1015,17 @@
         "lizardmen": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls"]
+            "units": [
+              "badland-ogre-bulls"
+            ]
           }
         ],
         "lm-renegade": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls"]
+            "units": [
+              "badland-ogre-bulls"
+            ]
           }
         ]
       }
@@ -908,8 +1038,14 @@
       "name_es": "Enanos del Caos",
       "name_fr": "Nains du Chaos",
       "group": "legends",
-      "items": ["general", "chaos-dwarfs"],
-      "armyComposition": ["chaos-dwarfs", "cd-renegade"],
+      "items": [
+        "general",
+        "chaos-dwarfs"
+      ],
+      "armyComposition": [
+        "chaos-dwarfs",
+        "cd-renegade"
+      ],
       "versions": {
         "cd-renegade": [
           {
@@ -938,25 +1074,35 @@
         "chaos-dwarfs": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls"]
+            "units": [
+              "badland-ogre-bulls"
+            ]
           }
         ],
         "cd-renegade": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["bonegrinder-giant"]
+            "units": [
+              "bonegrinder-giant"
+            ]
           },
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["orc-mob"]
+            "units": [
+              "orc-mob"
+            ]
           },
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["goblin-mob"]
+            "units": [
+              "goblin-mob"
+            ]
           },
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls"]
+            "units": [
+              "badland-ogre-bulls"
+            ]
           }
         ]
       }
@@ -969,7 +1115,10 @@
       "name_es": "Gran Catai",
       "name_fr": "Grand Cathay",
       "group": "forces-of-fantasy",
-      "items": ["general", "grand-cathay"],
+      "items": [
+        "general",
+        "grand-cathay"
+      ],
       "armyComposition": [
         "grand-cathay",
         "jade-fleet",
@@ -984,7 +1133,9 @@
           "army": "grand-cathay",
           "armyComposition": "warriors-of-wind-and-field"
         },
-        { "army": "dwarfen-mountain-holds" },
+        {
+          "army": "dwarfen-mountain-holds"
+        },
         {
           "army": "empire-of-man"
         },
@@ -1002,7 +1153,9 @@
         "grand-cathay": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls"]
+            "units": [
+              "badland-ogre-bulls"
+            ]
           }
         ],
         "jade-fleet": [
@@ -1025,7 +1178,55 @@
         "warriors-of-wind-and-field": [
           {
             "army": "orc-and-goblin-tribes",
-            "units": ["badland-ogre-bulls"]
+            "units": [
+              "badland-ogre-bulls"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "kislev",
+      "name_de": "Kislev",
+      "name_en": "Kislev",
+      "name_cn": "基斯里夫",
+      "name_es": "Kislev",
+      "name_fr": "Kislev",
+      "group": "forces-of-fantasy",
+      "items": [
+        "general",
+        "kislev"
+      ],
+      "armyComposition": [
+        "kislev"
+      ],
+      "allies": [
+        {
+          "army": "kingdom-of-bretonnia"
+        },
+        {
+          "army": "empire-of-man"
+        },
+        {
+          "army": "dwarfen-mountain-holds"
+        },
+        {
+          "army": "grand-cathay"
+        },
+        {
+          "army": "wood-elf-realms"
+        },
+        {
+          "army": "high-elf-realms"
+        }
+      ],
+      "mercenaries": {
+        "kislev": [
+          {
+            "army": "orc-and-goblin-tribes",
+            "units": [
+              "badland-ogre-bulls"
+            ]
           }
         ]
       }
