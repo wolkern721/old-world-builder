@@ -2128,9 +2128,9 @@
     "page": "FoF, p. 185"
   },
   "stable firing platform": {
-    "url": "special-rules/stable-firing-platform",
-    "page": "AJ: Kislev",
-    "description": "Les armes à projectile de l'équipage gagnent la règle Tir Rapide"
+    "name_fr": "Plate-forme de tir stable",
+    "page": "AJ: Kislev, p. 17",
+    "description": "Les armes à projectile de l'équipage gagnent la règle Tir Rapide."
   },
   "warpaint": {
     "url": "special-rules/warpaint",
@@ -23341,107 +23341,109 @@
     "page": "RB, p. 325"
   },
   "boyar": {
-    "url": "unit/boyar",
+    "name_fr": "Boyard",
+    "page": "AJ: Kislev, p. 4",
+    "troopType": "Infanterie Lourde (Personnage)",
     "stats": [
       {
-        "Name": "Boyar",
+        "Name": "Boyard",
         "M": "4",
-        "WS": "5",
-        "BS": "4",
+        "WS": "6",
+        "BS": "5",
         "S": "4",
         "T": "4",
         "W": "3",
-        "I": "4",
-        "A": "3",
-        "Ld": "8"
+        "I": "5",
+        "A": "4",
+        "Ld": "10"
       }
     ],
-    "troopType": "RI",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+    "description": "Type de troupe : Infanterie Lourde (Personnage) | Socle : 25x25 | Taille : 1 | Coût : 110 pts | Équipement : Arme de Base, Armure Lourde | Montures : Destrier caparaçonné (+16 pts), Ours de Guerre (+50 pts) | Objets magiques : jusqu'à 100 pts | Règles spéciales : Cri de Ralliement, Obstiné, Fataliste, Résistant du Nord, Tuteur, Vétérans"
   },
   "druzhina": {
-    "url": "unit/druzhina",
+    "name_fr": "Druzhina",
+    "page": "AJ: Kislev, p. 4",
+    "troopType": "Infanterie Lourde (Personnage)",
     "stats": [
       {
         "Name": "Druzhina",
         "M": "4",
-        "WS": "4",
-        "BS": "3",
+        "WS": "5",
+        "BS": "5",
         "S": "4",
         "T": "4",
         "W": "2",
-        "I": "3",
-        "A": "2",
-        "Ld": "7"
+        "I": "5",
+        "A": "3",
+        "Ld": "8"
       }
     ],
-    "troopType": "RI",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+    "description": "Type de troupe : Infanterie Lourde (Personnage) | Socle : 25x25 | Taille : 1 | Coût : 60 pts | Équipement : Arme de Base, Armure Lourde | Monture : Destrier caparaçonné (+16 pts) | Objets magiques : jusqu'à 50 pts | Règles spéciales : Cri de Ralliement, Obstiné, Fataliste, Résistant du Nord, Tuteur, Vétérans"
   },
   "ice witch": {
-    "url": "unit/ice-witch",
+    "name_fr": "Sorcière des Glaces",
+    "page": "AJ: Kislev, p. 5",
+    "troopType": "Infanterie Régulière (Personnage)",
     "stats": [
       {
-        "Name": "Ice Witch",
+        "Name": "Sorcière des Glaces",
         "M": "4",
-        "WS": "3",
+        "WS": "4",
+        "BS": "3",
+        "S": "3",
+        "T": "4",
+        "W": "3",
+        "I": "4",
+        "A": "2",
+        "Ld": "8"
+      }
+    ],
+    "description": "Type de troupe : Infanterie Régulière (Personnage) | Socle : 25x25 | Taille : 1 | Coût : 145 pts | Équipement : Arme de Base, Tunique de la Cour (5+) | Magie : Niveau 3 (Niveau 4 +35 pts) - Magie de Bataille, Élémentalisme, Illusion | Montures : Destrier (+12 pts), Ours de Guerre (+50 pts) | Objets magiques : jusqu'à 100 pts | Règles spéciales : Obstiné, Fataliste, Résistant du Nord, Tuteur, Résistance Magie (-1)"
+  },
+  "ice maiden": {
+    "name_fr": "Vierge des Glaces",
+    "page": "AJ: Kislev, p. 5",
+    "troopType": "Infanterie Régulière (Personnage)",
+    "stats": [
+      {
+        "Name": "Vierge des Glaces",
+        "M": "4",
+        "WS": "4",
         "BS": "3",
         "S": "3",
         "T": "3",
         "W": "3",
-        "I": "3",
-        "A": "2",
-        "Ld": "8"
-      }
-    ],
-    "troopType": "RI",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
-  },
-  "ice maiden": {
-    "url": "unit/ice-maiden",
-    "stats": [
-      {
-        "Name": "Ice Maiden",
-        "M": "4",
-        "WS": "3",
-        "BS": "3",
-        "S": "3",
-        "T": "3",
-        "W": "2",
-        "I": "3",
+        "I": "4",
         "A": "1",
         "Ld": "7"
       }
     ],
-    "troopType": "RI",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+    "description": "Type de troupe : Infanterie Régulière (Personnage) | Socle : 25x25 | Taille : 1 | Coût : 70 pts | Équipement : Arme de Base, Tunique de la Cour (5+) | Magie : Niveau 1 (Niveau 2 +35 pts) - Magie de Bataille, Élémentalisme, Illusion | Monture : Destrier (+12 pts) | Objets magiques : jusqu'à 50 pts | Règles spéciales : Obstiné, Fataliste, Résistant du Nord, Tuteur, Résistance Magie (-1)"
   },
   "priest of ursun": {
-    "url": "unit/priest-of-ursun",
+    "name_fr": "Prêtre d'Ursun",
+    "page": "AJ: Kislev, p. 6",
+    "troopType": "Infanterie Lourde (Personnage)",
     "stats": [
       {
-        "Name": "Priest of Ursun",
+        "Name": "Prêtre d'Ursun",
         "M": "4",
         "WS": "4",
-        "BS": "3",
+        "BS": "4",
         "S": "4",
         "T": "4",
         "W": "2",
-        "I": "3",
+        "I": "4",
         "A": "2",
         "Ld": "8"
       }
     ],
-    "troopType": "RI",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+    "description": "Type de troupe : Infanterie Lourde (Personnage) | Socle : 25x25 | Taille : 1 | Coût : 60 pts | Équipement : Arme de Base, Armure Lourde | Monture : Destrier caparaçonné (+16 pts) | Objets magiques : jusqu'à 50 pts | Règles spéciales : Résistance magie (-1), Attaques Magiques, Fataliste, Résistant du Nord, Tuteur, Prières d'Ursun"
   },
   "babayaga": {
-    "url": "unit/babayaga",
+    "name_fr": "Babayaga",
+    "page": "AJ: Kislev, p. 7",
+    "troopType": "Infanterie Régulière (Personnage)",
     "stats": [
       {
         "Name": "Babayaga",
@@ -23456,32 +23458,32 @@
         "Ld": "7"
       }
     ],
-    "troopType": "RI",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+    "description": "Type de troupe : Infanterie Régulière (Personnage) | Socle : 25x25 | Taille : 1 | Coût : 45 pts | Équipement : Arme de Base | Magie : Niveau 1 (Niveau 2 +35 pts, Niveau 3 +70 pts) - Magie Noire, Nécromancie, Démonisme | Objets magiques : jusqu'à 50 pts | Règles spéciales : Résistance Magie (-1), Attaques Magiques, Fataliste, Résistant du Nord, Lore Ungol, Peur"
   },
   "war bear": {
-    "url": "unit/war-bear",
+    "name_fr": "Ours de Guerre",
+    "page": "AJ: Kislev, p. 4-5",
+    "troopType": "Cavalerie Monstrueuse",
     "stats": [
       {
-        "Name": "War Bear",
-        "M": "6",
+        "Name": "Ours",
+        "M": "7",
         "WS": "4",
-        "BS": "0",
+        "BS": "-",
         "S": "5",
-        "T": "5",
-        "W": "3",
-        "I": "3",
+        "T": "(+1)",
+        "W": "(+2)",
+        "I": "2",
         "A": "3",
-        "Ld": "7"
+        "Ld": "-"
       }
     ],
-    "troopType": "MCa",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+    "description": "Type de troupe : Cavalerie Monstrueuse | Socle : 50x75 | Taille : 1 | Équipement : Griffes acérées (arme de base) | Règles spéciales : Peau Blindé (1), Touche d'Impact (D3), Première Charge, Peur, Massif, Dressé pour la guerre"
   },
   "kossars": {
-    "url": "unit/kossars",
+    "name_fr": "Kossars",
+    "page": "AJ: Kislev, p. 8",
+    "troopType": "Infanterie Lourde",
     "stats": [
       {
         "Name": "Kossar",
@@ -23494,29 +23496,17 @@
         "I": "3",
         "A": "1",
         "Ld": "7"
-      },
-      {
-        "Name": "Sergeant",
-        "M": "4",
-        "WS": "3",
-        "BS": "3",
-        "S": "3",
-        "T": "3",
-        "W": "1",
-        "I": "3",
-        "A": "2",
-        "Ld": "7"
       }
     ],
-    "troopType": "RI",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+    "description": "Type de troupe : Infanterie Lourde | Socle : 25x25 | Taille : 10+ | Coût : 6 pts/fig | Équipement : Arme de Base, Armure Lourde | Règles spéciales : Fataliste, Résistant du Nord, Ordre Serré"
   },
   "veteran kossars": {
-    "url": "unit/veteran-kossars",
+    "name_fr": "Vétérans Kossars",
+    "page": "AJ: Kislev, p. 8",
+    "troopType": "Infanterie Lourde",
     "stats": [
       {
-        "Name": "Veteran Kossar",
+        "Name": "Vétéran Kossar",
         "M": "4",
         "WS": "4",
         "BS": "3",
@@ -23526,30 +23516,18 @@
         "I": "3",
         "A": "1",
         "Ld": "8"
-      },
-      {
-        "Name": "Sergeant",
-        "M": "4",
-        "WS": "4",
-        "BS": "3",
-        "S": "3",
-        "T": "3",
-        "W": "1",
-        "I": "3",
-        "A": "2",
-        "Ld": "8"
       }
     ],
-    "troopType": "RI",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+    "description": "Type de troupe : Infanterie Lourde | Socle : 25x25 | Taille : 10+ | Coût : 8 pts/fig | Équipement : Arme de Base, Armure Lourde | Règles spéciales : Fataliste, Résistant du Nord, Vétérans, Ordre Serré"
   },
   "ungols": {
-    "url": "unit/ungols",
+    "name_fr": "Ungols",
+    "page": "AJ: Kislev, p. 9",
+    "troopType": "Infanterie Régulière",
     "stats": [
       {
-        "Name": "Ungol",
-        "M": "5",
+        "Name": "Ungols",
+        "M": "4",
         "WS": "3",
         "BS": "3",
         "S": "3",
@@ -23557,11 +23535,11 @@
         "W": "1",
         "I": "3",
         "A": "1",
-        "Ld": "6"
+        "Ld": "5"
       },
       {
-        "Name": "Ungol Hunter",
-        "M": "5",
+        "Name": "Chasseur Ungol",
+        "M": "4",
         "WS": "3",
         "BS": "4",
         "S": "3",
@@ -23572,15 +23550,15 @@
         "Ld": "6"
       }
     ],
-    "troopType": "RI",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+    "description": "Type de troupe : Infanterie Régulière | Socle : 25x25 | Taille : 10+ | Coût : 6 pts/fig | Équipement : Arme de Base, Arc Ungol | Règles spéciales : Fataliste, Résistant du Nord, Ungol, Tirailleurs"
   },
   "ungol horse archers": {
-    "url": "unit/ungol-horse-archers",
+    "name_fr": "Cavaliers Ungols",
+    "page": "AJ: Kislev, p. 13",
+    "troopType": "Cavalerie Légère",
     "stats": [
       {
-        "Name": "Ungol Horse Archer",
+        "Name": "Cavalier Ungols",
         "M": "-",
         "WS": "3",
         "BS": "3",
@@ -23592,7 +23570,7 @@
         "Ld": "6"
       },
       {
-        "Name": "Ungol Horse Hunter",
+        "Name": "Cavalier Chasseur Ungol",
         "M": "-",
         "WS": "3",
         "BS": "4",
@@ -23601,10 +23579,10 @@
         "W": "1",
         "I": "3",
         "A": "1",
-        "Ld": "6"
+        "Ld": "7"
       },
       {
-        "Name": "Warhorse",
+        "Name": "Destrier",
         "M": "8",
         "WS": "3",
         "BS": "-",
@@ -23616,15 +23594,15 @@
         "Ld": "-"
       }
     ],
-    "troopType": "LCa",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+    "description": "Type de troupe : Cavalerie Légère | Socle : 25x50 | Taille : 5+ | Coût : 12 pts/fig | Équipement : Arme de Base, Arc Ungol, sabots ferrés | Règles spéciales : Fataliste, Résistant du Nord, Ungol, Tirailleurs, Rapide"
   },
   "winged lancers": {
-    "url": "unit/winged-lancers",
+    "name_fr": "Lanciers Ailés",
+    "page": "AJ: Kislev, p. 14",
+    "troopType": "Cavalerie Lourde",
     "stats": [
       {
-        "Name": "Winged Lancer",
+        "Name": "Lanciers Ailés",
         "M": "-",
         "WS": "4",
         "BS": "3",
@@ -23636,7 +23614,7 @@
         "Ld": "8"
       },
       {
-        "Name": "Winged Sergeant",
+        "Name": "Sergent Ailés",
         "M": "-",
         "WS": "4",
         "BS": "3",
@@ -23648,7 +23626,7 @@
         "Ld": "8"
       },
       {
-        "Name": "Barded Warhorse",
+        "Name": "Destrier",
         "M": "7",
         "WS": "3",
         "BS": "-",
@@ -23660,17 +23638,17 @@
         "Ld": "-"
       }
     ],
-    "troopType": "HCa",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+    "description": "Type de troupe : Cavalerie Lourde | Socle : 30x60 | Taille : 4+ | Coût : 22 pts/fig | Équipement : Arme de Base, lance de joute, armure lourde, bouclier, sabots ferrés, caparaçon | Règles spéciales : Fataliste, Résistant du Nord, Ordre Serré, Contre-charge, Rapide, Première Charge, Tuteurs, Glorieuse Charge"
   },
   "streltsi": {
-    "url": "unit/streltsi",
+    "name_fr": "Streltsis",
+    "page": "AJ: Kislev, p. 10",
+    "troopType": "Infanterie Régulière",
     "stats": [
       {
-        "Name": "Streltsi",
+        "Name": "Streltsis",
         "M": "4",
-        "WS": "3",
+        "WS": "4",
         "BS": "3",
         "S": "3",
         "T": "3",
@@ -23680,9 +23658,9 @@
         "Ld": "7"
       },
       {
-        "Name": "Captain",
+        "Name": "Capitaine",
         "M": "4",
-        "WS": "3",
+        "WS": "4",
         "BS": "4",
         "S": "3",
         "T": "3",
@@ -23692,16 +23670,16 @@
         "Ld": "7"
       }
     ],
-    "troopType": "RI",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+    "description": "Type de troupe : Infanterie Régulière | Socle : 25x25 | Taille : 10+ | Coût : 10 pts/fig | Équipement : Arme de Base, Armure Légère, Arme de Streltsi | Règles spéciales : Fataliste, Résistant du Nord, Détachement, Ordre Serré"
   },
   "ice guard": {
-    "url": "unit/ice-guard",
+    "name_fr": "Gardes de Glace",
+    "page": "AJ: Kislev, p. 11",
+    "troopType": "Infanterie Régulière",
     "stats": [
       {
-        "Name": "Ice Guard",
-        "M": "5",
+        "Name": "Gardes de Glace",
+        "M": "4",
         "WS": "4",
         "BS": "4",
         "S": "3",
@@ -23712,10 +23690,10 @@
         "Ld": "8"
       },
       {
-        "Name": "Frost Canoness",
-        "M": "5",
+        "Name": "Chanoinesse de Givre",
+        "M": "4",
         "WS": "4",
-        "BS": "4",
+        "BS": "5",
         "S": "3",
         "T": "3",
         "W": "1",
@@ -23724,71 +23702,71 @@
         "Ld": "8"
       }
     ],
-    "troopType": "RI",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+    "description": "Type de troupe : Infanterie Régulière | Socle : 25x25 | Taille : 10+ | Coût : 12 pts/fig | Équipement : Arme de Base, Lance de Givre, Armure Lourde, Bouclier | Règles spéciales : Fataliste, Résistant du Nord, Sororité de Glaces, Ordre Serré, Tirailleurs, Vétéran, Chasseurs de Démons, Aura de Glace, Bien Entraînés, Gardienne du Couvent"
   },
   "tzar guard": {
-    "url": "unit/tzar-guard",
+    "name_fr": "Garde de la Tzarine",
+    "page": "AJ: Kislev, p. 12",
+    "troopType": "Infanterie Lourde",
     "stats": [
       {
-        "Name": "Tzar Guard",
+        "Name": "Garde de la Tzarine",
         "M": "4",
         "WS": "4",
         "BS": "3",
         "S": "4",
-        "T": "4",
+        "T": "3",
         "W": "1",
-        "I": "3",
+        "I": "4",
         "A": "1",
         "Ld": "8"
       },
       {
-        "Name": "Sergeant",
+        "Name": "Sergent",
         "M": "4",
         "WS": "4",
         "BS": "3",
         "S": "4",
-        "T": "4",
+        "T": "3",
         "W": "1",
-        "I": "3",
+        "I": "4",
         "A": "2",
         "Ld": "8"
       }
     ],
-    "troopType": "HI",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+    "description": "Type de troupe : Infanterie Lourde | Socle : 25x25 | Taille : 10+ | Coût : 14 pts/fig | Équipement : Arme de Base, Arme Lourde, Armure de Plates Complète | Règles spéciales : Fataliste, Résistant du Nord, Ordre Serré, Unité Régimentaire, Vétérans, Obstiné, Mur de Bouclier, Charge Furieuse, Gardes de la Tsarine, Tuteurs"
   },
   "gryphon legion": {
-    "url": "unit/gryphon-legion",
+    "name_fr": "Légion du Griffon",
+    "page": "AJ: Kislev, p. 15",
+    "troopType": "Cavalerie Lourde",
     "stats": [
       {
-        "Name": "Gryphon Legionnaire",
+        "Name": "Légion du Griffon",
         "M": "-",
-        "WS": "5",
+        "WS": "4",
         "BS": "3",
         "S": "4",
-        "T": "4",
+        "T": "3",
         "W": "1",
         "I": "4",
         "A": "1",
         "Ld": "8"
       },
       {
-        "Name": "Marshal",
+        "Name": "Maréchal",
         "M": "-",
-        "WS": "5",
+        "WS": "4",
         "BS": "3",
         "S": "4",
-        "T": "4",
+        "T": "3",
         "W": "1",
         "I": "4",
         "A": "2",
-        "Ld": "8"
+        "Ld": "9"
       },
       {
-        "Name": "Barded Warhorse",
+        "Name": "Destrier Caparaçonné",
         "M": "7",
         "WS": "3",
         "BS": "-",
@@ -23800,27 +23778,115 @@
         "Ld": "-"
       }
     ],
-    "troopType": "HCa",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+    "description": "Type de troupe : Cavalerie Lourde | Socle : 30x60 | Taille : 4+ | Coût : 32 pts/fig | Équipement : Arme de Base, Lance de Joute, Armure de plates complète, bouclier, sabots ferrés, caparaçon | Règles spéciales : Fataliste, Résistant du Nord, Rapide, Tuteurs, Première Charge, Glorieuse Charge, Ordre Serré, Contre-Charge, Vétérans, Charge Furieuse (cavalier), Bien Entraînés"
   },
   "kislev heavy chariot": {
-    "url": "unit/kislev-heavy-chariot",
+    "name_fr": "Char Lourd du Kislev",
+    "page": "AJ: Kislev, p. 17",
+    "troopType": "Char lourd",
     "stats": [
       {
-        "Name": "Kislev Heavy Chariot",
+        "Name": "Char Lourd",
         "M": "-",
         "WS": "-",
         "BS": "-",
         "S": "5",
         "T": "5",
-        "W": "4",
+        "W": "5",
         "I": "-",
         "A": "-",
         "Ld": "-"
       },
       {
-        "Name": "Crew (x3)",
+        "Name": "Auriges (Streltsis) x3",
+        "M": "-",
+        "WS": "4",
+        "BS": "3",
+        "S": "3",
+        "T": "-",
+        "W": "-",
+        "I": "4",
+        "A": "1",
+        "Ld": "8"
+      },
+      {
+        "Name": "Ours de guerre",
+        "M": "7",
+        "WS": "4",
+        "BS": "-",
+        "S": "5",
+        "T": "-",
+        "W": "-",
+        "I": "3",
+        "A": "3",
+        "Ld": "-"
+      }
+    ],
+    "description": "Type de troupe : Char lourd | Socle : 60x100 | Taille : 1 | Coût : 135 pts | Valeur d'armure : 3+ | Équipement : Arme de Base, Arme de Streltsi, Griffes acérées | Règles spéciales : Fataliste, Résistant du Nord, Première Charge, Glorieuse Charge, Ordre Serré, Touches d'impact (d6+1), Vétérans, Dressé pour la Guerre, Plate-forme de tir stable, Obstiné"
+  },
+  "sons of ursun": {
+    "name_fr": "Fils d'Ursun",
+    "page": "AJ: Kislev, p. 16",
+    "troopType": "Cavalerie Monstrueuse",
+    "stats": [
+      {
+        "Name": "Fils d'Ursun",
+        "M": "-",
+        "WS": "4",
+        "BS": "3",
+        "S": "4",
+        "T": "5",
+        "W": "3",
+        "I": "4",
+        "A": "1",
+        "Ld": "8"
+      },
+      {
+        "Name": "Commandant",
+        "M": "-",
+        "WS": "4",
+        "BS": "3",
+        "S": "4",
+        "T": "5",
+        "W": "3",
+        "I": "4",
+        "A": "2",
+        "Ld": "8"
+      },
+      {
+        "Name": "Ours de Guerre",
+        "M": "7",
+        "WS": "4",
+        "BS": "-",
+        "S": "5",
+        "T": "-",
+        "W": "-",
+        "I": "2",
+        "A": "3",
+        "Ld": "-"
+      }
+    ],
+    "description": "Type de troupe : Cavalerie Monstrueuse | Socle : 50x75 | Taille : 2-5 | Coût : 60 pts/fig | Équipement : Arme de Base, lance de joute, armure lourde, bouclier, Griffes acérées, Peau Blindé (1) | Règles spéciales : Fataliste, Résistant du Nord, Ordre Serré, Peur, Touches d'impact (1), Première Charge, Tuteurs, Glorieuse Charge, Massif, Vétérans, Dressé pour la Guerre, Charge Furieuse (cavalier)"
+  },
+  "little grom": {
+    "name_fr": "Grand Grom",
+    "page": "AJ: Kislev, p. 18",
+    "troopType": "Char lourd",
+    "stats": [
+      {
+        "Name": "Grand Grom",
+        "M": "-",
+        "WS": "-",
+        "BS": "-",
+        "S": "5",
+        "T": "6",
+        "W": "6",
+        "I": "-",
+        "A": "-",
+        "Ld": "-"
+      },
+      {
+        "Name": "Kossars Vétérans x2",
         "M": "-",
         "WS": "4",
         "BS": "3",
@@ -23832,94 +23898,43 @@
         "Ld": "8"
       },
       {
-        "Name": "War Bear (x1)",
-        "M": "6",
+        "Name": "Ours de Guerre x2",
+        "M": "7",
         "WS": "4",
         "BS": "-",
         "S": "5",
         "T": "-",
         "W": "-",
-        "I": "3",
+        "I": "2",
         "A": "3",
         "Ld": "-"
       }
     ],
-    "troopType": "HCh",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
-  },
-  "sons of ursun": {
-    "url": "unit/sons-of-ursun",
-    "stats": [
-      {
-        "Name": "Son of Ursun",
-        "M": "-",
-        "WS": "4",
-        "BS": "3",
-        "S": "4",
-        "T": "4",
-        "W": "3",
-        "I": "3",
-        "A": "2",
-        "Ld": "8"
-      },
-      {
-        "Name": "Commander",
-        "M": "-",
-        "WS": "4",
-        "BS": "3",
-        "S": "4",
-        "T": "4",
-        "W": "3",
-        "I": "3",
-        "A": "3",
-        "Ld": "8"
-      },
-      {
-        "Name": "War Bear",
-        "M": "6",
-        "WS": "4",
-        "BS": "-",
-        "S": "5",
-        "T": "-",
-        "W": "-",
-        "I": "3",
-        "A": "3",
-        "Ld": "-"
-      }
-    ],
-    "troopType": "MCa",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
-  },
-  "little grom": {
-    "url": "war-machines/little-grom",
-    "page": "AJ: Kislev",
-    "description": "Le Grand Grom est un Canon tracté. Il peut tirer même après que le char se soit déplacé. S'il fait un incident de tir, le char perd un Pv et peut tirer normalement au prochain tour de joueur."
+    "description": "Le Grand Grom est un Canon tracté. Il peut tirer même après que le char se soit déplacé. S'il fait un incident de tir, le char perd un Pv et peut tirer normalement au prochain tour de joueur. | Canon Grand Grom : Portée 36ps, F10, Pa-3, Arme Perforante (2), Blessures Multiples (d6), Rebond, Encombrant, Tir au Canon."
   },
   "elemental bear": {
-    "url": "unit/elemental-bear",
+    "name_fr": "Ours Élémentaire",
+    "page": "AJ: Kislev, p. 19",
+    "troopType": "Béhémoth",
     "stats": [
       {
-        "Name": "Elemental Bear",
-        "M": "6",
-        "WS": "5",
-        "BS": "0",
-        "S": "6",
-        "T": "6",
+        "Name": "Ours Élémentaire",
+        "M": "7",
+        "WS": "4",
+        "BS": "2",
+        "S": "7",
+        "T": "7",
         "W": "6",
         "I": "3",
         "A": "5",
-        "Ld": "10"
+        "Ld": "9"
       }
     ],
-    "troopType": "Be",
-    "page": "AJ: Kislev",
-    "description": "Profil d'unité Kislev (AJ: Kislev). Consultez les caractéristiques et règles spéciales de l'unité."
+    "description": "Type de troupe : Béhémoth | Socle : 100x150 | Taille : 1 | Coût : 230 pts | Équipement : Griffes et Crocs glacés, Peau Gelée | Règles spéciales : Résistant du Nord, Première Charge, Indémoralisable, Ordre Serré, Touches d'impact (d3+1), Piétinement (D3+1), Attaques Magiques, Terreur, Aura de Froid aethérique, Immunisé à la Psychologie, Lié par la Magie, Élémentaire de Glace, Chasseur de Démons, Sororité des Glaces"
   },
   "fatalistic": {
-    "url": "special-rules/fatalistic",
-    "page": "AJ: Kislev",
+    "name_fr": "Fataliste",
+    "page": "AJ: Kislev, p. 3",
     "description": "Chaque unité de la Grande Armée du Kislev peut relancer une fois par partie un test de Moral échoué, même en l'absence d'une grande bannière à proximité."
   },
   "fatalistic (kislev)": {
@@ -23928,34 +23943,34 @@
     "description": "Chaque unité de la Grande Armée du Kislev peut relancer une fois par partie un test de Moral échoué, même en l'absence d'une grande bannière à proximité."
   },
   "hardy northerners": {
-    "url": "special-rules/hardy-northerners",
-    "page": "AJ: Kislev",
-    "description": "Chaque unité de la Grande Armée du Kislev peut relancer ses 1 à la touche lors de n'importe quel round de Corps à Corps contre les unités des armées de \"Guerriers du Chaos\", des \"Hommes Bêtes\" ou des \"Démons du Chaos\""
+    "name_fr": "Résistant du Nord",
+    "page": "AJ: Kislev, p. 3",
+    "description": "Chaque unité de la Grande Armée du Kislev peut relancer ses 1 à la touche lors de n'importe quel round de Corps à Corps contre les unités des armées de \"Guerriers du Chaos\", des \"Hommes Bêtes\" ou des \"Démons du Chaos\"."
   },
   "overseers": {
-    "url": "special-rules/overseers",
-    "page": "AJ: Kislev",
-    "description": "Les unités disposant de cette règles permettent aux unités Ungols situées dans leur zone de Commandement d'utiliser leur propre Cd. De plus, les unités ungols ne provoquent jamais de panique aux unité ayant cette règle lorsqu'elles sont détruites, mises en déroute ou qu'elles fuient à travers elles."
+    "name_fr": "Tuteur",
+    "page": "AJ: Kislev, p. 3",
+    "description": "Les unités disposant de cette règle permettent aux unités Ungols situées dans leur zone de Commandement d'utiliser leur propre Cd. De plus, les unités ungols ne provoquent jamais de panique aux unités ayant cette règle lorsqu'elles sont détruites, mises en déroute ou qu'elles fuient à travers elles."
   },
   "lore of kislev": {
-    "url": "the-lores-of-magic/lore-of-kislev",
-    "page": "AJ: Kislev",
-    "description": "Domaine de magie de Kislev (Sorcellerie des Glaces) : domaine magique utilisé par les Sorcières et Vierges des Glaces de Kislev, centré sur le gel, les tempêtes hivernales et le contrôle du terrain. Référez-vous à la section Magie de l'Arcane Journal Kislev."
+    "name_fr": "Lore de Kislev",
+    "page": "AJ: Kislev, p. 20",
+    "description": "Une sorcière avec la règle spéciale \"Lore de Kislev\" peut défausser normalement un de ses sorts généré aléatoirement. Quand elle le fait, elle peut choisir à la place le sort emblématique de son domaine de magie d'élection, ou un des sorts suivants : Rafale de Vent (Projectile Magique, 8+/12+, 18ps : 1d6+1 touches F4 Pa-1, ou 1d6+4 touches F4 Pa-1 à 12+), Armure de Glace (Enchantement, 8+, 12ps : relance les 1 aux jets de sauvegarde d'armure), Morsure du givre (Malédiction, 10+, 21ps : -1 en Mouvement, Cc ou Initiative)."
   },
   "tunic of the court (5+)": {
-    "url": "weapons-of-war/tunic-of-the-court",
-    "page": "AJ: Kislev",
-    "description": "Équipement/Protection propre à Kislev (Sorcières et Vierges des Glaces) : confère une sauvegarde spéciale de 5+ selon les règles de l'Arcane Journal Kislev."
+    "name_fr": "Tunique de la Cour (5+)",
+    "page": "AJ: Kislev, p. 5",
+    "description": "Tunique de la Cour (X+) : Donne une invulnérable X+."
   },
   "prayers of ursun": {
-    "url": "special-rules/prayers-of-ursun",
-    "page": "AJ: Kislev",
-    "description": "Durant sa sous-phase de Cd, ce personnage peut faire une prière par tour (même s'il engagé au Cac) en utilisant son propre Cd. S'il le passe, l'effet est immédiat. • Colère de l'Ours : Jusqu'à votre prochain début de tour, ce personnage et l'unité qu'il a rejoint gagne la règle Haine (tous les ennemis). • Aura de l'Hiver : Jusqu'à votre prochain début de tour, ce personnage et l'unité qu'il a rejoint gagne la règle Aura de Glace (voir page 11). • Courage du Nord : Jusqu'à la fin de votre prochain début de tour, ce personnage et l'unité qu'il a rejoint peut se replier en bon ordre même si la Pu adverse est plus grande que le double de votre Pu."
+    "name_fr": "Prières d'Ursun",
+    "page": "AJ: Kislev, p. 6",
+    "description": "Durant sa sous-phase de Cd, ce personnage peut faire une prière par tour (même s'il engagé au Cac) en utilisant son propre Cd. S'il le passe, l'effet est immédiat. Colère de l'Ours : Jusqu'à votre prochain début de tour, ce personnage et l'unité qu'il a rejoint gagne la règle Haine (tous les ennemis). Aura de l'Hiver : Jusqu'à votre prochain début de tour, ce personnage et l'unité qu'il a rejoint gagne la règle Aura de Glace. Courage du Nord : Jusqu'à la fin de votre prochain début de tour, ce personnage et l'unité qu'il a rejoint peut se replier en bon ordre même si la Pu adverse est plus grande que le double de votre Pu."
   },
   "lore ungol": {
-    "url": "the-lores-of-magic/lore-ungol",
-    "page": "AJ: Kislev",
-    "description": "Domaine Ungol (Babayaga) : traditions chamaniques et magiques des tribus Ungol de Kislev. Référez-vous à la section Magie Ungol de l'Arcane Journal Kislev."
+    "name_fr": "Lore Ungol",
+    "page": "AJ: Kislev, p. 20",
+    "description": "Une sorcière avec la règle spéciale \"Lore Ungol\" peut défausser normalement un de ses sorts généré aléatoirement. Quand elle le fait, elle peut choisir à la place le sort emblématique de son domaine de magie d'élection, ou le sort Appel de la Vedma (Malédiction/Enchantement, 10+, 15ps : +1 en Endurance jusqu'à un max de 5 sur une unité alliée, ou -1 en Endurance jusqu'à un min de 2 sur une unité ennemie)."
   },
   "ungol": {
     "url": "special-rules/ungol",
@@ -23963,49 +23978,49 @@
     "description": "Règle spéciale de tribu Ungol : représente les guerriers et cavaliers des steppes Ungol, agiles et adaptés aux manœuvres rapides et aux escarmouches. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
   },
   "glorious charge": {
-    "url": "special-rules/glorious-charge",
-    "page": "AJ: Kislev",
+    "name_fr": "Glorieuse Charge",
+    "page": "AJ: Kislev, p. 3",
     "description": "Une unité disposant de cette règle est immunisée à la psychologie durant le tour où elle effectue une charge."
   },
   "ice sisterhood": {
-    "url": "special-rules/ice-sisterhood",
-    "page": "AJ: Kislev",
+    "name_fr": "Sororité des Glaces",
+    "page": "AJ: Kislev, p. 3",
     "description": "Une unité avec cette règle ne peut utiliser la Présence Charismatique de votre général à moins qu'il ne soit une Sorcière ou une Vierge des Glaces."
   },
   "daemon hunter": {
-    "url": "special-rules/daemon-hunter",
-    "page": "AJ: Kislev",
-    "description": "Une unité disposant de cette règle gagne la Haine (Engeance du Warp) et obtient un bonus de +1 pour blesser au Corps à Corps les figurines disposant de la règle (Engeance du Warp)"
+    "name_fr": "Chasseur de Démon",
+    "page": "AJ: Kislev, p. 3",
+    "description": "Une unité disposant de cette règle gagne la Haine (Engeance du Warp) et obtient un bonus de +1 pour blesser au Corps à Corps les figurines disposant de la règle (Engeance du Warp)."
   },
   "frost aura": {
-    "url": "special-rules/frost-aura",
-    "page": "AJ: Kislev",
-    "description": "Aura de Glace : émane un froid mordant autour de la figurine ou de l'unité affectant les adversaires engagés. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
+    "name_fr": "Aura de Glace",
+    "page": "AJ: Kislev, p. 11",
+    "description": "Toute unité ennemie en contact avec ce régiment subit un malus de -1 à son Initiative."
   },
   "convent guardian": {
-    "url": "special-rules/convent-guardian",
-    "page": "AJ: Kislev",
-    "description": "Gardienne du Couvent (Gardes de Glace) : règle liée à la protection et aux capacités des Gardes de Glace. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
+    "name_fr": "Gardienne du Couvent",
+    "page": "AJ: Kislev, p. 11",
+    "description": "Tant qu'ils sont accompagnés par votre général ou par une sorcière des Glaces, chaque figurine de ce régiment peut relever les défis à la place du personnage."
   },
   "phalanx of praag": {
-    "url": "special-rules/phalanx-of-praag",
-    "page": "AJ: Kislev",
-    "description": "Une unité utilisant sa lance de givre et son bouclier gagne la règle Parade"
+    "name_fr": "Phalange de Praag",
+    "page": "AJ: Kislev, p. 11",
+    "description": "Une unité utilisant sa lance de givre et son bouclier gagne la règle Parade."
   },
   "tzarina's guard": {
-    "url": "special-rules/tzarinas-guard",
-    "page": "AJ: Kislev",
-    "description": "Gardes de la Tsarine (Tzar Guard) : règle spéciale de la garde d'élite de la Tsarine de Kislev. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
+    "name_fr": "Gardes de la Tsarine",
+    "page": "AJ: Kislev, p. 12",
+    "description": "Tant qu'ils sont accompagnés par votre général ou par un Boyard, chaque figurine de ce régiment peut relever les défis à la place du personnage."
   },
   "trained for war": {
-    "url": "special-rules/trained-for-war",
-    "page": "AJ: Kislev",
-    "description": "Les griffes acérées des ours de guerre ont la règle Pa-2"
+    "name_fr": "Dressé pour la Guerre",
+    "page": "AJ: Kislev, p. 16",
+    "description": "Les griffes acérées des ours de guerre ont la règle Pa-2."
   },
   "massive": {
-    "url": "special-rules/massive",
-    "page": "AJ: Kislev",
-    "description": "Les touches d'impact des ours de guerre sont Pa-1"
+    "name_fr": "Massif",
+    "page": "AJ: Kislev, p. 16",
+    "description": "Les touches d'impact des ours de guerre sont Pa-1."
   },
   "armoured hide (1)": {
     "url": "special-rules/armoured-hide",
@@ -24013,19 +24028,19 @@
     "description": "Peau Cuirassée (1) : améliore la protection naturelle/armure de la figurine selon sa valeur indiquée. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
   },
   "frosted hide (4+)": {
-    "url": "weapons-of-war/frosted-hide",
-    "page": "AJ: Kislev",
-    "description": "Peau Givrée (4+) : protection naturelle givrée associée aux créatures/montures de glace de Kislev. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
+    "name_fr": "Peau Gelée (4+)",
+    "page": "AJ: Kislev, p. 19",
+    "description": "Cette créature dispose d'une sauvegarde d'armure de 4+."
   },
   "concussive": {
-    "url": "special-rules/concussive",
-    "page": "AJ: Kislev",
-    "description": "Percutant : règle spéciale associée aux impacts lourds ou tirs/attaques de concussion (Grand Grom). Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
+    "name_fr": "Percutant",
+    "page": "AJ: Kislev, p. 18",
+    "description": "N'importe quelle unité touchée par le tir au canon du Grand Grom subit un malus de -1 à son Mouvement jusqu'à votre prochain début de tour."
   },
   "bounce": {
-    "url": "special-rules/bounce",
-    "page": "AJ: Kislev",
-    "description": "Rebond : règle de trajectoire/rebond associée au tir ou à l'impact de la pièce d'artillerie Kislev. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
+    "name_fr": "Rebond",
+    "page": "AJ: Kislev, p. 18",
+    "description": "Si vous obtenez un incident de tir sur votre jet de rebond du tir de canon, vous pouvez le relancer."
   },
   "cannon fire": {
     "url": "special-rules/cannon-fire",
@@ -24033,19 +24048,19 @@
     "description": "Tir au Canon : règle de tir d'artillerie appliquée au Grand Grom. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
   },
   "aetheric chill aura": {
-    "url": "special-rules/aetheric-chill-aura",
-    "page": "AJ: Kislev",
-    "description": "Aura de Froid Aethérique (Ours Élémentaire) : aura de froid surnaturel entourant l'Ours Élémentaire. Référez-vous à la section Règles Spéciales de l'Arcane Journal Kislev."
+    "name_fr": "Aura de Froid aethérique",
+    "page": "AJ: Kislev, p. 19",
+    "description": "Toute unité ennemie en corps à corps avec cette figurine subit un malus de -1 à son Initiative et sa Cc."
   },
   "ice elemental": {
-    "url": "special-rules/ice-elemental",
-    "page": "AJ: Kislev",
-    "description": "Cette créature dispose d'une sauvegarde invulnérable de 5+ contre les attaques non-magiques"
+    "name_fr": "Élémentaire de Glace",
+    "page": "AJ: Kislev, p. 19",
+    "description": "Cette créature dispose d'une sauvegarde invulnérable de 5+ contre les attaques non-magiques."
   },
   "bound by magic": {
-    "url": "special-rules/bound-by-magic",
-    "page": "AJ: Kislev",
-    "description": "Si cette créature se trouve à 12ps d'une sorcière de glace qui n'est pas en fuite ni au corps à corps lors de votre début de tour, cette figurine regagne 1 pv précédemment perdu. Pour chaque sorcière de glace tuée ou mise en fuite hors de table durant la bataille, cette créature doit faire un test de Cd à la fin de la phase. S'il le test est échoué, cette figurine perd d3 Pv immédiatement."
+    "name_fr": "Lié par la Magie",
+    "page": "AJ: Kislev, p. 19",
+    "description": "Si cette créature se trouve à 12ps d'une sorcière de glace qui n'est pas en fuite ni au corps à corps lors de votre début de tour, cette figurine regagne 1pv précédemment perdu. Pour chaque sorcière de glace tuée ou mise en fuite hors de table durant la bataille, cette créature doit faire un test de Cd à la fin de la phase. Si le test est échoué, cette figurine perd d3 Pv immédiatement."
   },
   "furious charge (rider)": {
     "url": "special-rules/furious-charge",
@@ -24078,88 +24093,29 @@
     "description": "Attaques de Piétinement (D3+1) : effectue D3+1 attaques de piétinement en corps à corps selon les règles de Warhammer : The Old World."
   },
   "frost glaives": {
-    "url": "weapons-of-war/frost-glaives",
-    "page": "AJ: Kislev",
-    "description": "Lance de Givre (Arsenal de Givre) — Mêlée, F Util, Pa-1, Attaques Magiques, Frappe sur plusieurs Rangs.",
-    "weaponStats": [
-      {
-        "Profil": "Lance de Givre",
-        "Portée": "Mêlée",
-        "Force": "Util",
-        "PA": "-1",
-        "Règles spéciales": "Attaques Magiques, Frappe sur plusieurs Rangs"
-      }
-    ]
+    "name_fr": "Lances de Givre",
+    "page": "AJ: Kislev, p. 11",
+    "description": "Mêlée, F Util, Pa-1, Attaques Magiques, Frappe sur plusieurs Rangs."
   },
   "frost bows": {
-    "url": "weapons-of-war/frost-bows",
-    "page": "AJ: Kislev",
-    "description": "Arc de Givre (Arsenal de Givre) — Portée 24ps, F Util, Pa-1, Arme Perforante (1), Attaques Magiques, Tir de Volée.",
-    "weaponStats": [
-      {
-        "Profil": "Arc de Givre",
-        "Portée": "24ps",
-        "Force": "Util",
-        "PA": "-1",
-        "Règles spéciales": "Arme Perforante (1), Attaques Magiques, Tir de Volée"
-      }
-    ]
+    "name_fr": "Arcs de Givre",
+    "page": "AJ: Kislev, p. 11",
+    "description": "Portée 24ps, F Util, Pa-1, Arme Perforante (1), Attaques Magiques, Tir de Volée."
   },
   "streltsi weapon": {
-    "url": "weapons-of-war/streltsi-weapon",
-    "page": "AJ: Kislev",
-    "description": "Arme de Streltsi — Tir (Portée 24ps, F 4, Pa-1, Arme Perforante (1)) et Corps à Corps (Portée Cac, F+1, Pa-1, Arme Perforante (1)).",
-    "weaponStats": [
-      {
-        "Profil": "Tir",
-        "Portée": "24ps",
-        "Force": "4",
-        "PA": "-1",
-        "Règles spéciales": "Arme Perforante (1)"
-      },
-      {
-        "Profil": "Corps à corps",
-        "Portée": "Cac",
-        "Force": "+1",
-        "PA": "-1",
-        "Règles spéciales": "Arme Perforante (1)"
-      }
-    ]
+    "name_fr": "Arme de Streltsi",
+    "page": "AJ: Kislev, p. 10",
+    "description": "Tir : Portée 24ps, F 4, Pa-1, Arme Perforante (1). Corps à corps : F+1, Pa-1, Arme Perforante (1)."
   },
   "streltsi weapons": {
-    "url": "weapons-of-war/streltsi-weapon",
-    "page": "AJ: Kislev",
-    "description": "Arme de Streltsi — Tir (Portée 24ps, F 4, Pa-1, Arme Perforante (1)) et Corps à Corps (Portée Cac, F+1, Pa-1, Arme Perforante (1)).",
-    "weaponStats": [
-      {
-        "Profil": "Tir",
-        "Portée": "24ps",
-        "Force": "4",
-        "PA": "-1",
-        "Règles spéciales": "Arme Perforante (1)"
-      },
-      {
-        "Profil": "Corps à corps",
-        "Portée": "Cac",
-        "Force": "+1",
-        "PA": "-1",
-        "Règles spéciales": "Arme Perforante (1)"
-      }
-    ]
+    "name_fr": "Armes de Streltsi",
+    "page": "AJ: Kislev, p. 10",
+    "description": "Tir : Portée 24ps, F 4, Pa-1, Arme Perforante (1). Corps à corps : F+1, Pa-1, Arme Perforante (1)."
   },
   "ungol bows": {
-    "url": "weapons-of-war/ungol-bows",
-    "page": "AJ: Kislev",
-    "stats": [
-      {
-        "Name": "Ungol Bow",
-        "Range": "18\"",
-        "S": "3",
-        "AP": "-",
-        "Special Rules": "Quick Shot, Ungol (AJ: Kislev)"
-      }
-    ],
-    "description": "Arc des tribus Ungol. Caractéristiques de l'Arcane Journal Kislev : Portée 18\", Force 3, règles spéciales associées dans l'Arcane Journal Kislev."
+    "name_fr": "Arcs Ungols",
+    "page": "AJ: Kislev, p. 9",
+    "description": "Portée 18ps, F Util, Pa-, Arme Perforante (2), Tir Rapide, Mouvement et Tir."
   },
   "sharp claws": {
     "url": "weapons-of-war/sharp-claws",
@@ -24175,23 +24131,14 @@
     "description": "Griffes acérées des bêtes/unités de Kislev. Caractéristiques de l'Arcane Journal Kislev : Force utilisateur, PA -1, règles spéciales associées dans l'Arcane Journal Kislev."
   },
   "frozen claws and fangs": {
-    "url": "special-rules/frozen-claws-and-fangs",
-    "page": "AJ: Kislev",
-    "description": "Les Attaques au corps à corps de cette créature ont Pa-2 Arme Perforante (1)"
+    "name_fr": "Griffes et Crocs glacés",
+    "page": "AJ: Kislev, p. 19",
+    "description": "Les Attaques au corps à corps de cette créature ont Pa-2 Arme Perforante (1)."
   },
   "little grom cannon": {
-    "url": "weapons-of-war/little-grom-cannon",
-    "page": "AJ: Kislev",
-    "description": "Canon Grand Grom — Portée 36ps, F10, Pa-3, Arme Perforante (2), Blessures Multiples (d6), Rebond, Encombrant, Tir au Canon.",
-    "weaponStats": [
-      {
-        "Profil": "Canon Grand Grom",
-        "Portée": "36ps",
-        "Force": "10",
-        "PA": "-3",
-        "Règles spéciales": "Arme Perforante (2), Blessures Multiples (d6), Rebond, Encombrant, Tir au Canon"
-      }
-    ]
+    "name_fr": "Canon Grand Grom",
+    "page": "AJ: Kislev, p. 18",
+    "description": "Portée 36ps, F10, Pa-3, Arme Perforante (2), Blessures Multiples (d6), Rebond, Encombrant, Tir au Canon."
   },
   "lore de kislev": {
     "url": "the-lores-of-magic/lore-de-kislev",
@@ -24219,9 +24166,9 @@
     "description": "N'importe qu'elle unité touchée par le tir au canon du Grand Grom subit un malus de -1 à son Mouvement jusqu'à votre prochain début de tour."
   },
   "frosted hide": {
-    "url": "special-rules/frosted-hide",
-    "page": "AJ: Kislev",
-    "description": "Cette créature dispose d'une sauvegarde d'armure de 4+"
+    "name_fr": "Peau Gelée",
+    "page": "AJ: Kislev, p. 19",
+    "description": "Cette créature dispose d'une sauvegarde d'armure de 4+."
   },
   "aetheric frost aura": {
     "url": "special-rules/aetheric-frost-aura",
@@ -24244,9 +24191,9 @@
     "description": "Arme à deux mains. Les attaques avec cette arme donne +3 en F, Pa-3, frappe en Dernier et Attaques Magiques à son porteur."
   },
   "axe of ursun": {
-    "url": "magic-item/hache-d-ursun",
-    "page": "AJ: Kislev",
-    "description": "Arme à deux mains. Les attaques avec cette arme donne +3 en F, Pa-3, frappe en Dernier et Attaques Magiques à son porteur."
+    "name_fr": "Hache d'Ursun",
+    "page": "AJ: Kislev, p. 21",
+    "description": "Arme à deux mains. Les attaques avec cette arme donnent +3 en F, Pa-3, Frappe en Dernier et Attaques Magiques à son porteur."
   },
   "arc du lynsk": {
     "url": "magic-item/arc-du-lynsk",
@@ -24264,9 +24211,9 @@
     "description": "Arme à une main. Les attaques avec cette arme donne +1F, Pa-1, Attaques magiques à son porteur. Toute figurine au contact du porteur de cette arme subit un malus de -1 à son initiative."
   },
   "ursun-imbued weapon": {
-    "url": "magic-item/arme-impregnee-d-ursun",
-    "page": "AJ: Kislev",
-    "description": "Arme à une main. Les attaques avec cette arme donne +1F, Pa-1, Attaques magiques à son porteur. Toute figurine au contact du porteur de cette arme subit un malus de -1 à son initiative."
+    "name_fr": "Arme Imprégnée d'Ursun",
+    "page": "AJ: Kislev, p. 21",
+    "description": "Arme à une main. Les attaques avec cette arme donnent +1F, Pa-1, Attaques magiques à son porteur. Toute figurine au contact du porteur de cette arme subit un malus de -1 à son initiative."
   },
   "armure de l'ours": {
     "url": "magic-item/armure-de-l-ours",
@@ -24274,8 +24221,8 @@
     "description": "Armure de plates complètes. Une figurine portant cette armure gagne une sauvegarde invulnérable de 6+. De plus, les attaques au corps à corps résolues sur le porteur subissent un malus de -1 en Force."
   },
   "armour of the bear": {
-    "url": "magic-item/armure-de-l-ours",
-    "page": "AJ: Kislev",
+    "name_fr": "Armure de l'Ours",
+    "page": "AJ: Kislev, p. 21",
     "description": "Armure de plates complètes. Une figurine portant cette armure gagne une sauvegarde invulnérable de 6+. De plus, les attaques au corps à corps résolues sur le porteur subissent un malus de -1 en Force."
   },
   "drapé de la cour de givre": {
@@ -24294,9 +24241,9 @@
     "description": "Bouclier. Infanterie Uniquement. La sauvegarde d'armure du porteur est amélioré de 2pts au lieu d'1. De plus le porteur gagne une régénération 5+."
   },
   "shield of praag": {
-    "url": "magic-item/bouclier-de-praag",
-    "page": "AJ: Kislev",
-    "description": "Bouclier. Infanterie Uniquement. La sauvegarde d'armure du porteur est amélioré de 2pts au lieu d'1. De plus le porteur gagne une régénération 5+."
+    "name_fr": "Bouclier de Praag",
+    "page": "AJ: Kislev, p. 21",
+    "description": "Bouclier. Infanterie uniquement. La sauvegarde d'armure du porteur est améliorée de 2pts au lieu d'1. De plus le porteur gagne une régénération 5+."
   },
   "pendentif des gospodars": {
     "url": "magic-item/pendentif-des-gospodars",
@@ -24358,20 +24305,769 @@
     "page": "AJ: Kislev",
     "description": "Cavalerie uniquement. Le porteur et son unité peut relancer ses jets de charge ratées et relance ses jets pour toucher manqués lors d'un tour où il a chargé."
   },
+  "yelena romanov, duchess of praag": {
+    "name_fr": "Yelena Romanov La Duchesse de Praag",
+    "page": "AJ: Kislev",
+    "troopType": "Infanterie (Personnage Spécial)",
+    "stats": [
+      {
+        "Name": "Yéléna",
+        "M": "4",
+        "WS": "6",
+        "BS": "5",
+        "S": "4",
+        "T": "4",
+        "W": "3",
+        "I": "5",
+        "A": "4",
+        "Ld": "10"
+      }
+    ],
+    "description": "Type de troupe : Infanterie (Personnage Spécial) | Socle : 25x25 | Coût : 250 pts | Équipement : Lame des Romanov, Armure de Praag, Talisman d'Ursun | Règles spéciales : Championne d'Ursun, Vétéran, Cri de Ralliement, Fataliste, Immunisé à la Psychologie, Peur, Résistant du Nord, Obstiné"
+  },
+  "yelena romanov la duchesse de praag": {
+    "name_fr": "Yelena Romanov La Duchesse de Praag",
+    "page": "AJ: Kislev",
+    "troopType": "Infanterie (Personnage Spécial)",
+    "stats": [
+      {
+        "Name": "Yéléna",
+        "M": "4",
+        "WS": "6",
+        "BS": "5",
+        "S": "4",
+        "T": "4",
+        "W": "3",
+        "I": "5",
+        "A": "4",
+        "Ld": "10"
+      }
+    ],
+    "description": "Type de troupe : Infanterie (Personnage Spécial) | Socle : 25x25 | Coût : 250 pts | Équipement : Lame des Romanov, Armure de Praag, Talisman d'Ursun | Règles spéciales : Championne d'Ursun, Vétéran, Cri de Ralliement, Fataliste, Immunisé à la Psychologie, Peur, Résistant du Nord, Obstiné"
+  },
+  "boyard": {
+    "name_fr": "Boyard",
+    "page": "AJ: Kislev, p. 4",
+    "troopType": "Infanterie Lourde (Personnage)",
+    "stats": [
+      {
+        "Name": "Boyard",
+        "M": "4",
+        "WS": "6",
+        "BS": "5",
+        "S": "4",
+        "T": "4",
+        "W": "3",
+        "I": "5",
+        "A": "4",
+        "Ld": "10"
+      }
+    ],
+    "description": "Type de troupe : Infanterie Lourde (Personnage) | Socle : 25x25 | Taille : 1 | Coût : 110 pts | Équipement : Arme de Base, Armure Lourde | Montures : Destrier caparaçonné (+16 pts), Ours de Guerre (+50 pts) | Objets magiques : jusqu'à 100 pts | Règles spéciales : Cri de Ralliement, Obstiné, Fataliste, Résistant du Nord, Tuteur, Vétérans"
+  },
+  "sorcière des glaces": {
+    "name_fr": "Sorcière des Glaces",
+    "page": "AJ: Kislev, p. 5",
+    "troopType": "Infanterie Régulière (Personnage)",
+    "stats": [
+      {
+        "Name": "Sorcière des Glaces",
+        "M": "4",
+        "WS": "4",
+        "BS": "3",
+        "S": "3",
+        "T": "4",
+        "W": "3",
+        "I": "4",
+        "A": "2",
+        "Ld": "8"
+      }
+    ],
+    "description": "Type de troupe : Infanterie Régulière (Personnage) | Socle : 25x25 | Taille : 1 | Coût : 145 pts | Équipement : Arme de Base, Tunique de la Cour (5+) | Magie : Niveau 3 (Niveau 4 +35 pts) - Magie de Bataille, Élémentalisme, Illusion | Montures : Destrier (+12 pts), Ours de Guerre (+50 pts) | Objets magiques : jusqu'à 100 pts | Règles spéciales : Obstiné, Fataliste, Résistant du Nord, Tuteur, Résistance Magie (-1)"
+  },
+  "vierge des glaces": {
+    "name_fr": "Vierge des Glaces",
+    "page": "AJ: Kislev, p. 5",
+    "troopType": "Infanterie Régulière (Personnage)",
+    "stats": [
+      {
+        "Name": "Vierge des Glaces",
+        "M": "4",
+        "WS": "4",
+        "BS": "3",
+        "S": "3",
+        "T": "3",
+        "W": "3",
+        "I": "4",
+        "A": "1",
+        "Ld": "7"
+      }
+    ],
+    "description": "Type de troupe : Infanterie Régulière (Personnage) | Socle : 25x25 | Taille : 1 | Coût : 70 pts | Équipement : Arme de Base, Tunique de la Cour (5+) | Magie : Niveau 1 (Niveau 2 +35 pts) - Magie de Bataille, Élémentalisme, Illusion | Monture : Destrier (+12 pts) | Objets magiques : jusqu'à 50 pts | Règles spéciales : Obstiné, Fataliste, Résistant du Nord, Tuteur, Résistance Magie (-1)"
+  },
+  "prêtre d'ursun": {
+    "name_fr": "Prêtre d'Ursun",
+    "page": "AJ: Kislev, p. 6",
+    "troopType": "Infanterie Lourde (Personnage)",
+    "stats": [
+      {
+        "Name": "Prêtre d'Ursun",
+        "M": "4",
+        "WS": "4",
+        "BS": "4",
+        "S": "4",
+        "T": "4",
+        "W": "2",
+        "I": "4",
+        "A": "2",
+        "Ld": "8"
+      }
+    ],
+    "description": "Type de troupe : Infanterie Lourde (Personnage) | Socle : 25x25 | Taille : 1 | Coût : 60 pts | Équipement : Arme de Base, Armure Lourde | Monture : Destrier caparaçonné (+16 pts) | Objets magiques : jusqu'à 50 pts | Règles spéciales : Résistance magie (-1), Attaques Magiques, Fataliste, Résistant du Nord, Tuteur, Prières d'Ursun"
+  },
+  "vétérans kossars": {
+    "name_fr": "Vétérans Kossars",
+    "page": "AJ: Kislev, p. 8",
+    "troopType": "Infanterie Lourde",
+    "stats": [
+      {
+        "Name": "Vétéran Kossar",
+        "M": "4",
+        "WS": "4",
+        "BS": "3",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "1",
+        "Ld": "8"
+      }
+    ],
+    "description": "Type de troupe : Infanterie Lourde | Socle : 25x25 | Taille : 10+ | Coût : 8 pts/fig | Équipement : Arme de Base, Armure Lourde | Règles spéciales : Fataliste, Résistant du Nord, Vétérans, Ordre Serré"
+  },
+  "cavaliers ungols": {
+    "name_fr": "Cavaliers Ungols",
+    "page": "AJ: Kislev, p. 13",
+    "troopType": "Cavalerie Légère",
+    "stats": [
+      {
+        "Name": "Cavalier Ungols",
+        "M": "-",
+        "WS": "3",
+        "BS": "3",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "1",
+        "Ld": "6"
+      },
+      {
+        "Name": "Cavalier Chasseur Ungol",
+        "M": "-",
+        "WS": "3",
+        "BS": "4",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "1",
+        "Ld": "7"
+      },
+      {
+        "Name": "Destrier",
+        "M": "8",
+        "WS": "3",
+        "BS": "-",
+        "S": "3",
+        "T": "-",
+        "W": "-",
+        "I": "3",
+        "A": "1",
+        "Ld": "-"
+      }
+    ],
+    "description": "Type de troupe : Cavalerie Légère | Socle : 25x50 | Taille : 5+ | Coût : 12 pts/fig | Équipement : Arme de Base, Arc Ungol, sabots ferrés | Règles spéciales : Fataliste, Résistant du Nord, Ungol, Tirailleurs, Rapide"
+  },
+  "lanciers ailés": {
+    "name_fr": "Lanciers Ailés",
+    "page": "AJ: Kislev, p. 14",
+    "troopType": "Cavalerie Lourde",
+    "stats": [
+      {
+        "Name": "Lanciers Ailés",
+        "M": "-",
+        "WS": "4",
+        "BS": "3",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "1",
+        "Ld": "8"
+      },
+      {
+        "Name": "Sergent Ailés",
+        "M": "-",
+        "WS": "4",
+        "BS": "3",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "2",
+        "Ld": "8"
+      },
+      {
+        "Name": "Destrier",
+        "M": "7",
+        "WS": "3",
+        "BS": "-",
+        "S": "3",
+        "T": "-",
+        "W": "-",
+        "I": "3",
+        "A": "1",
+        "Ld": "-"
+      }
+    ],
+    "description": "Type de troupe : Cavalerie Lourde | Socle : 30x60 | Taille : 4+ | Coût : 22 pts/fig | Équipement : Arme de Base, lance de joute, armure lourde, bouclier, sabots ferrés, caparaçon | Règles spéciales : Fataliste, Résistant du Nord, Ordre Serré, Contre-charge, Rapide, Première Charge, Tuteurs, Glorieuse Charge"
+  },
+  "streltsis": {
+    "name_fr": "Streltsis",
+    "page": "AJ: Kislev, p. 10",
+    "troopType": "Infanterie Régulière",
+    "stats": [
+      {
+        "Name": "Streltsis",
+        "M": "4",
+        "WS": "4",
+        "BS": "3",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "1",
+        "Ld": "7"
+      },
+      {
+        "Name": "Capitaine",
+        "M": "4",
+        "WS": "4",
+        "BS": "4",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "3",
+        "A": "1",
+        "Ld": "7"
+      }
+    ],
+    "description": "Type de troupe : Infanterie Régulière | Socle : 25x25 | Taille : 10+ | Coût : 10 pts/fig | Équipement : Arme de Base, Armure Légère, Arme de Streltsi | Règles spéciales : Fataliste, Résistant du Nord, Détachement, Ordre Serré"
+  },
+  "gardes de glace": {
+    "name_fr": "Gardes de Glace",
+    "page": "AJ: Kislev, p. 11",
+    "troopType": "Infanterie Régulière",
+    "stats": [
+      {
+        "Name": "Gardes de Glace",
+        "M": "4",
+        "WS": "4",
+        "BS": "4",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "4",
+        "A": "1",
+        "Ld": "8"
+      },
+      {
+        "Name": "Chanoinesse de Givre",
+        "M": "4",
+        "WS": "4",
+        "BS": "5",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "I": "4",
+        "A": "2",
+        "Ld": "8"
+      }
+    ],
+    "description": "Type de troupe : Infanterie Régulière | Socle : 25x25 | Taille : 10+ | Coût : 12 pts/fig | Équipement : Arme de Base, Lance de Givre, Armure Lourde, Bouclier | Règles spéciales : Fataliste, Résistant du Nord, Sororité de Glaces, Ordre Serré, Tirailleurs, Vétéran, Chasseurs de Démons, Aura de Glace, Bien Entraînés, Gardienne du Couvent"
+  },
+  "garde de la tzarine": {
+    "name_fr": "Garde de la Tzarine",
+    "page": "AJ: Kislev, p. 12",
+    "troopType": "Infanterie Lourde",
+    "stats": [
+      {
+        "Name": "Garde de la Tzarine",
+        "M": "4",
+        "WS": "4",
+        "BS": "3",
+        "S": "4",
+        "T": "3",
+        "W": "1",
+        "I": "4",
+        "A": "1",
+        "Ld": "8"
+      },
+      {
+        "Name": "Sergent",
+        "M": "4",
+        "WS": "4",
+        "BS": "3",
+        "S": "4",
+        "T": "3",
+        "W": "1",
+        "I": "4",
+        "A": "2",
+        "Ld": "8"
+      }
+    ],
+    "description": "Type de troupe : Infanterie Lourde | Socle : 25x25 | Taille : 10+ | Coût : 14 pts/fig | Équipement : Arme de Base, Arme Lourde, Armure de Plates Complète | Règles spéciales : Fataliste, Résistant du Nord, Ordre Serré, Unité Régimentaire, Vétérans, Obstiné, Mur de Bouclier, Charge Furieuse, Gardes de la Tsarine, Tuteurs"
+  },
+  "légion du griffon": {
+    "name_fr": "Légion du Griffon",
+    "page": "AJ: Kislev, p. 15",
+    "troopType": "Cavalerie Lourde",
+    "stats": [
+      {
+        "Name": "Légion du Griffon",
+        "M": "-",
+        "WS": "4",
+        "BS": "3",
+        "S": "4",
+        "T": "3",
+        "W": "1",
+        "I": "4",
+        "A": "1",
+        "Ld": "8"
+      },
+      {
+        "Name": "Maréchal",
+        "M": "-",
+        "WS": "4",
+        "BS": "3",
+        "S": "4",
+        "T": "3",
+        "W": "1",
+        "I": "4",
+        "A": "2",
+        "Ld": "9"
+      },
+      {
+        "Name": "Destrier Caparaçonné",
+        "M": "7",
+        "WS": "3",
+        "BS": "-",
+        "S": "3",
+        "T": "-",
+        "W": "-",
+        "I": "3",
+        "A": "1",
+        "Ld": "-"
+      }
+    ],
+    "description": "Type de troupe : Cavalerie Lourde | Socle : 30x60 | Taille : 4+ | Coût : 32 pts/fig | Équipement : Arme de Base, Lance de Joute, Armure de plates complète, bouclier, sabots ferrés, caparaçon | Règles spéciales : Fataliste, Résistant du Nord, Rapide, Tuteurs, Première Charge, Glorieuse Charge, Ordre Serré, Contre-Charge, Vétérans, Charge Furieuse (cavalier), Bien Entraînés"
+  },
+  "char lourd du kislev": {
+    "name_fr": "Char Lourd du Kislev",
+    "page": "AJ: Kislev, p. 17",
+    "troopType": "Char lourd",
+    "stats": [
+      {
+        "Name": "Char Lourd",
+        "M": "-",
+        "WS": "-",
+        "BS": "-",
+        "S": "5",
+        "T": "5",
+        "W": "5",
+        "I": "-",
+        "A": "-",
+        "Ld": "-"
+      },
+      {
+        "Name": "Auriges (Streltsis) x3",
+        "M": "-",
+        "WS": "4",
+        "BS": "3",
+        "S": "3",
+        "T": "-",
+        "W": "-",
+        "I": "4",
+        "A": "1",
+        "Ld": "8"
+      },
+      {
+        "Name": "Ours de guerre",
+        "M": "7",
+        "WS": "4",
+        "BS": "-",
+        "S": "5",
+        "T": "-",
+        "W": "-",
+        "I": "3",
+        "A": "3",
+        "Ld": "-"
+      }
+    ],
+    "description": "Type de troupe : Char lourd | Socle : 60x100 | Taille : 1 | Coût : 135 pts | Valeur d'armure : 3+ | Équipement : Arme de Base, Arme de Streltsi, Griffes acérées | Règles spéciales : Fataliste, Résistant du Nord, Première Charge, Glorieuse Charge, Ordre Serré, Touches d'impact (d6+1), Vétérans, Dressé pour la Guerre, Plate-forme de tir stable, Obstiné"
+  },
+  "fils d'ursun": {
+    "name_fr": "Fils d'Ursun",
+    "page": "AJ: Kislev, p. 16",
+    "troopType": "Cavalerie Monstrueuse",
+    "stats": [
+      {
+        "Name": "Fils d'Ursun",
+        "M": "-",
+        "WS": "4",
+        "BS": "3",
+        "S": "4",
+        "T": "5",
+        "W": "3",
+        "I": "4",
+        "A": "1",
+        "Ld": "8"
+      },
+      {
+        "Name": "Commandant",
+        "M": "-",
+        "WS": "4",
+        "BS": "3",
+        "S": "4",
+        "T": "5",
+        "W": "3",
+        "I": "4",
+        "A": "2",
+        "Ld": "8"
+      },
+      {
+        "Name": "Ours de Guerre",
+        "M": "7",
+        "WS": "4",
+        "BS": "-",
+        "S": "5",
+        "T": "-",
+        "W": "-",
+        "I": "2",
+        "A": "3",
+        "Ld": "-"
+      }
+    ],
+    "description": "Type de troupe : Cavalerie Monstrueuse | Socle : 50x75 | Taille : 2-5 | Coût : 60 pts/fig | Équipement : Arme de Base, lance de joute, armure lourde, bouclier, Griffes acérées, Peau Blindé (1) | Règles spéciales : Fataliste, Résistant du Nord, Ordre Serré, Peur, Touches d'impact (1), Première Charge, Tuteurs, Glorieuse Charge, Massif, Vétérans, Dressé pour la Guerre, Charge Furieuse (cavalier)"
+  },
+  "grand grom": {
+    "name_fr": "Grand Grom",
+    "page": "AJ: Kislev, p. 18",
+    "troopType": "Char lourd",
+    "stats": [
+      {
+        "Name": "Grand Grom",
+        "M": "-",
+        "WS": "-",
+        "BS": "-",
+        "S": "5",
+        "T": "6",
+        "W": "6",
+        "I": "-",
+        "A": "-",
+        "Ld": "-"
+      },
+      {
+        "Name": "Kossars Vétérans x2",
+        "M": "-",
+        "WS": "4",
+        "BS": "3",
+        "S": "3",
+        "T": "-",
+        "W": "-",
+        "I": "3",
+        "A": "1",
+        "Ld": "8"
+      },
+      {
+        "Name": "Ours de Guerre x2",
+        "M": "7",
+        "WS": "4",
+        "BS": "-",
+        "S": "5",
+        "T": "-",
+        "W": "-",
+        "I": "2",
+        "A": "3",
+        "Ld": "-"
+      }
+    ],
+    "description": "Le Grand Grom est un Canon tracté. Il peut tirer même après que le char se soit déplacé. S'il fait un incident de tir, le char perd un Pv et peut tirer normalement au prochain tour de joueur. | Canon Grand Grom : Portée 36ps, F10, Pa-3, Arme Perforante (2), Blessures Multiples (d6), Rebond, Encombrant, Tir au Canon."
+  },
+  "ours élémentaire": {
+    "name_fr": "Ours Élémentaire",
+    "page": "AJ: Kislev, p. 19",
+    "troopType": "Béhémoth",
+    "stats": [
+      {
+        "Name": "Ours Élémentaire",
+        "M": "7",
+        "WS": "4",
+        "BS": "2",
+        "S": "7",
+        "T": "7",
+        "W": "6",
+        "I": "3",
+        "A": "5",
+        "Ld": "9"
+      }
+    ],
+    "description": "Type de troupe : Béhémoth | Socle : 100x150 | Taille : 1 | Coût : 230 pts | Équipement : Griffes et Crocs glacés, Peau Gelée | Règles spéciales : Résistant du Nord, Première Charge, Indémoralisable, Ordre Serré, Touches d'impact (d3+1), Piétinement (D3+1), Attaques Magiques, Terreur, Aura de Froid aethérique, Immunisé à la Psychologie, Lié par la Magie, Élémentaire de Glace, Chasseur de Démons, Sororité des Glaces"
+  },
+  "ours de guerre": {
+    "name_fr": "Ours de Guerre",
+    "page": "AJ: Kislev, p. 4-5",
+    "troopType": "Cavalerie Monstrueuse",
+    "stats": [
+      {
+        "Name": "Ours",
+        "M": "7",
+        "WS": "4",
+        "BS": "-",
+        "S": "5",
+        "T": "(+1)",
+        "W": "(+2)",
+        "I": "2",
+        "A": "3",
+        "Ld": "-"
+      }
+    ],
+    "description": "Type de troupe : Cavalerie Monstrueuse | Socle : 50x75 | Taille : 1 | Équipement : Griffes acérées (arme de base) | Règles spéciales : Peau Blindé (1), Touche d'Impact (D3), Première Charge, Peur, Massif, Dressé pour la guerre"
+  },
   "champion of ursun": {
     "name_fr": "Championne d'Ursun",
+    "page": "AJ: Kislev",
     "description": "Une fois par bataille, à moins que Yéléna soit en fuite, vous pouvez activer le pouvoir d'Ursun, à votre phase de début de tour. Jusqu'à votre prochaine phase de début de tour, Yéléna et le régiment qu'elle à rejoint obtient une des règles spéciales suivantes : Indémoralisable, Charge Dévastatrice, Rapide, Attaques Magiques, Invulnérable 5+, Haine (tous les ennemis)."
   },
   "blade of the romanovs": {
     "name_fr": "Lame des Romanov",
-    "description": "Arme Magique à 2 Mains. +2 F Pa N/A. Toute figurine qui désire frapper le porteur de cette arme doit Frapper en Dernier (Initiative 1)"
+    "page": "AJ: Kislev",
+    "description": "Arme Magique à 2 Mains. +2 F Pa N/A. Toute figurine qui désire frapper le porteur de cette arme doit Frapper en Dernier (Initiative 1)."
   },
   "armour of praag": {
     "name_fr": "Armure de Praag",
-    "description": "Armure Magique. Confère une sauvegarde d'armure de 4+, et une relance des 1 au jet de sauvegarde d'armure"
+    "page": "AJ: Kislev",
+    "description": "Armure Magique. Confère une sauvegarde d'armure de 4+, et une relance des 1 au jet de sauvegarde d'armure."
   },
   "talisman of ursun": {
     "name_fr": "Talisman d'Ursun",
-    "description": "Talisman Magique. Confère une Sauvegarde Invulnérable de 5+ au porteur et l'immunise à la règle Coup Fatal et Coup de Fendoir"
+    "page": "AJ: Kislev",
+    "description": "Talisman Magique. Confère une Sauvegarde Invulnérable de 5+ au porteur et l'immunise à la règle Coup Fatal et Coup de Fendoir."
+  },
+  "bow of the lynsk": {
+    "name_fr": "Arc du Lynsk",
+    "page": "AJ: Kislev, p. 21",
+    "description": "Cette arme est un arc Portée 30ps, F5, Pa-1, Attaques magiques."
+  },
+  "drape of the ice court": {
+    "name_fr": "Drapé de la Cour de Givre",
+    "page": "AJ: Kislev, p. 21",
+    "description": "Sorcière et vierge des glaces uniquement. La sauvegarde d'armure du porteur est améliorée de 2pts. Une magicienne peut en être équipée et lancer des sorts."
+  },
+  "pendant of the gospodars": {
+    "name_fr": "Pendentif des Gospodars",
+    "page": "AJ: Kislev, p. 21",
+    "description": "Une seule utilisation. Au début de n'importe quelle phase, le porteur peut activer le pouvoir de ce pendentif. Le personnage et son unité gagnent la règle Indémoralisable jusqu'à votre prochain début de tour."
+  },
+  "sceptre of the romanovs": {
+    "name_fr": "Sceptre des Romanov",
+    "page": "AJ: Kislev, p. 21",
+    "description": "Ajoute 1 à toute tentative de Lancement de Sort ou de Dissipation de Sort. Cependant, si un fiasco est obtenu lors d'un lancement ou d'une dissipation, l'objet est définitivement détruit."
+  },
+  "standard of erengrad": {
+    "name_fr": "Étendard d'Erengrad",
+    "page": "AJ: Kislev, p. 21",
+    "description": "Ajoute 1 à la Ct du régiment porteur de cet étendard."
+  },
+  "standard of praag": {
+    "name_fr": "Étendard de Praag",
+    "page": "AJ: Kislev, p. 21",
+    "description": "Le porteur de l'étendard de Praag et son unité sont indémoralisables."
+  },
+  "banner of the gospodars": {
+    "name_fr": "Bannière des Gospodars",
+    "page": "AJ: Kislev, p. 21",
+    "description": "Cavalerie uniquement. Le porteur et son unité peuvent relancer leurs jets de charge ratés et relancent leurs jets pour toucher manqués lors d'un tour où ils ont chargé."
+  },
+  "ungol bow": {
+    "name_fr": "Arc Ungol",
+    "page": "AJ: Kislev, p. 9",
+    "description": "Portée 18ps, F Util, Pa-, Arme Perforante (2), Tir Rapide, Mouvement et Tir."
+  },
+  "arc ungol": {
+    "name_fr": "Arc Ungol",
+    "page": "AJ: Kislev, p. 9",
+    "description": "Portée 18ps, F Util, Pa-, Arme Perforante (2), Tir Rapide, Mouvement et Tir."
+  },
+  "arcs ungols": {
+    "name_fr": "Arcs Ungols",
+    "page": "AJ: Kislev, p. 9",
+    "description": "Portée 18ps, F Util, Pa-, Arme Perforante (2), Tir Rapide, Mouvement et Tir."
+  },
+  "massif": {
+    "name_fr": "Massif",
+    "page": "AJ: Kislev, p. 16",
+    "description": "Les touches d'impact des ours de guerre sont Pa-1."
+  },
+  "dressé pour la guerre": {
+    "name_fr": "Dressé pour la Guerre",
+    "page": "AJ: Kislev, p. 16",
+    "description": "Les griffes acérées des ours de guerre ont la règle Pa-2."
+  },
+  "plate-forme de tir stable": {
+    "name_fr": "Plate-forme de tir stable",
+    "page": "AJ: Kislev, p. 17",
+    "description": "Les armes à projectile de l'équipage gagnent la règle Tir Rapide."
+  },
+  "canon grand grom": {
+    "name_fr": "Canon Grand Grom",
+    "page": "AJ: Kislev, p. 18",
+    "description": "Portée 36ps, F10, Pa-3, Arme Perforante (2), Blessures Multiples (d6), Rebond, Encombrant, Tir au Canon."
+  },
+  "rebond": {
+    "name_fr": "Rebond",
+    "page": "AJ: Kislev, p. 18",
+    "description": "Si vous obtenez un incident de tir sur votre jet de rebond du tir de canon, vous pouvez le relancer."
+  },
+  "percutant": {
+    "name_fr": "Percutant",
+    "page": "AJ: Kislev, p. 18",
+    "description": "N'importe quelle unité touchée par le tir au canon du Grand Grom subit un malus de -1 à son Mouvement jusqu'à votre prochain début de tour."
+  },
+  "griffes et crocs glacés": {
+    "name_fr": "Griffes et Crocs glacés",
+    "page": "AJ: Kislev, p. 19",
+    "description": "Les Attaques au corps à corps de cette créature ont Pa-2 Arme Perforante (1)."
+  },
+  "peau gelée (4+)": {
+    "name_fr": "Peau Gelée (4+)",
+    "page": "AJ: Kislev, p. 19",
+    "description": "Cette créature dispose d'une sauvegarde d'armure de 4+."
+  },
+  "peau gelée": {
+    "name_fr": "Peau Gelée",
+    "page": "AJ: Kislev, p. 19",
+    "description": "Cette créature dispose d'une sauvegarde d'armure de 4+."
+  },
+  "aura de froid aethérique": {
+    "name_fr": "Aura de Froid aethérique",
+    "page": "AJ: Kislev, p. 19",
+    "description": "Toute unité ennemie en corps à corps avec cette figurine subit un malus de -1 à son Initiative et sa Cc."
+  },
+  "élémentaire de glace": {
+    "name_fr": "Élémentaire de Glace",
+    "page": "AJ: Kislev, p. 19",
+    "description": "Cette créature dispose d'une sauvegarde invulnérable de 5+ contre les attaques non-magiques."
+  },
+  "lié par la magie": {
+    "name_fr": "Lié par la Magie",
+    "page": "AJ: Kislev, p. 19",
+    "description": "Si cette créature se trouve à 12ps d'une sorcière de glace qui n'est pas en fuite ni au corps à corps lors de votre début de tour, cette figurine regagne 1pv précédemment perdu. Pour chaque sorcière de glace tuée ou mise en fuite hors de table durant la bataille, cette créature doit faire un test de Cd à la fin de la phase. Si le test est échoué, cette figurine perd d3 Pv immédiatement."
+  },
+  "fataliste": {
+    "name_fr": "Fataliste",
+    "page": "AJ: Kislev, p. 3",
+    "description": "Chaque unité de la Grande Armée du Kislev peut relancer une fois par partie un test de Moral échoué, même en l'absence d'une grande bannière à proximité."
+  },
+  "fatalistes": {
+    "name_fr": "Fatalistes",
+    "page": "AJ: Kislev, p. 3",
+    "description": "Chaque unité de la Grande Armée du Kislev peut relancer une fois par partie un test de Moral échoué, même en l'absence d'une grande bannière à proximité."
+  },
+  "résistant du nord": {
+    "name_fr": "Résistant du Nord",
+    "page": "AJ: Kislev, p. 3",
+    "description": "Chaque unité de la Grande Armée du Kislev peut relancer ses 1 à la touche lors de n'importe quel round de Corps à Corps contre les unités des armées de \"Guerriers du Chaos\", des \"Hommes Bêtes\" ou des \"Démons du Chaos\"."
+  },
+  "résistants du nord": {
+    "name_fr": "Résistants du Nord",
+    "page": "AJ: Kislev, p. 3",
+    "description": "Chaque unité de la Grande Armée du Kislev peut relancer ses 1 à la touche lors de n'importe quel round de Corps à Corps contre les unités des armées de \"Guerriers du Chaos\", des \"Hommes Bêtes\" ou des \"Démons du Chaos\"."
+  },
+  "glorieuse charge": {
+    "name_fr": "Glorieuse Charge",
+    "page": "AJ: Kislev, p. 3",
+    "description": "Une unité disposant de cette règle est immunisée à la psychologie durant le tour où elle effectue une charge."
+  },
+  "tuteur": {
+    "name_fr": "Tuteur",
+    "page": "AJ: Kislev, p. 3",
+    "description": "Les unités disposant de cette règle permettent aux unités Ungols situées dans leur zone de Commandement d'utiliser leur propre Cd. De plus, les unités ungols ne provoquent jamais de panique aux unités ayant cette règle lorsqu'elles sont détruites, mises en déroute ou qu'elles fuient à travers elles."
+  },
+  "tuteurs": {
+    "name_fr": "Tuteurs",
+    "page": "AJ: Kislev, p. 3",
+    "description": "Les unités disposant de cette règle permettent aux unités Ungols situées dans leur zone de Commandement d'utiliser leur propre Cd. De plus, les unités ungols ne provoquent jamais de panique aux unités ayant cette règle lorsqu'elles sont détruites, mises en déroute ou qu'elles fuient à travers elles."
+  },
+  "sororité des glaces": {
+    "name_fr": "Sororité des Glaces",
+    "page": "AJ: Kislev, p. 3",
+    "description": "Une unité avec cette règle ne peut utiliser la Présence Charismatique de votre général à moins qu'il ne soit une Sorcière ou une Vierge des Glaces."
+  },
+  "sororité de glaces": {
+    "name_fr": "Sororité de Glaces",
+    "page": "AJ: Kislev, p. 3",
+    "description": "Une unité avec cette règle ne peut utiliser la Présence Charismatique de votre général à moins qu'il ne soit une Sorcière ou une Vierge des Glaces."
+  },
+  "chasseur de démon": {
+    "name_fr": "Chasseur de Démon",
+    "page": "AJ: Kislev, p. 3",
+    "description": "Une unité disposant de cette règle gagne la Haine (Engeance du Warp) et obtient un bonus de +1 pour blesser au Corps à Corps les figurines disposant de la règle (Engeance du Warp)."
+  },
+  "chasseurs de démons": {
+    "name_fr": "Chasseurs de Démons",
+    "page": "AJ: Kislev, p. 3",
+    "description": "Une unité disposant de cette règle gagne la Haine (Engeance du Warp) et obtient un bonus de +1 pour blesser au Corps à Corps les figurines disposant de la règle (Engeance du Warp)."
+  },
+  "aura de glace": {
+    "name_fr": "Aura de Glace",
+    "page": "AJ: Kislev, p. 11",
+    "description": "Toute unité ennemie en contact avec ce régiment subit un malus de -1 à son Initiative."
+  },
+  "phalange de praag": {
+    "name_fr": "Phalange de Praag",
+    "page": "AJ: Kislev, p. 11",
+    "description": "Une unité utilisant sa lance de givre et son bouclier gagne la règle Parade."
+  },
+  "gardienne du couvent": {
+    "name_fr": "Gardienne du Couvent",
+    "page": "AJ: Kislev, p. 11",
+    "description": "Tant qu'ils sont accompagnés par votre général ou par une sorcière des Glaces, chaque figurine de ce régiment peut relever les défis à la place du personnage."
+  },
+  "gardes de la tsarine": {
+    "name_fr": "Gardes de la Tsarine",
+    "page": "AJ: Kislev, p. 12",
+    "description": "Tant qu'ils sont accompagnés par votre général ou par un Boyard, chaque figurine de ce régiment peut relever les défis à la place du personnage."
+  },
+  "arme de streltsi": {
+    "name_fr": "Arme de Streltsi",
+    "page": "AJ: Kislev, p. 10",
+    "description": "Tir : Portée 24ps, F 4, Pa-1, Arme Perforante (1). Corps à corps : F+1, Pa-1, Arme Perforante (1)."
+  },
+  "armes de streltsi": {
+    "name_fr": "Armes de Streltsi",
+    "page": "AJ: Kislev, p. 10",
+    "description": "Tir : Portée 24ps, F 4, Pa-1, Arme Perforante (1). Corps à corps : F+1, Pa-1, Arme Perforante (1)."
+  },
+  "lances de givre": {
+    "name_fr": "Lances de Givre",
+    "page": "AJ: Kislev, p. 11",
+    "description": "Mêlée, F Util, Pa-1, Attaques Magiques, Frappe sur plusieurs Rangs."
+  },
+  "arcs de givre": {
+    "name_fr": "Arcs de Givre",
+    "page": "AJ: Kislev, p. 11",
+    "description": "Portée 24ps, F Util, Pa-1, Arme Perforante (1), Attaques Magiques, Tir de Volée."
   }
 }

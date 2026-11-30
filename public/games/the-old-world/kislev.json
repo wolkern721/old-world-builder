@@ -135,6 +135,27 @@
             "name_fr": "0-1 Boyard ou Sorcière des Glaces par tranche de 1000 points"
           }
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Boyard",
+            "M": "4",
+            "WS": "6",
+            "BS": "5",
+            "S": "4",
+            "T": "4",
+            "W": "3",
+            "I": "5",
+            "A": "4",
+            "Ld": "10"
+          }
+        ],
+        "troopType": {
+          "name_en": "Infanterie Lourde (Personnage)",
+          "name_fr": "Infanterie Lourde (Personnage)"
+        },
+        "baseSize": "25x25"
       }
     },
     {
@@ -274,6 +295,27 @@
         "kislev": {
           "category": "characters"
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Druzhina",
+            "M": "4",
+            "WS": "5",
+            "BS": "5",
+            "S": "4",
+            "T": "4",
+            "W": "2",
+            "I": "5",
+            "A": "3",
+            "Ld": "8"
+          }
+        ],
+        "troopType": {
+          "name_en": "Infanterie Lourde (Personnage)",
+          "name_fr": "Infanterie Lourde (Personnage)"
+        },
+        "baseSize": "25x25"
       }
     },
     {
@@ -383,6 +425,27 @@
             "name_fr": "0-1 Boyard ou Sorcière des Glaces par tranche de 1000 points"
           }
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Sorcière des Glaces",
+            "M": "4",
+            "WS": "4",
+            "BS": "3",
+            "S": "3",
+            "T": "4",
+            "W": "3",
+            "I": "4",
+            "A": "2",
+            "Ld": "8"
+          }
+        ],
+        "troopType": {
+          "name_en": "Infanterie Régulière (Personnage)",
+          "name_fr": "Infanterie Régulière (Personnage)"
+        },
+        "baseSize": "25x25"
       }
     },
     {
@@ -479,6 +542,27 @@
         "kislev": {
           "category": "characters"
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Vierge des Glaces",
+            "M": "4",
+            "WS": "4",
+            "BS": "3",
+            "S": "3",
+            "T": "3",
+            "W": "3",
+            "I": "4",
+            "A": "1",
+            "Ld": "7"
+          }
+        ],
+        "troopType": {
+          "name_en": "Infanterie Régulière (Personnage)",
+          "name_fr": "Infanterie Régulière (Personnage)"
+        },
+        "baseSize": "25x25"
       }
     },
     {
@@ -578,6 +662,27 @@
         "kislev": {
           "category": "characters"
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Prêtre d'Ursun",
+            "M": "4",
+            "WS": "4",
+            "BS": "4",
+            "S": "4",
+            "T": "4",
+            "W": "2",
+            "I": "4",
+            "A": "2",
+            "Ld": "8"
+          }
+        ],
+        "troopType": {
+          "name_en": "Infanterie Lourde (Personnage)",
+          "name_fr": "Infanterie Lourde (Personnage)"
+        },
+        "baseSize": "25x25"
       }
     },
     {
@@ -661,6 +766,27 @@
         "kislev": {
           "category": "characters"
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Babayaga",
+            "M": "4",
+            "WS": "3",
+            "BS": "3",
+            "S": "3",
+            "T": "3",
+            "W": "2",
+            "I": "3",
+            "A": "1",
+            "Ld": "7"
+          }
+        ],
+        "troopType": {
+          "name_en": "Infanterie Régulière (Personnage)",
+          "name_fr": "Infanterie Régulière (Personnage)"
+        },
+        "baseSize": "25x25"
       }
     },
     {
@@ -685,7 +811,7 @@
           }
         ],
         "troopType": {
-          "name_en": "Infantry (Special Character)",
+          "name_en": "Infanterie (Personnage Spécial)",
           "name_fr": "Infanterie (Personnage Spécial)"
         },
         "baseSize": "25x25"
@@ -812,6 +938,27 @@
         "kislev": {
           "category": "core"
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Kossar",
+            "M": "4",
+            "WS": "3",
+            "BS": "3",
+            "S": "3",
+            "T": "3",
+            "W": "1",
+            "I": "3",
+            "A": "1",
+            "Ld": "7"
+          }
+        ],
+        "troopType": {
+          "name_en": "Infanterie Lourde",
+          "name_fr": "Infanterie Lourde"
+        },
+        "baseSize": "25x25"
       }
     },
     {
@@ -906,6 +1053,27 @@
             "name_fr": "0-1 unité de Vétérans Kossars par tranche de 1000 points"
           }
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Vétéran Kossar",
+            "M": "4",
+            "WS": "4",
+            "BS": "3",
+            "S": "3",
+            "T": "3",
+            "W": "1",
+            "I": "3",
+            "A": "1",
+            "Ld": "8"
+          }
+        ],
+        "troopType": {
+          "name_en": "Infanterie Lourde",
+          "name_fr": "Infanterie Lourde"
+        },
+        "baseSize": "25x25"
       }
     },
     {
@@ -952,6 +1120,39 @@
         "kislev": {
           "category": "core"
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Ungols",
+            "M": "4",
+            "WS": "3",
+            "BS": "3",
+            "S": "3",
+            "T": "3",
+            "W": "1",
+            "I": "3",
+            "A": "1",
+            "Ld": "5"
+          },
+          {
+            "Name": "Chasseur Ungol",
+            "M": "4",
+            "WS": "3",
+            "BS": "4",
+            "S": "3",
+            "T": "3",
+            "W": "1",
+            "I": "3",
+            "A": "1",
+            "Ld": "6"
+          }
+        ],
+        "troopType": {
+          "name_en": "Infanterie Régulière",
+          "name_fr": "Infanterie Régulière"
+        },
+        "baseSize": "25x25"
       }
     },
     {
@@ -1020,6 +1221,51 @@
             "name_fr": "0-1 unité de Cavaliers Ungols par tranche de 1000 points"
           }
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Cavalier Ungols",
+            "M": "-",
+            "WS": "3",
+            "BS": "3",
+            "S": "3",
+            "T": "3",
+            "W": "1",
+            "I": "3",
+            "A": "1",
+            "Ld": "6"
+          },
+          {
+            "Name": "Cavalier Chasseur Ungol",
+            "M": "-",
+            "WS": "3",
+            "BS": "4",
+            "S": "3",
+            "T": "3",
+            "W": "1",
+            "I": "3",
+            "A": "1",
+            "Ld": "7"
+          },
+          {
+            "Name": "Destrier",
+            "M": "8",
+            "WS": "3",
+            "BS": "-",
+            "S": "3",
+            "T": "-",
+            "W": "-",
+            "I": "3",
+            "A": "1",
+            "Ld": "-"
+          }
+        ],
+        "troopType": {
+          "name_en": "Cavalerie Légère",
+          "name_fr": "Cavalerie Légère"
+        },
+        "baseSize": "25x50"
       }
     },
     {
@@ -1105,6 +1351,51 @@
         "kislev": {
           "category": "core"
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Lanciers Ailés",
+            "M": "-",
+            "WS": "4",
+            "BS": "3",
+            "S": "3",
+            "T": "3",
+            "W": "1",
+            "I": "3",
+            "A": "1",
+            "Ld": "8"
+          },
+          {
+            "Name": "Sergent Ailés",
+            "M": "-",
+            "WS": "4",
+            "BS": "3",
+            "S": "3",
+            "T": "3",
+            "W": "1",
+            "I": "3",
+            "A": "2",
+            "Ld": "8"
+          },
+          {
+            "Name": "Destrier",
+            "M": "7",
+            "WS": "3",
+            "BS": "-",
+            "S": "3",
+            "T": "-",
+            "W": "-",
+            "I": "3",
+            "A": "1",
+            "Ld": "-"
+          }
+        ],
+        "troopType": {
+          "name_en": "Cavalerie Lourde",
+          "name_fr": "Cavalerie Lourde"
+        },
+        "baseSize": "30x60"
       }
     }
   ],
@@ -1190,6 +1481,39 @@
             "name_fr": "0-2 unités de Streltsis par tranche de 1000 points"
           }
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Streltsis",
+            "M": "4",
+            "WS": "4",
+            "BS": "3",
+            "S": "3",
+            "T": "3",
+            "W": "1",
+            "I": "3",
+            "A": "1",
+            "Ld": "7"
+          },
+          {
+            "Name": "Capitaine",
+            "M": "4",
+            "WS": "4",
+            "BS": "4",
+            "S": "3",
+            "T": "3",
+            "W": "1",
+            "I": "3",
+            "A": "1",
+            "Ld": "7"
+          }
+        ],
+        "troopType": {
+          "name_en": "Infanterie Régulière",
+          "name_fr": "Infanterie Régulière"
+        },
+        "baseSize": "25x25"
       }
     },
     {
@@ -1291,6 +1615,39 @@
             "name_fr": "0-1 unité de Gardes de Glace peut être comptabilisée en unité de base si votre Général est une Sorcière des Glaces"
           }
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Gardes de Glace",
+            "M": "4",
+            "WS": "4",
+            "BS": "4",
+            "S": "3",
+            "T": "3",
+            "W": "1",
+            "I": "4",
+            "A": "1",
+            "Ld": "8"
+          },
+          {
+            "Name": "Chanoinesse de Givre",
+            "M": "4",
+            "WS": "4",
+            "BS": "5",
+            "S": "3",
+            "T": "3",
+            "W": "1",
+            "I": "4",
+            "A": "2",
+            "Ld": "8"
+          }
+        ],
+        "troopType": {
+          "name_en": "Infanterie Régulière",
+          "name_fr": "Infanterie Régulière"
+        },
+        "baseSize": "25x25"
       }
     },
     {
@@ -1370,6 +1727,39 @@
         "kislev": {
           "category": "special"
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Garde de la Tzarine",
+            "M": "4",
+            "WS": "4",
+            "BS": "3",
+            "S": "4",
+            "T": "3",
+            "W": "1",
+            "I": "4",
+            "A": "1",
+            "Ld": "8"
+          },
+          {
+            "Name": "Sergent",
+            "M": "4",
+            "WS": "4",
+            "BS": "3",
+            "S": "4",
+            "T": "3",
+            "W": "1",
+            "I": "4",
+            "A": "2",
+            "Ld": "8"
+          }
+        ],
+        "troopType": {
+          "name_en": "Infanterie Lourde",
+          "name_fr": "Infanterie Lourde"
+        },
+        "baseSize": "25x25"
       }
     },
     {
@@ -1445,6 +1835,51 @@
             "name_fr": "0-1 unité de Légion du Griffon par tranche de 1000 points"
           }
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Légion du Griffon",
+            "M": "-",
+            "WS": "4",
+            "BS": "3",
+            "S": "4",
+            "T": "3",
+            "W": "1",
+            "I": "4",
+            "A": "1",
+            "Ld": "8"
+          },
+          {
+            "Name": "Maréchal",
+            "M": "-",
+            "WS": "4",
+            "BS": "3",
+            "S": "4",
+            "T": "3",
+            "W": "1",
+            "I": "4",
+            "A": "2",
+            "Ld": "9"
+          },
+          {
+            "Name": "Destrier Caparaçonné",
+            "M": "7",
+            "WS": "3",
+            "BS": "-",
+            "S": "3",
+            "T": "-",
+            "W": "-",
+            "I": "3",
+            "A": "1",
+            "Ld": "-"
+          }
+        ],
+        "troopType": {
+          "name_en": "Cavalerie Lourde",
+          "name_fr": "Cavalerie Lourde"
+        },
+        "baseSize": "30x60"
       }
     },
     {
@@ -1487,6 +1922,51 @@
             "name_fr": "0-1 Char Lourd du Kislev par tranche de 1000 points"
           }
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Char Lourd",
+            "M": "-",
+            "WS": "-",
+            "BS": "-",
+            "S": "5",
+            "T": "5",
+            "W": "5",
+            "I": "-",
+            "A": "-",
+            "Ld": "-"
+          },
+          {
+            "Name": "Auriges (Streltsis) x3",
+            "M": "-",
+            "WS": "4",
+            "BS": "3",
+            "S": "3",
+            "T": "-",
+            "W": "-",
+            "I": "4",
+            "A": "1",
+            "Ld": "8"
+          },
+          {
+            "Name": "Ours de guerre",
+            "M": "7",
+            "WS": "4",
+            "BS": "-",
+            "S": "5",
+            "T": "-",
+            "W": "-",
+            "I": "3",
+            "A": "3",
+            "Ld": "-"
+          }
+        ],
+        "troopType": {
+          "name_en": "Char lourd",
+          "name_fr": "Char lourd"
+        },
+        "baseSize": "60x100"
       }
     }
   ],
@@ -1584,6 +2064,51 @@
         "kislev": {
           "category": "rare"
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Fils d'Ursun",
+            "M": "-",
+            "WS": "4",
+            "BS": "3",
+            "S": "4",
+            "T": "5",
+            "W": "3",
+            "I": "4",
+            "A": "1",
+            "Ld": "8"
+          },
+          {
+            "Name": "Commandant",
+            "M": "-",
+            "WS": "4",
+            "BS": "3",
+            "S": "4",
+            "T": "5",
+            "W": "3",
+            "I": "4",
+            "A": "2",
+            "Ld": "8"
+          },
+          {
+            "Name": "Ours de Guerre",
+            "M": "7",
+            "WS": "4",
+            "BS": "-",
+            "S": "5",
+            "T": "-",
+            "W": "-",
+            "I": "2",
+            "A": "3",
+            "Ld": "-"
+          }
+        ],
+        "troopType": {
+          "name_en": "Cavalerie Monstrueuse",
+          "name_fr": "Cavalerie Monstrueuse"
+        },
+        "baseSize": "50x75"
       }
     },
     {
@@ -1626,6 +2151,51 @@
             "name_fr": "0-1 Grand Grom"
           }
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Grand Grom",
+            "M": "-",
+            "WS": "-",
+            "BS": "-",
+            "S": "5",
+            "T": "6",
+            "W": "6",
+            "I": "-",
+            "A": "-",
+            "Ld": "-"
+          },
+          {
+            "Name": "Kossars Vétérans x2",
+            "M": "-",
+            "WS": "4",
+            "BS": "3",
+            "S": "3",
+            "T": "-",
+            "W": "-",
+            "I": "3",
+            "A": "1",
+            "Ld": "8"
+          },
+          {
+            "Name": "Ours de Guerre x2",
+            "M": "7",
+            "WS": "4",
+            "BS": "-",
+            "S": "5",
+            "T": "-",
+            "W": "-",
+            "I": "2",
+            "A": "3",
+            "Ld": "-"
+          }
+        ],
+        "troopType": {
+          "name_en": "Char lourd",
+          "name_fr": "Char lourd"
+        },
+        "baseSize": "100x150"
       }
     },
     {
@@ -1668,6 +2238,27 @@
             "name_fr": "0-1 Ours Élémentaire du Kislev (Uniquement si votre liste de mobilisation contient une Sorcière des Glaces)"
           }
         }
+      },
+      "profile": {
+        "stats": [
+          {
+            "Name": "Ours Élémentaire",
+            "M": "7",
+            "WS": "4",
+            "BS": "2",
+            "S": "7",
+            "T": "7",
+            "W": "6",
+            "I": "3",
+            "A": "5",
+            "Ld": "9"
+          }
+        ],
+        "troopType": {
+          "name_en": "Béhémoth",
+          "name_fr": "Béhémoth"
+        },
+        "baseSize": "100x150"
       }
     }
   ],
